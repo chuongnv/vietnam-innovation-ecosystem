@@ -1,12 +1,21 @@
 id: creator-un-habitat-vietnam
 name:
-  vi: UN-Habitat Vietnam
+  vi: Chương trình Định cư Con người Liên Hợp Quốc (UN-Habitat) tại Việt Nam
+  en: UN-Habitat Viet Nam
+alt_names:
+- UN-Habitat Vietnam
+- UN-Habitat
 type: international
 categories:
 - Chủ thể sáng tạo
+website: https://unhabitat.org
+description:
+  vi: Cơ quan của Liên Hợp Quốc về phát triển đô thị bền vững. Tại Đà Nẵng, cùng VNUK và DNIC thực hiện dự án thúc đẩy đổi mới sáng tạo của thanh niên và cộng đồng do Fondation Botnar tài trợ, gồm nghiên cứu mạng lưới không gian sáng tạo của thành phố.
+  en: UN agency for sustainable urban development. In Da Nang it works with VNUK and DNIC on a Fondation Botnar–funded project on youth and community innovation, including a study of the city's creative space network.
 region: former-quang-nam
 verification:
   level: unverified
 sources:
 - Bản lĩnh xứ Quảng
+- Thư mời tham vấn của VNUK, 11/2026
 legacy_id: q1

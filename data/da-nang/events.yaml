@@ -240,3 +240,45 @@
   - startup-cong-ty-co-phan-5rtech
   - company-htx-po-my
   - startup-vun-art
+- id: tham-van-khong-gian-sang-tao-thanh-nien-2026
+  title: Tham vấn kết quả nghiên cứu mạng lưới không gian sáng tạo và sự tham gia của thanh thiếu niên vào đổi mới sáng tạo tại Đà Nẵng
+  start: '2026-12-02'
+  end: '2026-12-02'
+  time: 08:30–16:30
+  venue: Viện Nghiên cứu và Đào tạo Việt – Anh (VNUK), Đại học Đà Nẵng, 158A Lê Lợi, Hải Châu, Đà Nẵng
+  category: ecosystem
+  format: offline
+  organizer: 'VNUK, Đại học Đà Nẵng; UN-Habitat; Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC). Dự án "Thúc đẩy đổi mới sáng tạo của thanh niên và cộng đồng vì sự phát triển đô thị bền vững" do Fondation Botnar tài trợ'
+  organizer_ids:
+  - university-vien-nghien-cuu-va-dao-tao-viet-anh
+  - creator-un-habitat-vietnam
+  - government-trung-tam-doi-moi-sang-tao-da-nang
+  summary: 'Buổi tham vấn chuyên gia, giảng viên, đơn vị hỗ trợ, YBA Đà Nẵng và sinh viên về kết quả đánh giá mạng lưới không gian sáng tạo của thành phố và đề xuất lộ trình phát triển giai đoạn 2026–2030. Chuyên gia tư vấn Cung Trọng Cường thay mặt nhóm nghiên cứu trình bày dữ liệu đối chiếu từ 4 nguồn và 5 nhận định ban đầu, đề xuất cụ thể hóa mô hình hợp tác "3 Nhà" (DNIC – viện, trường – cộng đồng) với người trẻ là chủ thể cùng thiết kế. Buổi chiều thảo luận riêng về sự tham gia của thanh thiếu niên.'
+  highlights:
+  - title: Kết quả nghiên cứu được đưa ra tham vấn
+    items:
+    - 'Dữ liệu đối chiếu từ 4 nhóm nguồn: chỉ số và nghiên cứu độc lập (PII 2025 của Bộ KH&CN, Đà Nẵng đạt 47,20 điểm, hạng 8/34, đầu vào 56,15, đầu ra 38,25); văn bản pháp lý và danh mục của Sở KH&CN (39 thiết chế); khảo sát và quan sát thực địa tại trung tâm Đà Nẵng, Hội An, Quảng Phú; phỏng vấn sâu và tư liệu 4 chuyến kết nối phía Nam của YBA Đà Nẵng (08–11/2026).'
+    - 'Kiểm kê 7 nhóm không gian: công lập, vườn ươm và không gian của trường, makerspace, không gian quốc tế, không gian cấp phường, xã, coworking và quỹ đầu tư. Danh mục được đối chiếu giữa Sở KH&CN, bản đồ địa danh của ybadanang.com và danh bạ mở innovation.invietnam.vn.'
+    - 'Phân bố lệch: 28/30 điểm đổi mới sáng tạo trên bản đồ nằm ở lõi đô thị Đà Nẵng cũ, cả khu vực phía Nam mới có 2 điểm (Không gian sáng tạo Tam Kỳ và BQL KKT mở Chu Lai); vùng trung du, miền núi phía Tây chưa có điểm nào.'
+    - 'Chuỗi hỗ trợ mạnh ở khâu khơi nguồn (cuộc thi, workshop, cà phê kết nối) nhưng đứt gãy ở khâu thử nghiệm và chuyển tiếp ra thị trường: phòng lab tập trung trong trường, ít dự án được theo dõi và bàn giao sau cuộc thi.'
+  - title: Năm nhận định ban đầu đề nghị chuyên gia phản biện
+    items:
+    - 'Lệch pha đầu vào – đầu ra, cùng độ lệch phân bố giữa lõi đô thị và phía Nam.'
+    - 'Nên tách hai luồng hỗ trợ: nâng cấp kỹ thuật, thị trường cho DNNVV, HTX, sản phẩm OCOP và ươm tạo startup đổi mới sáng tạo.'
+    - 'Thiếu cầu nối đặt hàng thường xuyên giữa viện, trường (phòng lab, giảng viên, sinh viên cần đề tài thực tế) và bài toán của cộng đồng, doanh nghiệp.'
+    - 'Chính sách 2026 đã mở (14 chính sách hỗ trợ của thành phố) nhưng việc chia sẻ phòng lab, tài sản công, dữ liệu còn vướng vì thiếu hướng dẫn quy trình.'
+    - 'Các đơn vị quan tâm nhiều nhưng ít cam kết ở cấp có thẩm quyền: bố trí nhân sự chuyên trách, chia sẻ nguồn lực định kỳ, ký cam kết lãnh đạo còn hạn chế.'
+  - title: Đề xuất mô hình và dịch vụ của mạng lưới
+    items:
+    - 'Bốn phương án điều phối được so sánh; phương án gợi ý thảo luận là kết hợp một đầu mối (DNIC giữ hạ tầng dữ liệu, chính sách) với 3 cụm: viện, trường; vườn ươm, doanh nghiệp, YBA; địa phương, cộng đồng.'
+    - 'Sáu dịch vụ đề xuất, chọn tối đa 3 để làm trong 2027–2028: danh bạ mở và bản đồ dùng chung; cổng "đặt bài toán cộng đồng – nhận đề tài nghiên cứu"; mạng lưới cố vấn dùng chung; quy trình chuyển tiếp hai chiều; cơ chế đặt lịch dùng chung phòng lab, makerspace; chương trình đồng sáng tạo theo cụm địa bàn (Hội An, Quảng Phú, Điện Bàn, Phú Ninh).'
+    - 'Lộ trình: cuối 2026 chốt kiểm kê và khung hợp tác; 2027 thí điểm 2–3 dịch vụ và tuyến kết nối trung tâm – phía Nam; 2028 vận hành mạng lưới cố vấn, chia sẻ phòng lab; 2029–2030 mở rộng về vùng phía Tây và kết nối các không gian quốc tế.'
+  - title: Một số ý kiến tại phiên thảo luận
+    note: Ghi nhận từ ghi âm buổi sáng, chưa đối chiếu với biên bản của ban tổ chức.
+    items:
+    - 'Bảy đề xuất được một nhóm tổng hợp: mô hình hub chuyên ngành lõi và các điểm vệ tinh theo nhu cầu từng địa phương; "ngân hàng bài toán" làm cầu nối đặt hàng cho sinh viên; bộ quy trình dùng chung tài sản công và dữ liệu, kèm bản đồ dễ tiếp cận; hỗ trợ theo kết quả, có sản phẩm chạy được và khách hàng xác nhận; bộ chỉ số chung để đo lường; cơ chế lợi ích đối ứng để doanh nghiệp, khu vực tư cùng góp nguồn lực với nhà nước, có một đầu mối điều phối; kênh thanh niên, như câu lạc bộ cấp phường, xã, để người trẻ tự giải các thách thức địa phương.'
+    - 'Cần rà soát các cơ chế đang chồng chéo, chọn ưu tiên đầu tư vào lĩnh vực tạo được động lực và mô hình mẫu, vì nguồn lực có hạn.'
+    - 'Nhiều nhóm sinh viên bỏ dự án sau cuộc thi do thiếu kinh phí và thiếu người đồng hành; cần cơ chế để giảng viên hướng dẫn tiếp tục cùng nhóm.'
+    - 'Hỗ trợ đổi mới sáng tạo ở cấp phường còn mơ hồ sau khi chuyển về một đầu mối thành phố; cần làm rõ vai trò của phường, xã và của các đơn vị hỗ trợ tư nhân.'
+    - 'Nhóm nghiên cứu sẽ tổng hợp ý kiến vào biên bản kiểm chứng để hoàn thiện khung hợp tác và lộ trình 2026–2030; các đầu mối bổ sung dữ liệu còn thiếu trước 08/12/2026.'
+  source: https://vnuk.udn.vn

@@ -77,6 +77,8 @@ input[type=search]:focus,select:focus{border-color:var(--sea)}
 .list-plain{list-style:none;margin:16px 0 0;padding:0}
 .list-plain li{padding:14px 0;border-top:1px solid var(--line)}
 .list-plain li:first-child{border-top:0}
+.ev-hl{margin:10px 0 0;padding-left:20px}
+.ev-hl li{margin:0 0 10px;line-height:1.6}
 .date{font-weight:700;color:var(--sea)}
 
 /* Directory */
