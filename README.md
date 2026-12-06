@@ -3,10 +3,10 @@
 [![Kiểm tra dữ liệu](https://github.com/chuongnv/vietnam-innovation-ecosystem/actions/workflows/validate.yml/badge.svg)](https://github.com/chuongnv/vietnam-innovation-ecosystem/actions/workflows/validate.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green.svg)](data/LICENSE-CC-BY-4.0.txt)
-[![Hồ sơ](https://img.shields.io/badge/h%E1%BB%93%20s%C6%A1-2.177-orange.svg)](https://innovation.invietnam.vn)
+[![Hồ sơ](https://img.shields.io/badge/h%E1%BB%93%20s%C6%A1-2.000%2B-orange.svg)](https://innovation.invietnam.vn)
 [![Website](https://img.shields.io/badge/website-innovation.invietnam.vn-0a7.svg)](https://innovation.invietnam.vn)
 
-> **English:** An open, community-maintained directory of Vietnam's startup and innovation ecosystem: 2,177 profiles of startups, funds, incubators, universities, agencies and experts, plus events, opportunities and policies. Data lives as files in this repo, every change is validated automatically, and the whole dataset is free to reuse under CC BY 4.0. [Full English summary below](#english).
+> **English:** An open, community-maintained directory of Vietnam's startup and innovation ecosystem: over 2,000 profiles of startups, funds, incubators, universities, agencies and experts, plus events, opportunities and policies. Data lives as files in this repo, every change is validated automatically, and the whole dataset is free to reuse under CC BY 4.0. [Full English summary below](#english).
 
 <!-- TODO(Chuong): thêm ảnh hoặc GIF 10–15 giây trang Danh bạ (lọc + Tải CSV), lưu docs/demo.gif rồi bỏ dấu chú thích dòng dưới. -->
 <!-- ![Danh bạ: lọc và tải CSV](docs/demo.gif) -->
@@ -87,7 +87,7 @@ Mức xác minh: 999 hồ sơ chưa xác minh, 987 đã đối chiếu nguồn, 
 
 **Bản đồ hành chính thay đổi giữa chừng.** Năm 2025, Quảng Nam hợp nhất vào Đà Nẵng và nhiều tỉnh, thành được sắp xếp lại, trong khi dữ liệu nguồn vẫn ghi địa chỉ cũ.
 *Giải pháp:* giữ vùng dữ liệu `former-quang-nam` riêng để không mất nguồn gốc, nhưng khi dựng trang Đà Nẵng thì gộp cả hai vùng. Tổ chức sáp nhập được nối bằng quan hệ `merged_into`, trang hồ sơ hiện "Hợp nhất từ" và "Đã hợp nhất vào".
-*Kết quả:* trang Đà Nẵng hiện đủ 464 + 105 hồ sơ của thành phố mới, và lịch sử từng tổ chức vẫn truy được.
+*Kết quả:* trang Đà Nẵng hiện đủ hồ sơ của thành phố mới (Đà Nẵng cũ và khu vực Quảng Nam cũ), và lịch sử từng tổ chức vẫn truy được.
 
 ## Sơ đồ bộ dữ liệu
 
@@ -358,7 +358,7 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [GOVERNANCE.md](GOVERNANCE.md).
 
 **Why this map:** ecosystem information in Vietnam is scattered across incubator spreadsheets, city platforms, fan pages, policy documents and annual PDF reports, and past ecosystem maps were one-off publications. This project treats ecosystem data as open public infrastructure: a shared, sourced, continuously updated dataset that helps cities see and measure their ecosystems, helps investors and partners find startups beyond Hanoi and Ho Chi Minh City, and gives national policy makers comparable, evidence-based data.
 
-An open, community-maintained directory of Vietnam's startup and innovation ecosystem: 2,177 profiles of startups, funds, incubators, research institutes, universities, social impact businesses, government bodies and experts across Ho Chi Minh City, Da Nang, Hanoi, Hai Phong and 24 other provinces, plus innovation events (annual calendar), open calls, policies with implementation results, city growth benchmarks and a Vietnam AI market map. Website: https://innovation.invietnam.vn.
+An open, community-maintained directory of Vietnam's startup and innovation ecosystem: over 2,000 profiles of startups, funds, incubators, research institutes, universities, social impact businesses, government bodies and experts across Ho Chi Minh City, Da Nang, Hanoi, Hai Phong and 24 other provinces, plus innovation events (annual calendar), open calls, policies with implementation results, city growth benchmarks and a Vietnam AI market map. Website: https://innovation.invietnam.vn.
 
 Data lives as YAML and CSV files in this repository. Every change goes through a pull request, automated checks (schema, duplicates, references) and review. Each record carries a verification level and its sources.
 
