@@ -1,5 +1,11 @@
 # Ảnh chân dung chuyên gia
 
-Ảnh lấy từ hồ sơ công khai mà chính chuyên gia đăng trên nền tảng HOIP (hoip.sihub.gov.vn), chỉ dùng để nhận diện trong danh bạ. Ảnh thuộc quyền của người trong ảnh, **không** thuộc giấy phép CC BY 4.0. Muốn gỡ hoặc thay ảnh: gửi yêu cầu qua biểu mẫu trên GitHub; ảnh sẽ được gỡ ngay khi xác minh.
+Thư mục này hiện không chứa ảnh. Ngày 06/12/2026, toàn bộ 40 ảnh chuyên gia lấy từ nền tảng HOIP (hoip.sihub.gov.vn) đã được gỡ để tuân thủ quy định bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP): ảnh chân dung là dữ liệu cá nhân, việc người trong ảnh đăng lên HOIP không đồng nghĩa với việc đồng ý cho bản đồ này sử dụng lại.
 
-Quy cách: 160 × 160 px, WebP, tên tệp trùng `id` của hồ sơ.
+Quy tắc từ nay:
+
+- Chỉ thêm ảnh khi chính người trong ảnh gửi ảnh hoặc đồng ý bằng văn bản (email, biểu mẫu GitHub), có ghi lại nguồn đồng ý.
+- Không lấy ảnh từ nền tảng, mạng xã hội hay trang của bên thứ ba.
+- Hồ sơ không có ảnh hiển thị chữ cái đầu của tên.
+
+Quy cách khi có ảnh được đồng ý: 160 × 160 px, WebP, tên tệp trùng `id` của hồ sơ. Ảnh thuộc quyền của người trong ảnh, không thuộc giấy phép CC BY 4.0.

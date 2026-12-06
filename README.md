@@ -249,7 +249,7 @@ data/
   site.yaml                # nhận diện của trang: mô tả, hồ sơ của dự án trên các nền tảng
   LICENSE.md
 logos/                     # logo tổ chức (nhãn hiệu của chủ sở hữu, không thuộc CC BY)
-photos/                    # ảnh chuyên gia (thuộc người trong ảnh, không thuộc CC BY)
+photos/                    # ảnh chuyên gia: chỉ ảnh có đồng ý của người trong ảnh (hiện trống)
 schema/                    # quy tắc dữ liệu: hồ sơ, cơ hội, danh mục lĩnh vực
 tools/validate.py          # kiểm tra schema, trùng lặp, tham chiếu, sự kiện
 tools/build.py             # dựng trang tĩnh, JSON, CSV, GeoJSON, sitemap, ảnh chia sẻ
