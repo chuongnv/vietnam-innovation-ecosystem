@@ -1,6 +1,15 @@
 # Bản đồ hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam
 
-*Vietnam Startup & Innovation Ecosystem Map — [English summary below](#english).*
+[![Kiểm tra dữ liệu](https://github.com/chuongnv/vietnam-innovation-ecosystem/actions/workflows/validate.yml/badge.svg)](https://github.com/chuongnv/vietnam-innovation-ecosystem/actions/workflows/validate.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green.svg)](data/LICENSE-CC-BY-4.0.txt)
+[![Hồ sơ](https://img.shields.io/badge/h%E1%BB%93%20s%C6%A1-2.000%2B-orange.svg)](https://innovation.invietnam.vn)
+[![Website](https://img.shields.io/badge/website-innovation.invietnam.vn-0a7.svg)](https://innovation.invietnam.vn)
+
+> **English:** An open, community-maintained directory of Vietnam's startup and innovation ecosystem: over 2,000 profiles of startups, funds, incubators, universities, agencies and experts, plus events, opportunities and policies. Data lives as files in this repo, every change is validated automatically, and the whole dataset is free to reuse under CC BY 4.0. [Full English summary below](#english).
+
+<!-- TODO(Chuong): thêm ảnh hoặc GIF 10–15 giây trang Danh bạ (lọc + Tải CSV), lưu docs/demo.gif rồi bỏ dấu chú thích dòng dưới. -->
+<!-- ![Danh bạ: lọc và tải CSV](docs/demo.gif) -->
 
 Danh bạ mở về startup, quỹ, vườn ươm, không gian sáng tạo, trường, viện, cơ quan nhà nước, chuyên gia, sự kiện, cơ hội và chính sách khởi nghiệp đổi mới sáng tạo ở Việt Nam. Dữ liệu là các tệp văn bản trong kho này: ai cũng đề xuất sửa được, mọi thay đổi đều được kiểm tra tự động, duyệt và lưu lịch sử.
 
@@ -57,6 +66,28 @@ Chi phí thấp, lợi ích tích lũy: mỗi đóng góp nhỏ (một hồ sơ,
 Mức xác minh: 999 hồ sơ chưa xác minh, 987 đã đối chiếu nguồn, 191 được đơn vị hỗ trợ xác nhận. Cộng đồng giúp được nhiều nhất ở việc bổ sung, xác nhận hồ sơ: xem [Cách đóng góp](CONTRIBUTING.md).
 
 **Bổ sung gần đây (11–12/2026):** 95 thành viên mạng lưới VNEI (trường và trung tâm khởi nghiệp trong trường); 78 trường đại học, học viện kèm logo; mạng lưới đối tác NSSC; hệ sinh thái doanh nghiệp tạo tác động xã hội (Sách trắng SIB 2023 của AED – UNDP, dự án ISEE-COVID, 32 doanh nghiệp xã hội được CSIP hỗ trợ, SIB Connect); chương trình SIC của BK Holdings; Trung tâm ĐMST BSR; VUSTA, VIFOTEC và Hội thi Sáng tạo kỹ thuật toàn quốc; mô tả tiếng Anh cho hơn 1.000 hồ sơ; hồ sơ được xếp về đúng tỉnh, thành sau sắp xếp đơn vị hành chính.
+
+## Ai đang dùng
+
+- **Đơn vị hỗ trợ khởi nghiệp** tự xác nhận hồ sơ của mình và của startup họ ươm tạo: 191 hồ sơ đã được xác nhận theo cách này.
+- **Người đọc website** dùng Danh bạ, trang địa phương và Bản đồ AI để tìm đối tác, nhà đầu tư, chương trình hỗ trợ.
+- **Người dùng lại dữ liệu** tải CSV, JSON, GeoJSON tại [trang Dữ liệu](https://innovation.invietnam.vn/du-lieu/) để làm báo cáo, nghiên cứu, bản đồ riêng.
+
+<!-- TODO(Chuong): bổ sung số liệu vận hành khi có:
+- lượt truy cập/tháng (Cloudflare Web Analytics)
+- lượt tải bộ dữ liệu (Cloudflare Analytics, đường dẫn /du-lieu/)
+- số người đóng góp và số PR đã gộp (GitHub → Insights → Contributors, Pulse)
+- tên đơn vị đã dùng dữ liệu trong báo cáo hoặc chương trình (có sự đồng ý) -->
+
+## Bài toán kỹ thuật đã giải
+
+**Một tổ chức, nhiều cách viết tên.** Dữ liệu gộp từ nhiều nguồn nên cùng một đơn vị có thể xuất hiện dưới nhiều tên, ví dụ có hoặc không có "Trường", "ĐH" hay "Đại học", có hoặc không có "Công ty cổ phần", viết có dấu hoặc không dấu. Nếu chỉ so khớp chính xác, bản đồ sẽ đầy hồ sơ trùng.
+*Giải pháp:* `tools/validate.py` chuẩn hóa tên trước khi so (bỏ dấu, mở rộng viết tắt như ĐH, ĐMST, bỏ "Công ty cổ phần", "TNHH", "JSC"…), rồi coi hai tên là có thể trùng khi giống nhau trên 85% theo ký tự hoặc trùng từ 75% trở lên. Cặp nào thực sự là hai đơn vị khác nhau được ghi vào `not-duplicates.csv` của từng địa phương. Website và id cũng không được trùng.
+*Kết quả:* mọi Pull Request phải qua bước kiểm tra này trong CI trước khi gộp, nên trùng lặp bị chặn ngay lúc đóng góp chứ không phải dọn sau.
+
+**Bản đồ hành chính thay đổi giữa chừng.** Năm 2025, Quảng Nam hợp nhất vào Đà Nẵng và nhiều tỉnh, thành được sắp xếp lại, trong khi dữ liệu nguồn vẫn ghi địa chỉ cũ.
+*Giải pháp:* giữ vùng dữ liệu `former-quang-nam` riêng để không mất nguồn gốc, nhưng khi dựng trang Đà Nẵng thì gộp cả hai vùng. Tổ chức sáp nhập được nối bằng quan hệ `merged_into`, trang hồ sơ hiện "Hợp nhất từ" và "Đã hợp nhất vào".
+*Kết quả:* trang Đà Nẵng hiện đủ hồ sơ của thành phố mới (Đà Nẵng cũ và khu vực Quảng Nam cũ), và lịch sử từng tổ chức vẫn truy được.
 
 ## Sơ đồ bộ dữ liệu
 
@@ -327,7 +358,7 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [GOVERNANCE.md](GOVERNANCE.md).
 
 **Why this map:** ecosystem information in Vietnam is scattered across incubator spreadsheets, city platforms, fan pages, policy documents and annual PDF reports, and past ecosystem maps were one-off publications. This project treats ecosystem data as open public infrastructure: a shared, sourced, continuously updated dataset that helps cities see and measure their ecosystems, helps investors and partners find startups beyond Hanoi and Ho Chi Minh City, and gives national policy makers comparable, evidence-based data.
 
-An open, community-maintained directory of Vietnam's startup and innovation ecosystem: 2,177 profiles of startups, funds, incubators, research institutes, universities, social impact businesses, government bodies and experts across Ho Chi Minh City, Da Nang, Hanoi, Hai Phong and 24 other provinces, plus innovation events (annual calendar), open calls, policies with implementation results, city growth benchmarks and a Vietnam AI market map. Website: https://innovation.invietnam.vn.
+An open, community-maintained directory of Vietnam's startup and innovation ecosystem: over 2,000 profiles of startups, funds, incubators, research institutes, universities, social impact businesses, government bodies and experts across Ho Chi Minh City, Da Nang, Hanoi, Hai Phong and 24 other provinces, plus innovation events (annual calendar), open calls, policies with implementation results, city growth benchmarks and a Vietnam AI market map. Website: https://innovation.invietnam.vn.
 
 Data lives as YAML and CSV files in this repository. Every change goes through a pull request, automated checks (schema, duplicates, references) and review. Each record carries a verification level and its sources.
 
