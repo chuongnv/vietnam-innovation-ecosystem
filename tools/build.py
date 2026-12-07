@@ -1718,7 +1718,7 @@ _redir = ["# Đường dẫn hồ sơ cũ /a/<id>/: trang chuyển tiếp trong 
 for _a in actors:
     new = f"{SITE_ROOT}{apath(_a['id'])}"
     stub = (f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{e(_a["name"]["vi"])}</title>'
-            f'<meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}/{apath(_a["id"])}">'
+            f'<link rel="canonical" href="{SITE_URL}/{apath(_a["id"])}">'
             f'<meta http-equiv="refresh" content="0; url={new}"></head><body><a href="{new}">{e(_a["name"]["vi"])}</a></body></html>')
     os.makedirs(os.path.join(OUT, "a", _a["id"]), exist_ok=True)
     open(os.path.join(OUT, "a", _a["id"], "index.html"), "w", encoding="utf-8").write(stub)
