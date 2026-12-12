@@ -1,0 +1,22 @@
+id: international-acca
+name:
+  vi: Hiệp hội Kế toán Công chứng Anh Quốc
+  en: ACCA
+alt_names:
+- Association of Chartered Certified Accountants
+type: international
+categories:
+- Hiệp hội nghề nghiệp
+- Nhân lực tài chính
+sectors:
+- fintech
+website: https://www.accaglobal.com
+description:
+  vi: Hiệp hội nghề nghiệp kế toán, tài chính quốc tế. Đồng tổ chức Diễn đàn VIFC-DN 2026 và ký biên bản ghi nhớ hợp tác với Cơ quan điều hành VIFC-DN ngày 18/9/2026.
+  en: International professional body for accountancy and finance. It co-hosted the VIFC-DN Forum 2026 and signed an MoU with the VIFC-DN Executive Agency on 18 September 2026.
+region: quoc-te
+verification:
+  level: unverified
+sources:
+- vcci.com.vn
+source_url: https://www.vcci.com.vn/tin-tuc/da-nang-tao-loi-the-tu-khung-phap-ly-vuot-troi-cho-trung-tam-tai-chinh-quoc-te

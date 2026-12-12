@@ -268,3 +268,75 @@
   links:
   - label: Bài tường thuật – Tạp chí Năng lượng sạch Việt Nam
     url: https://nangluongsachvietnam.vn/d6/vi-VN/news/Trao-chung-nhan-thanh-vien-va-cong-bo-san-pham-cua-Trung-tam-tai-chinh-quoc-te-Viet-Nam-tai-Da-Nang-6-1954-37322
+- id: hoi-nghi-chuyen-gia-tri-thuc-kieu-bao-da-nang-2026
+  title: Hội nghị Chuyên gia, trí thức người Việt Nam ở nước ngoài đồng hành cùng sự phát triển của thành phố Đà Nẵng
+  start: '2026-12-12'
+  venue: Grand Ballroom, Khách sạn Crowne Plaza Da Nang City Centre, 17 Quang Trung, Đà Nẵng
+  category: ecosystem
+  format: in_person
+  organizer: UBND TP Đà Nẵng; Sở Ngoại vụ Đà Nẵng; Ủy ban Nhà nước về người Việt Nam ở nước ngoài (Bộ Ngoại giao)
+  organizer_ids:
+  - government-ubnd-thanh-pho-da-nang
+  - government-so-ngoai-vu-da-nang
+  - government-uy-ban-nha-nuoc-ve-nguoi-viet-nam-o-nuoc-ngoai
+  summary: 'Khoảng 100 đại biểu, gồm chuyên gia, trí thức, doanh nhân kiều bào từ Hoa Kỳ, Nhật Bản, Pháp, Hàn Quốc, Áo, Úc, Singapore. Hai chuyên đề: kiều bào hiến kế phát triển Trung tâm tài chính quốc tế Việt Nam tại Đà Nẵng (tài chính xanh, tín chỉ carbon, dữ liệu, vốn quốc tế); kiều bào đóng góp vào khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số, vi mạch bán dẫn (nghiên cứu xuất sắc, AI, kiểm thử bán dẫn, hàng không tiên tiến, vật liệu MOF, du lịch thông minh). 8 tham luận, 6 ý kiến thảo luận; khảo sát Khu Công nghệ cao và Công viên phần mềm số 2.'
+  speakers_label: Diễn giả
+  speakers:
+  - name: Huỳnh Liên Phương
+    title: Chánh Văn phòng Cơ quan điều hành VIFC-DN; dẫn đề, kết luận Chuyên đề 1
+    org: VIFC-DN
+    org_id: government-vifc-dn
+  - name: GS Augustine Hà Tôn Vinh (Hoa Kỳ)
+    title: Tham luận – VIFC-DN, điểm đến tài chính mới của thế giới
+    org: Stellar Management Corp
+  - name: Nguyễn Phạm Kim Ngân (Sophie Nguyễn)
+    title: Tham luận – VIFC-DN xanh từ gốc
+    org: NEPA, C4IR, GLC Institute
+  - name: Tống Thị Kim Giao (Nhật Bản)
+    title: Tham luận – doanh nhân Việt tại Nhật, tín chỉ carbon và tài chính xanh
+    org: Hiệp hội Doanh nghiệp Việt Nam tại Nhật Bản
+    org_id: international-vjba
+  - name: Nguyễn Trường Sơn
+    title: Thảo luận – tài chính bền vững và công nghệ chiến lược
+    org: Hiệp hội Luật và Quản trị Phát triển bền vững Quốc tế
+  - name: Võ Quốc Phương Thảo (Singapore)
+    title: Thảo luận – kinh nghiệm Singapore
+    org: S&P Global
+    org_id: international-sp-global
+  - name: Lê Thị Thục
+    title: Phó Giám đốc Sở KH&CN; dẫn đề, kết luận Chuyên đề 2
+    org: Sở Khoa học và Công nghệ Đà Nẵng
+    org_id: government-so-khoa-hoc-va-cong-nghe
+  - name: GS.TS Bùi Quốc Tính (Nhật Bản)
+    title: Tham luận – năng lực nghiên cứu xuất sắc thực chất
+    org: Viện Nghiên cứu Tính toán Kỹ thuật Duy Tân
+    org_id: research-vien-nghien-cuu-tinh-toan-ky-thuat-duy-tan
+  - name: GS.TSKH Lê Thành Nhân (Pháp)
+    title: Tham luận – vai trò đại học, hệ sinh thái AI và dữ liệu lớn
+    org: Viện Công nghệ Quốc tế DNIIT
+    org_id: research-vien-cong-nghe-quoc-te-dniit
+  - name: Dương Minh Tiến (Hàn Quốc)
+    title: Tham luận – hệ sinh thái bán dẫn, mạng lưới chuyên gia kiều bào
+    org: VSAP Lab
+    org_id: startup-vsap-lab
+  - name: TS Nguyễn Đình Quốc Thắng (Áo)
+    title: Tham luận – từ phòng thử nghiệm tiền silicon đến trung tâm kiểm thử thông minh
+    org: EMAcademy – AutoNxT.AI
+  - name: PGS.TS Nguyễn Thiện Tống
+    title: Tham luận – vận chuyển hàng không tiên tiến cho Đà Nẵng
+    org: Trường Đại học Văn Lang
+    org_id: university-truong-dai-hoc-van-lang
+  - name: TS Đoàn Văn Huấn (Úc)
+    title: Thảo luận – Đà Nẵng làm trung tâm vật liệu MOF
+    org: Đại học Quốc gia Úc
+    org_id: international-australian-national-university
+  - name: ThS Vũ Văn Cảnh (Úc)
+    title: Thảo luận – hợp tác Đà Nẵng – Gold Coast về du lịch thông minh, AI
+  - name: Đặng Nguyễn Duy Khoa (Hoa Kỳ)
+    title: Thảo luận – nền tảng vận hành du lịch tích hợp AI
+  - name: Cao Thanh Định (Nhật Bản)
+    title: Thảo luận – thu hút doanh nghiệp công nghệ vừa và nhỏ Nhật Bản
+    org: Hiệp hội Doanh nghiệp Việt Nam tại Nhật Bản
+    org_id: international-vjba
+  speakers_source: https://drive.google.com/drive/folders/1aV_eKGw4BbYseFWRyLQHt4Te_IDCuuGO
+  source: https://drive.google.com/drive/folders/1aV_eKGw4BbYseFWRyLQHt4Te_IDCuuGO
