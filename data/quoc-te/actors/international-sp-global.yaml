@@ -1,0 +1,19 @@
+id: international-sp-global
+name:
+  vi: S&P Global
+alt_names:
+- S&P Global Ratings
+type: international
+categories:
+- Dữ liệu, xếp hạng tài chính
+sectors:
+- fintech
+website: https://www.spglobal.com
+description:
+  vi: Tập đoàn dữ liệu, xếp hạng tín nhiệm và chỉ số tài chính toàn cầu. Chuyên gia của S&P Global tại Singapore chia sẻ kinh nghiệm phát triển trung tâm tài chính quốc tế tại hội nghị kiều bào ở Đà Nẵng (12/2026).
+  en: Global provider of financial data, credit ratings and indices. Its Singapore-based expert shared lessons for building an international financial centre at the overseas Vietnamese conference in Da Nang (December 2026).
+region: quoc-te
+verification:
+  level: unverified
+sources:
+- Chương trình Hội nghị chuyên gia, trí thức người Việt Nam ở nước ngoài (12/2026)

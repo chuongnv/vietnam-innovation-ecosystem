@@ -1,0 +1,23 @@
+id: research-vien-nghien-cuu-tinh-toan-ky-thuat-duy-tan
+name:
+  vi: Viện Nghiên cứu Tính toán Kỹ thuật Duy Tân
+  en: Duy Tan Research Institute for Computational Engineering
+alt_names:
+- DTRICE
+type: research
+categories:
+- Viện nghiên cứu
+- Cơ học tính toán
+sectors:
+- deeptech
+website: https://dtrice.duytan.edu.vn/
+description:
+  vi: Viện nghiên cứu thuộc Đại học Duy Tân, thành lập tháng 1/2021, theo ba hướng cơ học tính toán là cơ sinh học, cơ học vật rắn và kết cấu, địa cơ học. Viện trưởng là GS.TS Bùi Quốc Tính.
+  en: Research institute of Duy Tan University, founded in January 2021, working in three areas of computational mechanics - biomechanics, solid and structural mechanics, and geomechanics. Its director is Prof. Bui Quoc Tinh.
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- duytan.edu.vn (12/2026)
+- dtrice.duytan.edu.vn (12/2026)
+source_url: https://duytan.edu.vn/dtu-institutes-for-research
