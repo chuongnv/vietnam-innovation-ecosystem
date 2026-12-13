@@ -1,15 +1,21 @@
 id: support-org-csip
 name:
-  vi: Trung tâm Hỗ trợ Sáng kiến Phát triển Cộng đồng (CSIP)
+  vi: Trung tâm Hỗ trợ Sáng kiến Phục vụ Cộng đồng (CSIP)
+  en: Centre for Social Initiatives Promotion (CSIP)
 alt_names:
 - CSIP
+- Trung tâm Hỗ trợ Sáng kiến Phát triển Cộng đồng (CSIP)
 type: support_org
 description:
-  vi: Tổ chức hỗ trợ doanh nghiệp xã hội, khởi nghiệp tạo tác động.
-  en: An organisation supporting social enterprises and impact startups.
+  vi: Tổ chức khoa học công nghệ thuộc Liên hiệp các Hội KH&KT Việt Nam, thành lập 2008, thúc đẩy doanh nghiệp xã hội và kinh doanh tạo tác động xã hội; đơn vị thực hiện báo cáo nghiên cứu về các tổ chức hỗ trợ SIB (UNDP, 2025).
+  en: Science and technology organisation under VUSTA, founded 2008, promoting social enterprises and social impact businesses; authored the 2025 UNDP study on SIB support organisations.
 region: ha-noi
 verification:
   level: source_checked
 sources:
 - NSSC – Mạng lưới đối tác (nssc.gov.vn, 11/2026)
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
 source_url: https://nssc.gov.vn/ve-chung-toi/mang-luoi-doi-tac
+categories:
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)
+founded: 2008

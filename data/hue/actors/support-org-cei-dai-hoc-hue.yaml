@@ -4,6 +4,7 @@ name:
 alt_names:
 - CEI-HueUni
 - CEI Huế
+- Trung tâm Khởi nghiệp và Đổi mới sáng tạo - Đại học Huế
 type: support_org
 description:
   vi: Đơn vị hỗ trợ khởi nghiệp, đổi mới sáng tạo của Đại học Huế.
@@ -13,4 +14,7 @@ verification:
   level: source_checked
 sources:
 - NSSC – Mạng lưới đối tác (nssc.gov.vn, 11/2026)
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
 source_url: https://nssc.gov.vn/ve-chung-toi/mang-luoi-doi-tac
+categories:
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)

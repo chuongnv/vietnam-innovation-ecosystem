@@ -4,6 +4,7 @@ name:
 alt_names:
 - RMIT Vietnam
 - RMIT University Vietnam
+- Đại học RMIT
 type: university
 website: https://www.rmit.edu.vn/
 description:
@@ -14,4 +15,7 @@ verification:
   level: source_checked
 sources:
 - NSSC – Mạng lưới đối tác (nssc.gov.vn, 11/2026)
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
 source_url: https://nssc.gov.vn/ve-chung-toi/mang-luoi-doi-tac
+categories:
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)

@@ -1,0 +1,15 @@
+id: support-org-cong-thong-tin-ho-tro-hoc-sinh-sinh-vien-khoi-nghiep
+name:
+  vi: Cổng thông tin Hỗ trợ học sinh, sinh viên khởi nghiệp
+type: support_org
+categories:
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)
+description:
+  vi: 'Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB) theo báo cáo UNDP 2025; hoạt động ở các chức năng: chính sách, nhận thức, văn hóa và thị trường, nhân lực, dịch vụ hỗ trợ và hạ tầng, thông tin và dữ liệu.'
+  en: 'Social impact business (SIB) support organisation listed in the 2025 UNDP report; active in: policy, awareness, culture and markets, human capital, support services and infrastructure, information and data.'
+region: viet-nam
+verification:
+  level: source_checked
+sources:
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
+source_url: https://www.undp.org/vi/vietnam/publications/bao-cao-nghien-cuu-thuc-day-su-phat-trien-cua-cac-chuc-ho-tro-kinh-doanh-tao-tac-dong-xa-hoi-tai-viet-nam
