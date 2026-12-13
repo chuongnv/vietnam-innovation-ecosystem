@@ -7,11 +7,11 @@
 - id: fintech
   vi: Tài chính số
   en: Fintech
-  keywords: fintech|tai chinh|thanh toan|payment|ngan hang|\bbank|vi dien tu|\bwallet|bao hiem|insur|ke toan|accounting|chung khoan|securities|cho vay|\bloan|remittance|chuyen tien|hoan tien|cashback
+  keywords: fintech|tai chinh|thanh toan|payment|ngan hang|\bbank|vi dien tu|\bwallet|bao hiem|insur|\bke toan\b|accounting|chung khoan|securities|cho vay|\bloan|remittance|chuyen tien|hoan tien|cashback
 - id: web3
   vi: Web3, blockchain
   en: Web3, blockchain
-  keywords: web3|blockchain|chuoi khoi|crypto|\btokens?\b|tokeni|\bdefi\b|\bnft|stablecoin|on-chain|tren chuoi|solana|ethereum|\bdao\b
+  keywords: web3|blockchain|chuoi khoi|crypto|\btokens?\b|tokeni|\bdefi\b|\bnft|stablecoin|on-chain|tren chuoi|solana|ethereum
 - id: commerce
   vi: Thương mại, bán lẻ
   en: Commerce, retail
@@ -31,7 +31,7 @@
 - id: tourism
   vi: Du lịch, văn hóa
   en: Tourism, culture
-  keywords: du lich|travel|\btours?\b|tourism|homestay|khach san|\bhotels?\b|van hoa|culture|di san|heritage|lang nghe|thu cong|handcraft|nghe thuat|\bart\b|am thuc|farmstay|luu tru
+  keywords: du lich|travel|\btours?\b|tourism|homestay|khach san|\bhotels?\b|van hoa|culture|di san|heritage|lang nghe|thu cong|handcraft|nghe thuat|\bart\b|am thuc|farmstay|co so luu tru|dich vu luu tru|hospitality
 - id: climate
   vi: Năng lượng, môi trường
   en: Energy, climate

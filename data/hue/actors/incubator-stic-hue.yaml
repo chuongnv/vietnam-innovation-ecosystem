@@ -1,0 +1,26 @@
+id: incubator-stic-hue
+name:
+  vi: Trung tâm Khoa học, Công nghệ và Đổi mới sáng tạo thành phố Huế
+alt_names:
+- STIC Huế
+- HueSTI
+- Trung tâm Khoa học, Công nghệ và Đổi mới sáng tạo
+type: incubator
+sectors:
+- agrifood
+- tourism
+- climate
+website: https://stic.hue.gov.vn
+description:
+  vi: Đơn vị sự nghiệp khoa học và công nghệ trực thuộc Sở Khoa học và Công nghệ thành phố Huế. Nghiên cứu, tham mưu cho thành phố về khoa học, công nghệ; chuyển giao công nghệ; dịch vụ tiêu chuẩn, đo lường, chất lượng, sở hữu trí tuệ; vận hành phòng thí nghiệm dùng chung; quản lý, phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo của Huế, tư vấn, đào tạo và ươm tạo doanh nghiệp.
+  en: Public science and technology centre under the Hue City Department of Science and Technology. It advises the city on science and technology, transfers technology, provides standards, metrology, quality and intellectual property services, runs a shared laboratory, and manages Hue's innovative startup ecosystem, including advisory, training and business incubation.
+address: 118 Nguyễn Văn Linh, phường Hương An, thành phố Huế
+region: hue
+verification:
+  level: org_confirmed
+  date: '2026-12-13'
+  by: Người của tổ chức, gửi qua Issue #12
+sources:
+- Issue #12 trên GitHub (người của tổ chức gửi)
+- stic.hue.gov.vn (12/2026)
+source_url: https://github.com/chuongnv/vietnam-innovation-ecosystem/issues/12
