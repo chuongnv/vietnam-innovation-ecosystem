@@ -476,9 +476,9 @@ write("danh-ba/index.html", page("Danh bạ", dir_body, "dir", scripts=["map.js"
 
 # ---------- trang từng tác nhân ----------
 VIE_TYPE = {"research": "Viện, tổ chức KH&CN", "expert": "Chuyên gia", "startup": "Startup", "fund": "Quỹ đầu tư", "incubator": "Vườn ươm", "accelerator": "Chương trình tăng tốc", "space": "Không gian đổi mới sáng tạo", "support_org": "Tổ chức hỗ trợ khởi nghiệp", "university": "Trường, viện", "government": "Cơ quan nhà nước", "company": "Doanh nghiệp", "international": "Đối tác quốc tế", "community": "Cộng đồng", "media": "Truyền thông", "creator": "Dự án sáng tạo"}
-# Vùng: 4 thành phố có trang riêng, khu vực Quảng Nam cũ, rồi các tỉnh, thành còn lại trong 34 đơn vị hành chính cấp tỉnh
+# Vùng: 4 thành phố có trang riêng, rồi các tỉnh, thành còn lại trong 34 đơn vị hành chính cấp tỉnh
 # (Nghị quyết 202/2025/QH15), sau cùng là viet-nam (chưa rõ tỉnh hoặc cấp quốc gia) và quoc-te. Thứ tự này là thứ tự bảng thống kê.
-REGION_VI = {"da-nang": "Đà Nẵng", "former-quang-nam": "Khu vực Quảng Nam cũ", "ho-chi-minh": "TP. Hồ Chí Minh", "ha-noi": "Hà Nội",
+REGION_VI = {"da-nang": "Đà Nẵng", "ho-chi-minh": "TP. Hồ Chí Minh", "ha-noi": "Hà Nội",
              "hai-phong": "Hải Phòng",
              "an-giang": "An Giang", "bac-ninh": "Bắc Ninh", "ca-mau": "Cà Mau", "can-tho": "Cần Thơ", "cao-bang": "Cao Bằng", "dak-lak": "Đắk Lắk",
              "dien-bien": "Điện Biên", "dong-nai": "Đồng Nai", "dong-thap": "Đồng Tháp", "gia-lai": "Gia Lai", "ha-tinh": "Hà Tĩnh", "hue": "Huế",
@@ -809,7 +809,7 @@ BENCH = {}
 _bp = os.path.join(ROOT, "data", "benchmarks", "startupblink-2026.yaml")
 if os.path.exists(_bp):
     BENCH = yaml.safe_load(open(_bp, encoding="utf-8"))
-CITY_REGIONS = {"ho-chi-minh": ["ho-chi-minh"], "ha-noi": ["ha-noi"], "da-nang": ["da-nang", "former-quang-nam"], "hai-phong": ["hai-phong"]}
+CITY_REGIONS = {"ho-chi-minh": ["ho-chi-minh"], "ha-noi": ["ha-noi"], "da-nang": ["da-nang"], "hai-phong": ["hai-phong"]}
 
 def money(v):
     if v is None: return "–"
@@ -2405,7 +2405,7 @@ def wheel_svg(pool, title, subtitle, absolute=False):
                f'<text x="{C}" y="{W + 56}" text-anchor="middle" font-size="15" fill="#4A5F61">{e(subtitle)}</text>')
     out.append("</svg>")
     return "\n".join(out), counts, nst
-WHEELS = [("viet-nam", "Việt Nam", None), ("ho-chi-minh", "TP. Hồ Chí Minh", ["ho-chi-minh"]), ("ha-noi", "Hà Nội", ["ha-noi"]), ("da-nang", "Đà Nẵng", ["da-nang", "former-quang-nam"])]
+WHEELS = [("viet-nam", "Việt Nam", None), ("ho-chi-minh", "TP. Hồ Chí Minh", ["ho-chi-minh"]), ("ha-noi", "Hà Nội", ["ha-noi"]), ("da-nang", "Đà Nẵng", ["da-nang"])]
 wh_tabs, wh_panes = "", ""
 if ENABLE_ECOSYSTEM_MAPS: os.makedirs(os.path.join(OUT, "ban-do-he-sinh-thai"), exist_ok=True)
 for k, (wid, wname, regs) in enumerate(WHEELS):

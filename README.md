@@ -55,8 +55,7 @@ Chi phí thấp, lợi ích tích lũy: mỗi đóng góp nhỏ (một hồ sơ,
 | Khu vực | Hồ sơ | Startup | Sự kiện | Cơ hội |
 | --- | --- | --- | --- | --- |
 | TP. Hồ Chí Minh | 1.028 | 239 | 34 | 7 |
-| Đà Nẵng | 464 | 283 | 15 | 29 |
-| Khu vực Quảng Nam cũ (thuộc Đà Nẵng) | 105 | 0 | – | – |
+| Đà Nẵng (gồm Quảng Nam cũ) | 569 | 283 | 15 | 29 |
 | Hà Nội | 143 | 20 | 11 | 3 |
 | Hải Phòng | 14 | 6 | 0 | 0 |
 | 24 tỉnh, thành khác (Thái Nguyên, Đồng Nai, Vĩnh Long, Nghệ An, Đắk Lắk, Cần Thơ, Huế…) | 86 | 16 | 0 | 0 |
@@ -86,8 +85,8 @@ Mức xác minh: 999 hồ sơ chưa xác minh, 987 đã đối chiếu nguồn, 
 *Kết quả:* mọi Pull Request phải qua bước kiểm tra này trong CI trước khi gộp, nên trùng lặp bị chặn ngay lúc đóng góp chứ không phải dọn sau.
 
 **Bản đồ hành chính thay đổi giữa chừng.** Năm 2025, Quảng Nam hợp nhất vào Đà Nẵng và nhiều tỉnh, thành được sắp xếp lại, trong khi dữ liệu nguồn vẫn ghi địa chỉ cũ.
-*Giải pháp:* giữ vùng dữ liệu `former-quang-nam` riêng để không mất nguồn gốc, nhưng khi dựng trang Đà Nẵng thì gộp cả hai vùng. Tổ chức sáp nhập được nối bằng quan hệ `merged_into`, trang hồ sơ hiện "Hợp nhất từ" và "Đã hợp nhất vào".
-*Kết quả:* trang Đà Nẵng hiện đủ hồ sơ của thành phố mới (Đà Nẵng cũ và khu vực Quảng Nam cũ), và lịch sử từng tổ chức vẫn truy được.
+*Giải pháp:* trường `region` chỉ ghi theo 34 tỉnh, thành sau sáp nhập (hồ sơ ở Quảng Nam cũ ghi `da-nang`); địa chỉ cũ giữ nguyên trong `address` để không mất nguồn gốc. Tổ chức sáp nhập được nối bằng quan hệ `merged_into`, trang hồ sơ hiện "Hợp nhất từ" và "Đã hợp nhất vào".
+*Kết quả:* trang Đà Nẵng hiện đủ hồ sơ của thành phố mới, không phải mở thêm vùng riêng cho mỗi lần sáp nhập, và lịch sử từng tổ chức vẫn truy được.
 
 ## Sơ đồ bộ dữ liệu
 
