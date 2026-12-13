@@ -1,0 +1,16 @@
+id: company-meganet
+name:
+  vi: MegaNet – Công nghệ Nguồn mở Thế hệ mới
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Cung cấp giải pháp phủ sóng wifi miễn phí tại nơi công cộng (trường học, bệnh viện, bến xe…), giảm chi phí kết nối cho sinh viên và người thu nhập thấp.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/cong-ty-co-phan-cong-nghe-nguon-mo-the-he-moi-meganet-7.html

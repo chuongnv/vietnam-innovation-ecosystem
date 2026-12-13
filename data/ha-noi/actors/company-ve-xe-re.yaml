@@ -1,0 +1,18 @@
+id: company-ve-xe-re
+name:
+  vi: Công ty Cổ phần Vé Xe Rẻ
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://vexere.com
+description:
+  vi: Nền tảng thông tin và đặt vé xe khách trực tuyến, giúp hành khách tránh xếp hàng, vé chợ đen và “xe dù”, đặc biệt dịp Tết.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/cong-ty-co-phan-ve-xe-re-3.html

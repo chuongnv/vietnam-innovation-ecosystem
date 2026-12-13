@@ -1,0 +1,16 @@
+id: company-ho-tro-nghien-internet
+name:
+  vi: Chương trình Hỗ trợ thanh thiếu niên nghiện Internet
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Mô hình ứng dụng tâm lý học để đánh giá, can thiệp và phòng ngừa nghiện Internet ở thanh thiếu niên.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/chuong-trinh-ho-tro-thanh-thieu-nien-nghien-internet-147.html

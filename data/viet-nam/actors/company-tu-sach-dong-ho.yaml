@@ -1,0 +1,20 @@
+id: company-tu-sach-dong-ho
+name:
+  vi: Trung tâm Hỗ trợ Tri thức và Phát triển Cộng đồng
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: 'Xây dựng tủ sách dòng họ ở nông thôn bằng nguồn lực của chính các dòng họ và cộng đồng: 29 tủ sách tại 8 tỉnh, hơn 3.300 đầu sách, hơn 10.000 lượt mượn đọc.'
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-ho-tro-tri-thuc-va-phat-trien-cong-dong-91.html
+leadership:
+- role: Nhà sáng lập
+  name: Nguyễn Quang Thạch
+  source: https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-ho-tro-tri-thuc-va-phat-trien-cong-dong-91.html

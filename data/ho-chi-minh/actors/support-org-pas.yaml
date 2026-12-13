@@ -12,8 +12,13 @@ verification:
   level: unverified
 sources:
 - CSIP – danh sách doanh nghiệp xã hội được hỗ trợ (csip.vn, truy cập 11/2026)
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
 source_url: https://csip.vn/hoat-dong.html#dnxhcsip
 alt_names:
 - LIN Center
 - Trung tâm Hỗ trợ Phát triển Cộng đồng LIN
 - PAS
+leadership:
+- role: Nhà sáng lập
+  name: Dana Doan
+  source: https://vietcetera.com

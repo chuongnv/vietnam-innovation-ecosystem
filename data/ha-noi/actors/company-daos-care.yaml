@@ -1,0 +1,22 @@
+id: company-daos-care
+name:
+  vi: Dao's Care
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+founded: 2016
+website: https://vi.daoscare.com
+description:
+  vi: Massage trị liệu và tắm lá thuốc người Dao Đỏ, đội ngũ kỹ thuật viên khiếm thị (thành lập 2016).
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://vi.daoscare.com
+leadership:
+- role: Nhà sáng lập
+  name: Lê Thùy Trang
+  source: https://vi.daoscare.com

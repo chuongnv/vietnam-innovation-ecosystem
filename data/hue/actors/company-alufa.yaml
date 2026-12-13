@@ -1,0 +1,17 @@
+id: company-alufa
+name:
+  vi: Công ty TNHH Công nghệ và Thương mại ALUFA
+alt_names:
+- ALUFA
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Doanh nghiệp tạo tác động sản xuất mật ong địa phương ở A Lưới (Huế), vùng đồng bào Tà Ôi. BSIF cùng Quỹ Interhands đồng đầu tư nâng cấp thiết bị và vốn kinh doanh, tạo sinh kế cho ít nhất 30 hộ dân tộc thiểu số.
+region: hue
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Quỹ Đầu tư Tác động Én Xanh – Danh mục đầu tư (bsif.csip.vn, 12/2026)
+source_url: https://bsif.csip.vn/danh-muc-dau-tu

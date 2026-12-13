@@ -1,0 +1,16 @@
+id: company-tmtm
+name:
+  vi: Công ty TNHH TMTM
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Phát triển sản phẩm dinh dưỡng từ cây chùm ngây (moringa), góp phần cải thiện dinh dưỡng cho hộ nghèo.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/cong-ty-tnhh-tmtm-165.html
