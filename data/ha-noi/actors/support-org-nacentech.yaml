@@ -1,19 +1,22 @@
 id: support-org-nacentech
 name:
-  vi: Nacentech
+  vi: Viện Đổi mới sáng tạo Quốc gia (NACENTECH)
+  en: National Innovation Institute (NACENTECH)
 type: support_org
 categories:
 - Research commercialisation and venture studios
 website: https://nacentech.vn/
 region: ha-noi
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia, Bộ KH&CN; bản 12/2026)
+- Quyết định 950/QĐ-BKHCN (2026) quy định chức năng, nhiệm vụ của Viện Đổi mới sáng tạo Quốc gia
 - indanang.vn
-- Website chính thức
-source_url: https://indanang.vn/
+source_url: https://nacentech.vn/
 alt_names:
 - NACENTECH
+- Viện Đổi mới sáng tạo Quốc gia
 description:
-  vi: Viện Đổi mới sáng tạo Quốc gia.
-  en: National Innovation Institute.
+  vi: Viện thuộc Bộ KH&CN (chức năng theo Quyết định 950/QĐ-BKHCN năm 2026). Đầu mối phối hợp cơ chế thử nghiệm có kiểm soát (sandbox) tại Hà Nội, Đà Nẵng và TP.HCM theo Công văn 4861/BKHCN-VĐMSTQG; đồng biên soạn Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026.
+  en: Institute under MOST (mandate set by Decision 950/QD-BKHCN, 2026). Coordinates the regulatory sandbox in Hanoi, Da Nang and Ho Chi Minh City and co-authored the National Innovative Startup Ecosystem Report 2026.

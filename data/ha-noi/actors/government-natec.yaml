@@ -1,16 +1,18 @@
 id: government-natec
 name:
-  vi: Cục Phát triển thị trường và doanh nghiệp khoa học công nghệ (NATEC)
+  vi: Cục Phát triển thị trường và doanh nghiệp khoa học công nghệ (NATEC, tên cũ)
 alt_names:
 - NATEC
 type: government
 website: https://natec.gov.vn/
 description:
-  vi: Cơ quan thuộc Bộ KH&CN về phát triển thị trường công nghệ và doanh nghiệp khoa học công nghệ; đối tác của SIHUB.
-  en: Agency under the Ministry of Science and Technology responsible for developing the technology market and science and technology enterprises; a partner of SIHUB.
+  vi: Cơ quan cũ của Bộ KH&CN về thị trường công nghệ và doanh nghiệp khoa học công nghệ. Từ năm 2025, chức năng về khởi nghiệp và doanh nghiệp công nghệ do Cục Khởi nghiệp và Doanh nghiệp công nghệ đảm nhận; hồ sơ này giữ lại để nối các nguồn cũ có ghi NATEC.
+  en: Former MOST agency for the technology market and science and technology enterprises. Since 2025 its startup and technology-enterprise functions sit with the Agency for Startups and Technology Enterprises; this profile is kept to link older sources that cite NATEC.
 region: ha-noi
 verification:
   level: source_checked
 sources:
 - SIHUB – sihub.gov.vn (22/11/2026)
+- Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia, Bộ KH&CN; bản 12/2026)
 source_url: https://sihub.gov.vn/
+status: inactive
