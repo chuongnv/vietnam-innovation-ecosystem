@@ -1,0 +1,43 @@
+id: research-vists
+region: ha-noi
+type: research
+name:
+  vi: Học viện Chiến lược Khoa học và Công nghệ (VISTS)
+  en: Vietnam Institute of Science and Technology Strategy (VISTS)
+alt_names:
+- VISTS
+- Học viện Chiến lược KH&CN
+categories:
+- Đơn vị thuộc Bộ KH&CN
+- Nghiên cứu chiến lược, chính sách
+website: https://vists.gov.vn
+address: Tầng 8, Tòa nhà Cục Tần số vô tuyến điện, 115 Trần Duy Hưng, phường Yên Hòa, Hà Nội
+description:
+  vi: Nghiên cứu, dự báo chiến lược; xây dựng chính sách, chương trình KH&CN, đổi mới sáng tạo, chuyển đổi số; đào tạo sau đại học, bồi dưỡng cán bộ KH&CN; Tạp chí KH&CN Việt Nam; tư vấn chuyên môn qua Trung tâm PSST.
+  en: Strategy research and foresight; S&T, innovation and digital-transformation policy; postgraduate and civil-servant training; publishes Vietnam Journal of Science and Technology; advisory services through its PSST centre.
+leadership:
+- role: Giám đốc
+  name: Phạm Đình Nguyên
+  source: https://vists.gov.vn/co-cau-to-chuc/
+- role: Phó Giám đốc
+  name: Trần Minh Tân
+  source: https://vists.gov.vn/co-cau-to-chuc/
+- role: Phó Giám đốc
+  name: Trần Văn Nghĩa
+  source: https://vists.gov.vn/co-cau-to-chuc/
+- role: Phó Giám đốc
+  name: Nguyễn Thị Hương Giang
+  source: https://vists.gov.vn/co-cau-to-chuc/
+- role: Phó Giám đốc
+  name: Triệu Minh Long
+  source: https://vists.gov.vn/co-cau-to-chuc/
+- role: Phó Giám đốc
+  name: Vũ Văn Tích
+  source: https://vists.gov.vn/co-cau-to-chuc/
+sources:
+- VISTS – Cơ cấu tổ chức (13/12/2026)
+source_url: https://vists.gov.vn/co-cau-to-chuc/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

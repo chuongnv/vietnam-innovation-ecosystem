@@ -1,0 +1,25 @@
+id: international-cancham
+region: ho-chi-minh
+type: international
+name:
+  vi: Phòng Thương mại Canada tại Việt Nam (CanCham)
+  en: Canadian Chamber of Commerce in Vietnam (CanCham)
+alt_names:
+- CanCham
+website: https://canchamvietnam.org
+categories:
+- Phòng thương mại
+description:
+  vi: Phòng thương mại của cộng đồng doanh nghiệp Canada tại Việt Nam.
+  en: Chamber of commerce for the Canadian business community in Vietnam.
+leadership:
+- role: Giám đốc Điều hành
+  name: Laurence Newman
+  source: https://innoex.vn/vi/team/laurence-newman/
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/team/laurence-newman/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

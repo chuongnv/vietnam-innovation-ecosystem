@@ -1,0 +1,27 @@
+id: support-org-pro-viet-nam
+region: viet-nam
+type: support_org
+name:
+  vi: Liên minh Tái chế Bao bì Việt Nam (PRO Việt Nam)
+  en: Packaging Recycling Organization Vietnam (PRO Vietnam)
+alt_names:
+- PRO Vietnam
+- PRO Việt Nam
+website: https://provietnam.com.vn
+categories:
+- Liên minh doanh nghiệp
+- Kinh tế tuần hoàn
+description:
+  vi: Liên minh doanh nghiệp thúc đẩy thu gom, tái chế bao bì sau tiêu dùng tại Việt Nam.
+  en: Business alliance promoting the collection and recycling of post-consumer packaging in Vietnam.
+leadership:
+- role: Phó Giám đốc Điều hành
+  name: Chu Thị Kim Thanh
+  source: https://innoex.vn/vi/team/chu-thi-kim-thanh/
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/team/chu-thi-kim-thanh/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

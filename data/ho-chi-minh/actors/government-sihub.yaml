@@ -1,6 +1,7 @@
 id: government-sihub
 name:
   vi: Trung tâm Khởi nghiệp sáng tạo TP.HCM (SIHUB)
+  en: Startup and Innovation Hub of Ho Chi Minh City (SIHUB)
 alt_names:
 - SIHUB
 - Startup and Innovation Hub of Ho Chi Minh City
@@ -18,7 +19,27 @@ description:
 region: ho-chi-minh
 verification:
   level: source_checked
+  date: '2026-12-13'
 sources:
 - HOIP – Nền tảng kết nối ĐMST TP.HCM (SIHUB), 11/2026
 - SIHUB – sihub.gov.vn (22/11/2026)
 source_url: https://sihub.gov.vn/about
+leadership:
+- role: Giám đốc
+  name: Đặng Thị Luận
+  source: https://sihub.gov.vn/about
+- role: Phó Giám đốc
+  name: Lê Thị Bé Ba
+  source: https://sihub.gov.vn/about
+- role: Phó Giám đốc
+  name: Võ Ngọc Hải
+  source: https://sihub.gov.vn/about
+- role: Phó Giám đốc
+  name: Cao Phước Lộc
+  source: https://sihub.gov.vn/about
+- role: Phó Giám đốc
+  name: Mai Xuân Giang
+  source: https://sihub.gov.vn/about
+- role: Phó Giám đốc
+  name: Vương Đình Thành
+  source: https://sihub.gov.vn/about

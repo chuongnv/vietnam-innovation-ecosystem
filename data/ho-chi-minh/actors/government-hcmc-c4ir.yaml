@@ -1,0 +1,25 @@
+id: government-hcmc-c4ir
+region: ho-chi-minh
+type: government
+name:
+  vi: Trung tâm Cách mạng công nghiệp lần thứ 4 TP.HCM (HCMC C4IR)
+  en: Centre for the Fourth Industrial Revolution Ho Chi Minh City (HCMC C4IR)
+alt_names:
+- HCMC C4IR
+- C4IR
+categories:
+- Trung tâm thuộc mạng lưới C4IR của Diễn đàn Kinh tế Thế giới
+description:
+  vi: Nền tảng hợp tác giữa Chính phủ Việt Nam và Diễn đàn Kinh tế Thế giới (WEF) tại TP.HCM, thúc đẩy khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và hợp tác quốc tế.
+  en: Partnership platform between the Government of Vietnam and the World Economic Forum in HCMC, promoting science, technology, innovation, digital transformation and international cooperation.
+leadership:
+- role: Phó Giám đốc
+  name: Nguyễn Đức Huy
+  source: https://innoex.vn/vi/team/nguyen-duc-huy/
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/team/nguyen-duc-huy/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

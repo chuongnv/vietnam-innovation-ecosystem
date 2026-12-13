@@ -1,0 +1,22 @@
+id: support-org-psst
+region: ha-noi
+type: support_org
+name:
+  vi: Trung tâm Tư vấn Chiến lược, Chính sách Khoa học và Công nghệ (PSST)
+  en: Centre for Science and Technology Strategy and Policy Consulting (PSST)
+alt_names:
+- PSST
+categories:
+- Đơn vị thuộc Học viện Chiến lược KH&CN
+- Tư vấn chính sách
+description:
+  vi: Đơn vị của Học viện Chiến lược KH&CN; tư vấn chiến lược, chính sách KH&CN, đổi mới sáng tạo, chuyển đổi số, quản lý dự án và chuyển giao công nghệ. Hợp tác với DNIC về Chỉ số PII và doanh nghiệp tăng trưởng cao (12/2026).
+  en: Unit of VISTS advising on S&T, innovation and digital-transformation strategy and policy, project management and technology transfer; partnering with DNIC on the provincial innovation index and high-growth firms (Dec 2026).
+sources:
+- VISTS – Cơ cấu tổ chức (13/12/2026)
+- ybadanang.com – Techfest Đà Nẵng Go Global
+source_url: https://vists.gov.vn/co-cau-to-chuc/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

@@ -1,0 +1,44 @@
+id: support-org-hanovation
+region: ha-noi
+type: support_org
+name:
+  vi: Trung tâm Đổi mới sáng tạo Thành phố Hà Nội (HANOVATION)
+  en: Hanoi Innovation Center (HANOVATION)
+alt_names:
+- HANOVATION
+- Hanovation
+- Công ty CP Trung tâm Đổi mới sáng tạo Thành phố Hà Nội
+categories:
+- Trung tâm đổi mới sáng tạo
+- Công ty cổ phần vốn nhà nước chi phối
+founded: 2026
+website: https://hanovation.vn
+address: 46 Trần Hưng Đạo, phường Cửa Nam, Hà Nội
+description:
+  vi: Công ty cổ phần có vốn nhà nước chi phối do UBND TP Hà Nội và cổ đông góp vốn; được công nhận Trung tâm ĐMST thành phố từ 01/12/2026. Hạt nhân điều phối hệ sinh thái ĐMST Thủ đô; tập trung bán dẫn, AI, an ninh mạng, UAV, công nghệ lượng tử.
+  en: State-majority joint-stock company set up by Hanoi People's Committee and shareholders, recognised as the city innovation centre from 1 Dec 2026; coordinates the capital's innovation ecosystem, focusing on semiconductors, AI, cybersecurity, UAV and quantum.
+leadership:
+- role: Chủ tịch HĐQT
+  name: Trần Quang Hưng
+  source: https://www.vietnamplus.vn/chinh-thuc-cong-nhan-trung-tam-doi-moi-sang-tao-thanh-pho-ha-noi-hanovation-post1152358.vnp
+- role: Tổng Giám đốc
+  name: Nguyễn Duy Vũ
+  source: https://www.ybadanang.com/to-chuc/hanovation/
+history:
+- date: '2025-09-29'
+  text: HĐND TP Hà Nội ban hành Nghị quyết 461/NQ-HĐND làm căn cứ thành lập
+  source: https://www.vietnamplus.vn/chinh-thuc-cong-nhan-trung-tam-doi-moi-sang-tao-thanh-pho-ha-noi-hanovation-post1152358.vnp
+- date: '2026-12-01'
+  text: Sở KH&CN Hà Nội công nhận Trung tâm Đổi mới sáng tạo thành phố, thời hạn 3 năm
+  source: https://tuoitre.vn/ha-noi-chinh-thuc-cong-nhan-trung-tam-doi-moi-sang-tao-thanh-pho-100261204105810426.htm
+- date: '2026-12-12'
+  text: Cùng DNIC và SIHUB ra mắt Liên minh đổi mới sáng tạo ba trung tâm tại TECHFEST Việt Nam 2026
+sources:
+- Tuổi Trẻ 04/12/2026
+- VietnamPlus 04/12/2026
+- hanovation.vn (13/12/2026)
+source_url: https://tuoitre.vn/ha-noi-chinh-thuc-cong-nhan-trung-tam-doi-moi-sang-tao-thanh-pho-100261204105810426.htm
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

@@ -1,0 +1,29 @@
+id: support-org-hiep-hoi-du-lieu-quoc-gia
+region: ha-noi
+type: support_org
+name:
+  vi: Hiệp hội Dữ liệu Quốc gia (NDA)
+  en: National Data Association (NDA)
+alt_names:
+- NDA
+- Hiệp hội Dữ liệu Quốc gia
+categories:
+- Hiệp hội
+website: https://nda.org.vn
+description:
+  vi: Hiệp hội tập hợp cơ quan, doanh nghiệp, chuyên gia trong lĩnh vực dữ liệu, thúc đẩy phát triển hạ tầng và thị trường dữ liệu Việt Nam.
+  en: Association of agencies, companies and experts in data, promoting Vietnam's data infrastructure and data market.
+leadership:
+- role: Phó Chủ tịch
+  name: Lê Trí Thông
+  source: https://innoex.vn/vi/team/le-tri-thong/
+- role: Trưởng Ban Công nghệ
+  name: Nguyễn Huy
+  source: https://innoex.vn/vi/team/nguyen-huy/
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/attend/dien-gia/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

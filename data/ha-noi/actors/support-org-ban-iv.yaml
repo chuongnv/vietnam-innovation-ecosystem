@@ -1,0 +1,25 @@
+id: support-org-ban-iv
+region: ha-noi
+type: support_org
+name:
+  vi: Ban Nghiên cứu Phát triển Kinh tế tư nhân (Ban IV)
+  en: Private Economic Development Research Board (Board IV)
+alt_names:
+- Ban IV
+- PSDO
+categories:
+- Đối thoại công – tư
+description:
+  vi: Tổ chức chuyên gia tư nhân, cầu nối công – tư, trực thuộc Hội đồng Tư vấn Cải cách thủ tục hành chính của Thủ tướng Chính phủ; tổng hợp khó khăn của doanh nghiệp và đưa ra khuyến nghị chính sách.
+  en: Private-sector expert body bridging government and business under the Prime Minister's Advisory Council for Administrative Procedure Reform; compiles business concerns and makes policy recommendations.
+leadership:
+- role: Giám đốc
+  name: Phạm Thị Ngọc Thủy
+  source: https://innoex.vn/vi/team/pham-thi-ngoc-thuy/
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/team/pham-thi-ngoc-thuy/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'

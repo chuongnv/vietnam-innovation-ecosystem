@@ -133,17 +133,162 @@
   title: InnoEx 2026
   start: '2026-08-19'
   end: '2026-08-20'
-  venue: Thiskyhall Sala, TP.HCM
+  venue: THISKYHALL Sala, TP.HCM
   category: founders
   organizer: InnoEx
   organizer_ids:
   - support-org-innoex
-  url: https://innoex.vn
+  url: https://innoex.vn/vi/
   recurrence: annual
   month: 8
-  summary: Diễn đàn đổi mới sáng tạo doanh nghiệp và khởi nghiệp lớn nhất Việt Nam, gồm chung kết Startup Wheel, QVIC và Green Innovation Fellowship.
+  summary: 'Chủ đề “The Inflection Point – Where Global Shifts Fuel Business Reinvention”: Business Innovation Forum, Innovation Sector Forum, bán kết Startup Wheel và Green Innovation Accelerator, chung kết Vietnam Youth Startup và Qualcomm Vietnam Innovation Challenge; 42 diễn giả.'
   opportunity: innoex-2026
   source: https://indanang.vn/ecosystem-activities/innoex-2026
+  speakers:
+  - name: Phạm Thị Ngọc Thủy
+    title: Giám đốc
+    org: Ban Nghiên cứu Phát triển Kinh tế tư nhân (Ban IV)
+    org_id: support-org-ban-iv
+  - name: Nguyễn Anh Đức
+    title: Nguyên Phó Giám Đốc, Sở Công Thương TP. HCM Nguyên Tổng Giám đốc, Saigon Co.op Ban cố vấn, InnoEx
+    org: InnoEx
+    org_id: support-org-innoex
+  - name: Nguyễn Đức Huy
+    title: Phó Giám đốc Trung tâm Cách mạng công nghiệp lần thứ 4 tại Thành phố Hồ Chí Minh (HCMC C4IR)
+    org: C4IR
+    org_id: government-hcmc-c4ir
+  - name: Lê Trí Thông
+    title: Phó Chủ tịch HĐQT PNJ, Phó Chủ tịch Hiệp hội Dữ liệu Quốc gia (NDA), Chủ tịch Hội Doanh nhân trẻ TP.HCM (YBA)
+    org: PNJ, Hiệp hội Dữ liệu Quốc gia, YBA
+    org_id: support-org-hiep-hoi-du-lieu-quoc-gia
+  - name: Trương Lý Hoàng Phi
+    title: Nhà sáng lập, Chủ tịch HĐQT kiêm CEO - IBP; Nhà sáng lập & Chủ tịch - InnoEx; Nhà sáng lập kiêm Cố vấn chiến lược - BSSC; Phó Chủ tịch - Hội doanh nhân trẻ TP. HCM-YBA
+    org: InnoEx & IBP
+    org_id: support-org-innoex
+  - name: Sudeepto Roy
+    title: Phó chủ tịch Kỹ thuật tại Qualcomm Inc.
+    org: QUALCOMM INC.
+    org_id: international-qualcomm
+  - name: Craig Stuart Maclean
+    title: Chủ tịch
+    org: AB InBev Southeast Asia
+  - name: Albert Antoine
+    title: Giám đốc Chiến lược - Đồng sáng lập, Taipy
+    org: Taipy
+  - name: Xiang Song
+    title: Tổng Giám đốc
+    org: Focus Media Việt Nam
+  - name: Huỳnh Thị Xuân Liên
+    title: Chủ Tịch Hội Đồng Thành Viên
+    org: CAO Fine Jewellery
+  - name: Khổng Loan
+    title: Nhà báo, Cố vấn phát ngôn & Huấn luyện về Hiện diện Lãnh đạo; Nhà sáng lập & Huấn luyện viên trưởng
+    org: Leadership Visibility Lab
+  - name: Thân Mạnh Tấn
+    title: Hoạch định chiến lược và Quan hệ đối tác khu vực
+    org: Grab For Business
+  - name: Bùi Thị Thanh Tú
+    title: Quản lý Cộng đồng
+    org: InnoEx
+    org_id: support-org-innoex
+  - name: Nguyễn Văn Giáp
+    title: Tổng Giám đốc
+    org: Lenovo Việt Nam
+  - name: Nguyễn Huy
+    title: Trưởng Ban Công nghệ
+    org: Hiệp hội Dữ liệu Quốc gia
+    org_id: support-org-hiep-hoi-du-lieu-quoc-gia
+  - name: Hồ Việt Hải
+    title: Co-founder & CEO
+    org: Alternō
+    org_id: company-alterno
+  - name: Webb Huang
+    title: Giám đốc Chiến lược
+    org: Horizon AI
+  - name: Nguyễn Thị Thu Hà
+    title: Chuyên gia Tư vấn Tài chính Tác động
+    org: Rabo Foundation
+    org_id: support-org-rabo-foundation
+  - name: Leos Gregor
+    title: Giám đốc Quản lý Rủi ro và Hỗ trợ Thanh toán
+    org: Home Credit Việt Nam
+  - name: Phùng Việt Thắng
+    title: Giám đốc Quốc gia
+    org: Intel Việt Nam
+  - name: Tạ Anh Phương
+    title: Co-founder & CEO
+    org: Seinetime
+  - name: Jorge Martin Martinez
+    title: Nhà sáng lập kiêm Giám đốc điều hành
+    org: Bull Management Consulting
+  - name: Phạm Xuân Hà
+    title: Giám đốc sự kiện cấp cao, Giám đốc mảng Công nghệ và xe Khối Nội Dung VCCorp
+    org: Công ty Cổ phần VCCorp
+    org_id: company-vccorp
+  - name: Roy Tavenor
+    title: Chủ tịch sáng lập
+    org: Red Design Group & Causeway Global
+  - name: Nguyễn Ngọc Đăng Khoa
+    title: Phó Giám Đốc Phát Triển Kinh Doanh
+    org: Cơ Khí Chính Xác SMC Phú Mỹ
+  - name: Laurence Newman
+    title: Giám đốc Điều hành Phòng Thương mại Canada tại Việt Nam
+    org: CanCham
+    org_id: international-cancham
+  - name: Douglas Jackson
+    title: Nhà sáng lập kiêm Giám đốc Điều hành
+    org: Indissoluble Partners
+  - name: Thane Taithongcha
+    title: Phó Tổng Giám đốc
+    org: Công ty Starprint Việt Nam
+  - name: Kiều Mai Anh
+    title: Giám đốc Công ty TNHH Cơ khí Việt Sơn & Thành viên HĐQT Công ty TNHH Máy Thép Việt
+    org: Cơ khí Việt Sơn & Máy Thép Việt
+  - name: Soline Linh Lê
+    title: Đồng sáng lập
+    org: Vietnam Dental Tourism & NetIQ
+  - name: Đỗ Lê Thu Ngọc
+    title: Trợ lý Trưởng Đại diện Thường trú, Trưởng phòng Tăng trưởng bao trùm
+    org: UNDP Việt Nam
+    org_id: international-undp-viet-nam
+  - name: Sầm Minh Hằng
+    title: Giám đốc Marketing, Focus Media Việt Nam
+    org: Focus Media Việt Nam
+  - name: Lê Thị Đoan Trinh
+    title: Phó Tổng Giám đốc Khối Nhân lực, Scommerce
+    org: SCOMMERCE
+  - name: Nguyễn Hải Yến
+    title: Cán bộ kết nối và truyền thông phụ trách Chương trình Đổi mới mảng Nhựa, UNDP Viet Nam
+    org: UNDP Việt Nam
+    org_id: international-undp-viet-nam
+  - name: Chu Thị Kim Thanh
+    title: Phó Giám đốc Điều hành
+    org: PRO Viet Nam
+    org_id: support-org-pro-viet-nam
+  - name: Eric Ngo
+    title: Bộ phận Dự án Chiến lược
+    org: Touchstone Partners
+    org_id: fund-touchstone
+  - name: Ellen Martin
+    title: Giám đốc Vận hành và Tác động
+    org: Circulate Capital
+    org_id: fund-circulate-capital
+  - name: Umesh Madhava
+    title: Giám đốc Phát triển Bao bì Bền vững
+    org: The Coca-Cola Company
+  - name: Huỳnh Lê Tấn Tài
+    title: Founder & CEO
+    org: Kyanon Digital
+  - name: Quan Hoang
+    title: Giám đốc R&D
+    org: Galaxy Holdings
+  - name: An Trac
+    title: Phó Giám đốc Đầu tư kiêm Giám đốc Quan hệ Nhà đầu tư
+    org: Phoenix Holdings
+  - name: Phong Nguyen
+    title: Trưởng bộ phận Đầu tư Mạo hiểm Doanh nghiệp
+    org: Tasco JSC
+  speakers_source: https://innoex.vn/vi/attend/dien-gia/
 - id: startup-wheel-2026
   title: Chung kết Startup Wheel 2026
   start: '2026-08-19'

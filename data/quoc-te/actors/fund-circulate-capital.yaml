@@ -1,0 +1,19 @@
+id: fund-circulate-capital
+region: quoc-te
+type: fund
+name:
+  vi: Circulate Capital
+  en: Circulate Capital
+website: https://www.circulatecapital.com
+categories:
+- Quỹ đầu tư tác động
+description:
+  vi: Quỹ đầu tư tác động về kinh tế tuần hoàn, giảm rác thải nhựa tại châu Á.
+  en: Impact investor in circular economy and plastic-waste reduction across Asia.
+sources:
+- InnoEx – Diễn giả 2026 (13/12/2026)
+source_url: https://innoex.vn/vi/team/ellen-martin/
+status: active
+verification:
+  level: source_checked
+  date: '2026-12-13'
