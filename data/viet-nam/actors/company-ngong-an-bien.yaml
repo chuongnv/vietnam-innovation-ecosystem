@@ -1,0 +1,17 @@
+id: company-ngong-an-bien
+name:
+  vi: Công ty Cổ phần Thực phẩm An Biên (Ngỗng)
+alt_names:
+- Ngỗng
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Hệ sinh thái nông nghiệp – tiêu dùng bền vững kết nối trực tiếp người tiêu dùng với nông dân, xây vùng nguyên liệu và du lịch trải nghiệm. BSIF đầu tư vốn lưu động để mở rộng thu mua trực tiếp từ nông dân.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Quỹ Đầu tư Tác động Én Xanh – Danh mục đầu tư (bsif.csip.vn, 12/2026)
+source_url: https://bsif.csip.vn/danh-muc-dau-tu

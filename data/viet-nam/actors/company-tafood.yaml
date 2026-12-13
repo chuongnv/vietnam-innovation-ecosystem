@@ -1,0 +1,17 @@
+id: company-tafood
+name:
+  vi: Công ty TNHH Trà và Đặc sản Tây Bắc (TAFOOD)
+alt_names:
+- TAFOOD
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Phát triển trà Shan tuyết cổ thụ và đặc sản Tây Bắc qua thương hiệu Shanam, tạo sinh kế cho nông hộ dân tộc thiểu số, bảo tồn rừng chè cổ thụ. Danh mục đã hoàn tất của BSIF.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Quỹ Đầu tư Tác động Én Xanh – Danh mục đầu tư (bsif.csip.vn, 12/2026)
+source_url: https://bsif.csip.vn/danh-muc-dau-tu

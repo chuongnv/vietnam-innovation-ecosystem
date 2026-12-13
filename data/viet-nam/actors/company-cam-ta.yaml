@@ -1,0 +1,15 @@
+id: company-cam-ta
+name:
+  vi: Công ty Cổ phần Cam Ta
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Thu mua và chế biến cam sành Bắc Quang, nâng giá trị cây ăn quả chủ lực của địa phương.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://www.facebook.com/Camta.vn

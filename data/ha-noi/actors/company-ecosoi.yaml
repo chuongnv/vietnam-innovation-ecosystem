@@ -1,0 +1,21 @@
+id: company-ecosoi
+name:
+  vi: Công ty CP Nghiên cứu Sản xuất và Phát triển Sợi Eco (ECOSOI)
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://ecosoi.com
+description:
+  vi: Sợi và vải từ lá dứa, tận dụng phụ phẩm nông nghiệp cho thời trang xanh.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://ecosoi.com
+leadership:
+- role: Nhà sáng lập kiêm CEO
+  name: Vũ Thị Liễu
+  source: https://ecosoi.com

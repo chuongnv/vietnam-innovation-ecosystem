@@ -1,0 +1,22 @@
+id: company-marin
+name:
+  vi: MARIN – Trung tâm thông tin dữ liệu về liệt sĩ
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://nhantimdongdoi.org
+description:
+  vi: Xây dựng cơ sở dữ liệu, hỗ trợ thân nhân tìm kiếm thông tin và hài cốt liệt sĩ, vận hành website nhantimdongdoi.org từ năm 2004.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-tu-van-phap-luat-va-tro-giup-phap-ly-cho-gia-dinh-liet-si-marin-114.html
+leadership:
+- role: Nhà sáng lập
+  name: Ngô Thị Thúy Hằng
+  source: https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-tu-van-phap-luat-va-tro-giup-phap-ly-cho-gia-dinh-liet-si-marin-114.html

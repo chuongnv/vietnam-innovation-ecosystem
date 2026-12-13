@@ -1,0 +1,16 @@
+id: company-ksc-viet-nam
+name:
+  vi: Công ty CP Thời trang KSC Việt Nam
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Kết nối đồ bầu, đồ sơ sinh, tài liệu chăm sóc thai nhi dư thừa tới phụ nữ thu nhập thấp, kèm kiến thức chăm sóc mẹ và bé.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/cong-ty-cp-thoi-trang-ksc-viet-nam-6.html

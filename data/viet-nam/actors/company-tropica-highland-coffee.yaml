@@ -1,0 +1,21 @@
+id: company-tropica-highland-coffee
+name:
+  vi: Tropica Highland Coffee Company
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://tropico.vn
+description:
+  vi: Cà phê đặc sản Tây Nguyên, đồng hành nông dân nâng giá trị hạt cà phê; được coaching xuất khẩu 2023.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://tropico.vn
+leadership:
+- role: Tổng Giám đốc Công ty TNHH Cà phê Tropico Tây Nguyên
+  name: Nguyễn Hải Phong
+  source: https://kopic.vn/blog

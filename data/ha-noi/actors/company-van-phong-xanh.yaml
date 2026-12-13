@@ -1,0 +1,16 @@
+id: company-van-phong-xanh
+name:
+  vi: Công ty TNHH Văn Phòng Xanh
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://vanphongxanh.vn
+description:
+  vi: Văn phòng phẩm cho cá nhân, doanh nghiệp; có dòng sản phẩm tái chế, thân thiện môi trường.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://vanphongxanh.vn

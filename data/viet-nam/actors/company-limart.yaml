@@ -1,0 +1,21 @@
+id: company-limart
+name:
+  vi: Limart – Zero waste
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://limart.vn
+description:
+  vi: Chuỗi cửa hàng sản phẩm xanh, sống không rác thải, vận hành cùng người trẻ khuyết tật.
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://limart.vn
+leadership:
+- role: Nhà sáng lập kiêm CEO
+  name: Phạm Thị Kim Hằng
+  source: https://limart.vn/about

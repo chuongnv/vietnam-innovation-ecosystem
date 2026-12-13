@@ -1,0 +1,22 @@
+id: company-maries
+name:
+  vi: Marie's (Maries)
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+founded: 2021
+website: https://madebymaries.com
+description:
+  vi: Thương hiệu thủ công từ cỏ bàng ở Huế, bắt đầu từ chuyến cứu trợ lũ năm 2020; gìn giữ nghề truyền thống và tạo việc làm cho phụ nữ làng nghề.
+region: hue
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://madebymaries.com
+leadership:
+- role: Nhà sáng lập, CEO
+  name: Hồ Thị Sương Lan
+  source: https://baodautu.vn

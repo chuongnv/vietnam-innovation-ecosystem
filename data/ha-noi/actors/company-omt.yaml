@@ -1,0 +1,17 @@
+id: company-omt
+name:
+  vi: Công ty Cổ phần Đào tạo Quản lý Trực tuyến OMT
+alt_names:
+- OMT
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Nền tảng đào tạo trực tuyến về quản trị doanh nghiệp, mở rộng cơ hội tiếp cận kiến thức quản trị cho doanh nghiệp nhỏ và vừa ở các địa phương. Danh mục đã hoàn tất của BSIF.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Quỹ Đầu tư Tác động Én Xanh – Danh mục đầu tư (bsif.csip.vn, 12/2026)
+source_url: https://bsif.csip.vn/danh-muc-dau-tu

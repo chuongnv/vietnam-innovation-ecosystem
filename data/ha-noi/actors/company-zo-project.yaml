@@ -1,0 +1,22 @@
+id: company-zo-project
+name:
+  vi: Zó Project
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+website: https://www.zoproject.com
+description:
+  vi: Bảo tồn và phát triển nghề làm giấy dó truyền thống (có từ thế kỷ 13), khi chỉ còn vài hộ ở Bắc Ninh giữ nghề; tạo sản phẩm giấy dó ứng dụng.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/zo-project-2.html
+leadership:
+- role: Nhà sáng lập
+  name: Trần Hồng Nhung
+  source: https://www.zoproject.com

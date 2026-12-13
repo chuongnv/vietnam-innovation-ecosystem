@@ -236,3 +236,17 @@ community-hoi-dong-khoi-nghiep-doi-moi-sang-tao-quoc-gia-vcci,part_of,government
 company-vng-corporation,invested_in,fund-quy-dau-tu-mao-hiem-tp-hcm,2026,Báo cáo tổng quan hệ sinh thái KNST quốc gia 2026 (cổ đông sáng lập)
 company-fpt-corporation,invested_in,fund-quy-dau-tu-mao-hiem-tp-hcm,2026,Báo cáo tổng quan hệ sinh thái KNST quốc gia 2026 (cổ đông sáng lập)
 company-vingroup,invested_in,fund-quy-dau-tu-mao-hiem-tp-hcm,2026,Báo cáo tổng quan hệ sinh thái KNST quốc gia 2026 (cổ đông sáng lập)
+company-zo-project,incubated_by,support-org-csip,,https://csip.vn/doanh-nghiep-xa-hoi/zo-project-2.html
+company-ve-xe-re,incubated_by,support-org-csip,,https://csip.vn/doanh-nghiep-xa-hoi/cong-ty-co-phan-ve-xe-re-3.html
+company-thu-quan-doanh-nhan,incubated_by,support-org-csip,,https://csip.vn/doanh-nghiep-xa-hoi/thu-quan-doanh-nhan-5.html
+company-marin,incubated_by,support-org-csip,,https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-tu-van-phap-luat-va-tro-giup-phap-ly-cho-gia-dinh-liet-si-marin-114.html
+company-ngon-ngu-ky-hieu,incubated_by,support-org-csip,,https://csip.vn/doanh-nghiep-xa-hoi/trung-tam-dao-tao-va-nghien-cuu-ngon-ngu-ky-hieu-132.html
+fund-quy-dau-tu-tac-dong-en-xanh,part_of,support-org-csip,,https://bsif.csip.vn
+fund-quy-sang-kien-en-xanh,part_of,support-org-csip,,https://quysangkienenxanh.csip.vn
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,startup-selex-motors,,https://bsif.csip.vn/danh-muc-dau-tu
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,company-alufa,,https://bsif.csip.vn/danh-muc-dau-tu
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,company-ngong-an-bien,,https://bsif.csip.vn/danh-muc-dau-tu
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,company-omt,,https://bsif.csip.vn/danh-muc-dau-tu
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,company-tafood,,https://bsif.csip.vn/danh-muc-dau-tu
+fund-quy-dau-tu-tac-dong-en-xanh,invested_in,company-koto,,https://bsif.csip.vn/danh-muc-dau-tu
+community-green-youth-collective,funded_by,fund-quy-sang-kien-en-xanh,2026,https://quysangkienenxanh.csip.vn/danh-sach-sang-kien

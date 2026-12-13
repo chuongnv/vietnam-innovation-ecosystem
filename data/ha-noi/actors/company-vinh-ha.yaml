@@ -1,0 +1,25 @@
+id: company-vinh-ha
+name:
+  vi: Công ty CP SX và KD Thực phẩm An toàn Vinh Hà
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+founded: 2013
+website: https://vinhhaphuxuyen.vn
+description:
+  vi: Rau, quả hữu cơ và bột rau xuất khẩu từ trang trại Phú Xuyên, Hà Nội (thành lập 2013).
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- Website và trang Facebook chính thức của doanh nghiệp (12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://vinhhaphuxuyen.vn
+leadership:
+- role: Giám đốc
+  name: Nguyễn Thị Mai
+  source: https://vietnam.vnanet.vn
+- role: Giám đốc sản xuất
+  name: Đồng Thị Vinh
+  source: https://vinhhaphuxuyen.vn

@@ -1,0 +1,16 @@
+id: company-thu-quan-doanh-nhan
+name:
+  vi: Thư quán Doanh nhân
+type: company
+categories:
+- Doanh nghiệp tạo tác động xã hội (SIB)
+description:
+  vi: Tổ chức do sinh viên điều hành (từ cuối 2012), giúp người trẻ có hoàn cảnh khó khăn tiếp cận chương trình luyện thi chứng chỉ quốc tế (CFA, ACCA, GMAT, TOEFL…) với chi phí thấp.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-14'
+sources:
+- CSIP – Doanh nghiệp xã hội được CSIP hỗ trợ (csip.vn, 12/2026)
+- SIB Connect – Danh bạ doanh nghiệp tạo tác động (sibconnect.com, 12/2026)
+source_url: https://csip.vn/doanh-nghiep-xa-hoi/thu-quan-doanh-nhan-5.html
