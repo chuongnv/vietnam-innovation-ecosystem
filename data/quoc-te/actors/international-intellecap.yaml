@@ -1,0 +1,16 @@
+id: international-intellecap
+name:
+  vi: Intellecap
+  en: Intellecap
+type: international
+categories:
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)
+description:
+  vi: Có tên trong danh sách tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB) đang hoặc có tiềm năng hỗ trợ SIB tại Việt Nam (báo cáo UNDP 2025).
+  en: Listed as an organisation supporting or able to support social impact businesses (SIBs) in Vietnam (UNDP report, 2025).
+region: quoc-te
+verification:
+  level: source_checked
+sources:
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
+source_url: https://www.undp.org/vi/vietnam/publications/bao-cao-nghien-cuu-thuc-day-su-phat-trien-cua-cac-chuc-ho-tro-kinh-doanh-tao-tac-dong-xa-hoi-tai-viet-nam
