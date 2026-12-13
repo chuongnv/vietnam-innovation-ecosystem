@@ -1,0 +1,22 @@
+id: startup-enfue
+name:
+  vi: enfue
+alt_names:
+- enfue JSC
+- Công ty Cổ phần enfue
+type: startup
+sectors:
+- ai
+website: https://enfue.com
+description:
+  vi: Phần mềm tuyển dụng cho các đội nhóm đang phát triển tại Việt Nam, từ tin đăng đến thư mời đã ký. Gồm hệ thống theo dõi ứng viên (ATS), trang tuyển dụng, điểm phù hợp bằng AI, phỏng vấn, đánh giá và báo cáo tuyển dụng.
+  en: Recruiting software for growing teams in Vietnam, from job post to signed offer, with an applicant tracking system, careers pages, AI match scores, interviews, evaluations and hiring reports.
+region: da-nang
+verification:
+  level: org_confirmed
+  date: '2026-12-13'
+  by: Người của tổ chức, gửi qua Issue #52
+sources:
+- Issue #52 trên GitHub (người của tổ chức gửi)
+- enfue.com (12/2026)
+source_url: https://github.com/chuongnv/vietnam-innovation-ecosystem/issues/52
