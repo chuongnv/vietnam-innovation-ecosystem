@@ -2246,15 +2246,23 @@ if os.path.exists(_vcp):
     funds = [a for a in actors if a["type"] == "fund" and a.get("status") != "inactive"]
     vn_funds = sorted([a for a in funds if a["region"] not in ("quoc-te",)], key=lambda a: (-richness(a), a["name"]["vi"].lower()))[:12]
     srcs = "".join(f'<li><b>{e(v["title"])}</b> · {e(v["by"])}, {e(v["date"])}</li>' for v in S.values())
+    prov = VC.get("provinces") or []
+    prov_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Vùng</th><th>Tỉnh, thành phố</th><th>Startup</th><th>Căn cứ, ghi chú</th></tr></thead><tbody>'
+                 + "".join(f'<tr><td>{e(g["region"]) if k == 0 else ""}</td><td><b>{e(r[0])}</b></td><td>{e(r[1])}</td><td class="small">{e(r[2])}</td></tr>' for g in prov for k, r in enumerate(g["rows"]))
+                 + f'</tbody></table></div><p class="small muted">{e(VC.get("provinces_note", ""))}</p>{_src("bcqg")}') if prov else ""
+    nat_html = (f'<section id="quoc-gia" class="sec"><h2 data-vi="Hệ sinh thái quốc gia 2026" data-en="National ecosystem 2026">Hệ sinh thái quốc gia 2026</h2>'
+                f'<p class="small muted">Theo Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 của Bộ KH&amp;CN (kỳ 15/10/2025–14/10/2026).</p>'
+                f'{_grid(VC["national"])}{charts_for("quoc-gia")}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}</section>') if VC.get("national") else ""
     vc_body = f"""
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
 <p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
 <div class="wrap" style="padding-bottom:72px">
 <a class="mm-promo" style="margin-bottom:18px" href="{SITE_ROOT}ban-do-ai/#dau-tu-ai"><b>Bức tranh đầu tư AI toàn cầu 2026</b><span>519 tỷ USD vốn mạo hiểm vào AI, 76% vào Mỹ: định giá, doanh thu các phòng thí nghiệm, mua bán sáp nhập (Dealroom × Air Street) →</span></a>
-<nav class="onpage small"><a href="#viet-nam">Việt Nam</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
+<nav class="onpage small"><a href="#viet-nam">Việt Nam</a><a href="#quoc-gia">Hệ sinh thái quốc gia</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
 <section id="viet-nam" class="sec"><h2>Việt Nam 2025</h2>{_grid(VC["vietnam"])}<h3 style="margin-top:26px">Chuỗi vốn VC → PE → IPO</h3>{pipe_html}{charts_for("viet-nam")}</section>
+{nat_html}
 <section id="khu-vuc" class="sec"><h2>Đông Nam Á 2025</h2>{_grid(VC["region"])}{charts_for("khu-vuc")}</section>
-<section id="nhan-dinh" class="sec"><h2 data-vi="8 nhận định" data-en="8 insights">8 nhận định</h2><ol class="vc-ins">{ins}</ol>
+<section id="nhan-dinh" class="sec"><h2 data-vi="{len(VC["insights"])} nhận định" data-en="{len(VC["insights"])} insights">{len(VC["insights"])} nhận định</h2><ol class="vc-ins">{ins}</ol>
 <p class="small muted">Nhận định do bản đồ tổng hợp từ các báo cáo; số liệu giữ nguyên theo từng nguồn. Các nguồn dùng phương pháp và phạm vi khác nhau nên con số có thể chênh nhau.</p></section>
 <section id="unicorn" class="sec"><h2 data-vi="Con đường hình thành unicorn" data-en="The pathway to unicorns">Con đường hình thành unicorn</h2>
 <p class="lead" style="font-size:1.05rem">Ghép nghiên cứu hành trình 200 nhà sáng lập unicorn của Endeavor Insight với bối cảnh vốn 2025–2026 ở Việt Nam và Đông Nam Á.</p>
@@ -2272,7 +2280,7 @@ if os.path.exists(_vcp):
 <p class="small muted">Báo cáo thuộc bản quyền của đơn vị phát hành; trang này chỉ trích số liệu và tóm tắt.</p></section>
 </div>"""
     write("von-dau-tu/index.html", page("Đầu tư mạo hiểm 2026", vc_body, "cities",
-          desc="Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á 2026 (VPCA, TVS, DealStreetAsia, Endeavor): số liệu, 8 nhận định và con đường hình thành unicorn."))
+          desc="Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á 2026 (VPCA, TVS, DealStreetAsia, Endeavor, Bộ KH&CN): số liệu, nhận định, hệ sinh thái quốc gia 2026 và con đường hình thành unicorn."))
 
 
 # ================= BẢN ĐỒ HỆ SINH THÁI DẠNG VÒNG =================

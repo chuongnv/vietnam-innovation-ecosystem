@@ -25,6 +25,10 @@ sources:
     title: 'Tổng quan M&A Việt Nam 10 tháng 2026 (slide trình bày tại Diễn đàn M&A Miền Trung 2026, VMAA, Đà Nẵng, 13/12/2026; tổng hợp từ KPMG Vietnam, Capital IQ, Refinitiv, VIR). Số liệu đọc từ ảnh chụp slide, chưa có bản công bố chính thức.'
     by: CBRE Research
     date: 12/2026
+  bcqg:
+    title: Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (kỳ 15/10/2025–14/10/2026, tổng hợp báo cáo của 34 tỉnh, thành phố; số liệu thị trường vốn dẫn VPCA, NIC, BCG và DealStreetAsia)
+    by: Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia (Bộ KH&CN)
+    date: 12/2026
 vietnam:
 - label: Vốn VC năm 2025
   value: 509 triệu USD
@@ -115,6 +119,9 @@ insights:
   src:
   - tvs
   - vpca
+- text: 'Nhà nước bắt đầu làm nhà đầu tư: từ Nghị định 264/2025, quỹ đầu tư mạo hiểm có vốn ngân sách được chấp nhận tổn thất tới 50% vốn điều lệ mỗi chu kỳ và đánh giá theo cả danh mục. TP.HCM (500 tỷ đồng), Hà Nội (230 tỷ), Thanh Hóa (117,47 tỷ) đã lập quỹ, Hải Phòng (80 tỷ) đã duyệt đề án; Quỹ quốc gia dự kiến ra mắt cuối 12/2026. Chưa quỹ nào có kết quả giải ngân.'
+  src:
+  - bcqg
 unicorn_path:
 - step: Nhà sáng lập
   text: '80% nhà sáng lập unicorn từng khởi nghiệp hoặc làm ở một công ty khởi nghiệp trước đó. Chỉ khoảng 1/3 học đại học top 100 thế giới và 20% từng làm ở tập đoàn công nghệ lớn, tư vấn hay ngân hàng hàng đầu: kinh nghiệm thực chiến quan trọng hơn danh tiếng nơi học, nơi làm.'
@@ -724,6 +731,57 @@ charts:
   pct: true
   src: endeavor
   half: true
+- id: state-vc-funds
+  section: quoc-gia
+  type: hbar
+  title: Quỹ đầu tư mạo hiểm có vốn nhà nước ở địa phương, vốn ban đầu (tỷ đồng)
+  note: Vốn điều lệ, vốn ban đầu theo đề án; không phải vốn đã giải ngân. Hải Phòng mới thông qua đề án.
+  src: bcqg
+  items:
+  - - TP. Hồ Chí Minh
+    - 500
+  - - Hà Nội
+    - 230
+  - - Thanh Hóa
+    - 117.47
+  - - Hải Phòng
+    - 80
+- id: budget-disbursement
+  section: quoc-gia
+  type: hbar
+  pct: true
+  half: true
+  title: Tỷ lệ giải ngân ngân sách KH, CN, ĐMST và chuyển đổi số năm 2026, đến 26/10 (%)
+  src: bcqg
+  items:
+  - - Cả nước
+    - 41.18
+  - - Khối địa phương
+    - 38.49
+  - - ĐMST ở địa phương
+    - 27.54
+- id: province-support
+  section: quoc-gia
+  type: pair
+  title: Hoạt động hỗ trợ khởi nghiệp ở địa phương, 2024 và 2026
+  note: Số 2024 lấy từ Báo cáo hệ sinh thái 2024, phạm vi và phương pháp khác năm 2026; chỉ tham khảo.
+  src: bcqg
+  names:
+  - '2024'
+  - '2026'
+  items:
+  - - Lượt tư vấn
+    - 1282
+    - 4505
+  - - Khóa đào tạo
+    - 187
+    - 492
+  - - Thỏa thuận hợp tác
+    - 66
+    - 163
+  - - Sự kiện, hội thảo
+    - 204
+    - 109
 pipeline:
 - stage: VC
   value: 509 triệu USD
@@ -743,3 +801,87 @@ pipeline:
   deals: 3 niêm yết
   signal: 0 công ty công nghệ được VC/PE hậu thuẫn
   status: Điểm nghẽn
+national:
+- label: Startup được thống kê chính thức
+  value: '508'
+  note: trong hơn 81.000 doanh nghiệp KH, CN và ĐMST; ước tính khoảng 4.000 startup
+  src: bcqg
+- label: Xếp hạng StartupBlink 2026
+  value: '#50'
+  note: tăng 5 bậc, thứ 5 Đông Nam Á; TP.HCM #98, Hà Nội #118, Đà Nẵng #554, Hải Phòng #776
+  src: bcqg
+- label: Vốn cổ phần startup nửa đầu 2026
+  value: 82 triệu USD
+  note: 9 thương vụ, thấp nhất từ 2019; riêng Pharmacity 50 triệu USD (PE), không tính Vinpearl
+  src: bcqg
+- label: Kỳ lân
+  value: '3'
+  note: Sky Mavis, MoMo, VNLIFE; chưa có kỳ lân mới từ 2021; khoảng 11 startup định giá trên 100 triệu USD
+  src: bcqg
+- label: Quỹ đầu tư
+  value: '208'
+  note: trên giấy tờ; năm 2025 chỉ 119 nhà đầu tư VC có giao dịch
+  src: bcqg
+- label: Địa phương có chính sách riêng
+  value: 28/34
+  note: 82,35% tỉnh, thành phố; 7 địa phương ban hành kế hoạch thực hiện Chiến lược quốc gia (NQ 86/NQ-CP)
+  src: bcqg
+- label: Ngân sách KH, CN, ĐMST, CĐS 2026
+  value: 52.680 tỷ đồng
+  note: giải ngân 41,18% đến 26/10/2026; nội dung ĐMST ở địa phương 27,54%
+  src: bcqg
+- label: Sandbox ở 3 thành phố
+  value: 8/50 hồ sơ
+  note: được cấp phép thử nghiệm tại Hà Nội, Đà Nẵng, TP.HCM (dự thảo 11/2026)
+  src: bcqg
+- label: Doanh nghiệp spin-off từ viện, trường
+  value: ~28
+  note: 27/991 doanh nghiệp KH&CN hình thành từ viện, trường; tỷ lệ thương mại hóa sáng chế khoảng 0,1%
+  src: bcqg
+- label: Mục tiêu 2030 (NQ 86/NQ-CP)
+  value: 10.000 startup
+  note: thị trường VC 1,5 tỷ USD năm 2030 (509 triệu USD năm 2025), 10 tỷ USD năm 2045
+  src: bcqg
+provinces_note: Mỗi địa phương xác định startup theo căn cứ khác nhau (công nhận theo NĐ 268/2025/NĐ-CP, xác nhận theo cơ chế đặc thù, rà soát hoặc ước tính), nên không cộng gộp hay so sánh trực tiếp. Số liệu theo báo cáo năm 2026 của từng địa phương.
+provinces:
+- region: Đồng bằng sông Hồng
+  rows:
+  - ['Hà Nội', 'khoảng 1.000', 'ước tính']
+  - ['Hải Phòng', '220', 'báo cáo địa phương; thêm 180 cá nhân, dự án']
+  - ['Hưng Yên', '2.650', 'thống kê diện rộng, chưa tách tiêu chí']
+  - ['Ninh Bình', '12', 'công nhận theo NĐ 268']
+  - ['Bắc Ninh', '1', 'công nhận theo NĐ 268']
+  - ['Quảng Ninh', '–', '41 doanh nghiệp KH&CN']
+- region: Trung du và miền núi phía Bắc
+  rows:
+  - ['Thái Nguyên', '14', 'doanh nghiệp có hoạt động khởi nghiệp, chưa được công nhận']
+  - ['Phú Thọ', '–', '31 doanh nghiệp KH&CN, công nghệ cao']
+  - ['Lào Cai, Lạng Sơn', '–', 'khoảng 50 dự án, ý tưởng']
+  - ['Các tỉnh còn lại', '–', 'chưa có startup được công nhận']
+- region: Bắc Trung Bộ
+  rows:
+  - ['Huế', '364', 'rà soát; thêm 500 cá nhân, nhóm, dự án']
+  - ['Quảng Trị', '67', 'rà soát; thêm 100 cá nhân, dự án']
+  - ['Nghệ An', '18', 'mới thành lập; 78 dự án được ươm tạo']
+  - ['Hà Tĩnh', '–', '50 cá nhân, nhóm dự án']
+  - ['Thanh Hóa', '–', 'chủ yếu dự án dự thi']
+- region: Duyên hải Nam Trung Bộ và Tây Nguyên
+  rows:
+  - ['Đà Nẵng', 'hơn 250', '73 xác nhận theo cơ chế đặc thù; hơn 200 cá nhân, nhóm, dự án']
+  - ['Gia Lai', '13', 'thêm 20 dự án']
+  - ['Quảng Ngãi', '5', 'thêm 5 dự án']
+  - ['Lâm Đồng', '1', 'thêm 86 dự án']
+  - ['Khánh Hòa', '–', '32 DNNVV khởi nghiệp được hỗ trợ xúc tiến thương mại']
+  - ['Đắk Lắk', '–', 'chưa có startup được công nhận']
+- region: Đông Nam Bộ
+  rows:
+  - ['TP. Hồ Chí Minh', '134', 'báo cáo địa phương; 313 cá nhân, nhóm, dự án; SIHUB ước tính TP chiếm khoảng 50% cả nước']
+  - ['Tây Ninh', '60', 'hoạt động không quá 5 năm; 100 cá nhân, dự án']
+  - ['Đồng Nai', '–', '68 cá nhân, dự án; mục tiêu ít nhất 20 startup mới năm 2026']
+- region: Đồng bằng sông Cửu Long
+  rows:
+  - ['Đồng Tháp', '20', '']
+  - ['An Giang', '7', 'thêm 44 cá nhân, dự án']
+  - ['Cà Mau', '–', '132 cá nhân, dự án']
+  - ['Vĩnh Long', '–', '112 cá nhân, dự án']
+  - ['Cần Thơ', '–', '68 cá nhân, nhóm, dự án được hỗ trợ; hơn 200 ý tưởng trên sàn giao dịch khởi nghiệp']

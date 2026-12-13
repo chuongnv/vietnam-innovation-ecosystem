@@ -9,12 +9,13 @@ sectors:
 website: https://natif.vn/
 website_status: Tên miền natif.vn không phân giải được (11/2026)
 description:
-  vi: Trình bày hỗ trợ tài chính cho doanh nghiệp tại hội thảo 17/11/2026; điều kiện và mức hỗ trợ chưa cập nhật.
-  en: Presented financial support for businesses at a workshop on 17 November 2026; eligibility conditions and support levels have not been updated.
+  vi: Quỹ của Bộ KH&CN hỗ trợ doanh nghiệp đổi mới, hoàn thiện, làm chủ công nghệ (tổ chức theo NĐ 77/2026/NĐ-CP). Năm 2026 có trên 300 tỷ đồng; đồng tài trợ ứng dụng AI tối đa 50%, không quá 3 tỷ đồng mỗi nhiệm vụ; hỗ trợ 50% lãi suất vay, tối đa 6%/năm trong 5 năm.
+  en: MOST fund supporting firms to adopt, upgrade and master technology (Decree 77/2026). Over VND 300 billion in 2026; co-funds AI adoption up to 50% (max VND 3 billion per project) and subsidises 50% of loan interest, up to 6% a year for 5 years.
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Tài liệu Hội thảo phổ biến pháp luật công nghiệp công nghệ số 17/11/2026
 - Bản đồ hệ sinh thái
+- Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia, Bộ KH&CN; bản 12/2026)
 legacy_id: d116

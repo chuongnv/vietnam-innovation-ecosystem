@@ -1,0 +1,18 @@
+id: fund-nafosted
+name:
+  vi: Quỹ Phát triển khoa học và công nghệ quốc gia (NAFOSTED)
+  en: National Foundation for Science and Technology Development (NAFOSTED)
+alt_names:
+- NAFOSTED
+type: fund
+categories:
+- Quỹ nhà nước
+website: https://nafosted.gov.vn/
+description:
+  vi: 'Quỹ của Bộ KH&CN tài trợ nghiên cứu cơ bản, nghiên cứu ứng dụng và phát triển công nghệ (tổ chức theo NĐ 229/2026/NĐ-CP). Mức tối đa: nghiên cứu ứng dụng 8 tỷ đồng, phát triển công nghệ 10 tỷ đồng, định hướng công nghệ chiến lược 20 tỷ đồng mỗi nhiệm vụ.'
+  en: 'MOST foundation funding basic research, applied research and technology development (Decree 229/2026). Caps per project: VND 8 billion for applied research, 10 billion for technology development, 20 billion for strategic-technology work.'
+region: ha-noi
+verification:
+  level: source_checked
+sources:
+- Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia, Bộ KH&CN; bản 12/2026)
