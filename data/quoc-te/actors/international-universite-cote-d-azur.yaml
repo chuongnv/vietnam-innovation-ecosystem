@@ -1,0 +1,18 @@
+id: international-universite-cote-d-azur
+name:
+  vi: Đại học Côte d'Azur
+  en: Université Côte d'Azur
+type: international
+categories:
+- Đại học
+- Pháp
+website: https://univ-cotedazur.fr
+description:
+  vi: Đại học tại Nice (Pháp), kế thừa Đại học Nice-Sophia Antipolis, đối tác sáng lập Viện Công nghệ Quốc tế DNIIT của Đại học Đà Nẵng.
+  en: University in Nice, France, successor to the University of Nice-Sophia Antipolis and founding partner of the University of Da Nang's DNIIT.
+region: quoc-te
+verification:
+  level: unverified
+sources:
+- giaoduc.net.vn
+source_url: https://giaoduc.net.vn/da-nang-co-vien-cong-nghe-quoc-te-dau-tien-post179240.gd
