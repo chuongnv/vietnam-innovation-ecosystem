@@ -950,7 +950,7 @@ if BENCH:
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{kp}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(co.get("insights"))}
 {('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền →</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
-<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor: số liệu, 8 nhận định, con đường hình thành unicorn →</span></a>
+<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, 8 nhận định, con đường hình thành unicorn →</span></a>
 {('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2025 (hạng trên 139)" data-en="GII 2025 pillars (rank of 139)">Bảy trụ cột GII 2025 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2025"]["pillars"])) if co.get("gii_2025") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
@@ -2235,7 +2235,7 @@ if os.path.exists(_vcp):
         t = c["type"]
         body = svg_combo(c) if t in ("combo", "bars") else svg_hbar(c) if t == "hbar" else svg_pair(c)
         return (f'<figure class="vc-fig{" half" if c.get("half") else ""}" id="bd-{c["id"]}"><figcaption>{e(c["title"])}</figcaption>{body}'
-                + (f'<p class="small muted">{e(c["note"])}</p>' if c.get("note") else "") + f'<p class="vc-src">Nguồn: {e(S[c["src"]]["by"])}</p></figure>')
+                + (f'<p class="small muted">{e(c["note"])}</p>' if c.get("note") else "") + f'<p class="vc-src">Nguồn: {e(", ".join(S[k]["by"] for k in (c["src"] if isinstance(c["src"], list) else [c["src"]])))}</p></figure>')
     def charts_for(sec):
         xs = [c for c in VC.get("charts", []) if c["section"] == sec]
         return ('<div class="vc-charts">' + "".join(chart_fig(c) for c in xs) + "</div>") if xs else ""
@@ -2248,7 +2248,7 @@ if os.path.exists(_vcp):
     srcs = "".join(f'<li><b>{e(v["title"])}</b> · {e(v["by"])}, {e(v["date"])}</li>' for v in S.values())
     vc_body = f"""
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
-<p class="lead" data-vi="Tổng hợp bốn báo cáo về vốn đầu tư mạo hiểm Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of four venture capital reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp bốn báo cáo về vốn đầu tư mạo hiểm Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
+<p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
 <div class="wrap" style="padding-bottom:72px">
 <a class="mm-promo" style="margin-bottom:18px" href="{SITE_ROOT}ban-do-ai/#dau-tu-ai"><b>Bức tranh đầu tư AI toàn cầu 2026</b><span>519 tỷ USD vốn mạo hiểm vào AI, 76% vào Mỹ: định giá, doanh thu các phòng thí nghiệm, mua bán sáp nhập (Dealroom × Air Street) →</span></a>
 <nav class="onpage small"><a href="#viet-nam">Việt Nam</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
@@ -2622,7 +2622,7 @@ Người khởi xướng, điều phối: Nguyễn Văn Chương (Chuong Nguyen)
 - [Cơ hội]({SITE_URL}/co-hoi/): kêu gọi hồ sơ, cuộc thi, demo day, kết nối đầu tư
 - [Chính sách]({SITE_URL}/chinh-sach/): văn bản chính sách và kết quả thực hiện
 - [Bản đồ thị trường AI Việt Nam]({SITE_URL}/ban-do-ai/)
-- [Đầu tư mạo hiểm 2026]({SITE_URL}/von-dau-tu/): số liệu và nhận định từ VPCA, TVS, DealStreetAsia, Endeavor
+- [Đầu tư mạo hiểm 2026]({SITE_URL}/von-dau-tu/): số liệu và nhận định từ VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE
 - [Phương pháp]({SITE_URL}/gioi-thieu/phuong-phap/), [Quyền riêng tư]({SITE_URL}/gioi-thieu/quyen-rieng-tu/)
 
 ## Dữ liệu tải về
@@ -2655,7 +2655,7 @@ _desc_pages = [
  ("Sự kiện", "su-kien/", "Sự kiện khởi nghiệp, đổi mới sáng tạo sắp tới, đang diễn ra và thường niên tại Đà Nẵng, TP.HCM, Hà Nội; lịch tháng; tệp lịch .ics cho từng sự kiện."),
  ("Cơ hội", "co-hoi/", "Kêu gọi hồ sơ, cuộc thi khởi nghiệp, demo day, chương trình tăng tốc, kết nối đầu tư; hạn nộp và đơn vị tham gia."),
  ("Chính sách", "chinh-sach/", "Văn bản chính sách hỗ trợ khởi nghiệp, đổi mới sáng tạo theo địa phương và năm, kèm kết quả thực hiện khi có số liệu."),
- ("Đầu tư mạo hiểm 2026", "von-dau-tu/", "Tổng hợp báo cáo VPCA, TVS, DealStreetAsia, Endeavor: số liệu vốn VC, PE, M&A Việt Nam và Đông Nam Á, 18 biểu đồ, 8 nhận định, con đường hình thành unicorn."),
+ ("Đầu tư mạo hiểm 2026", "von-dau-tu/", "Tổng hợp báo cáo VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu vốn VC, PE, M&A Việt Nam và Đông Nam Á, 19 biểu đồ, 8 nhận định, con đường hình thành unicorn."),
  ("Dữ liệu", "du-lieu/", "Tải dữ liệu mở CSV, JSON, GeoJSON theo giấy phép CC BY 4.0, cùng số liệu chất lượng dữ liệu."),
  ("Phương pháp", "gioi-thieu/phuong-phap/", "Nguồn dữ liệu, quy trình đối chiếu, bốn mức xác minh, quy tắc về dữ liệu cá nhân và cách ghi nguồn."),
 ]
