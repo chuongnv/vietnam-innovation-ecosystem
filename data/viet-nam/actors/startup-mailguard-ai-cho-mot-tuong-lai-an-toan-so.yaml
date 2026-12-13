@@ -4,7 +4,6 @@ name:
 type: startup
 sectors:
 - ai
-- web3
 region: viet-nam
 verification:
   level: unverified

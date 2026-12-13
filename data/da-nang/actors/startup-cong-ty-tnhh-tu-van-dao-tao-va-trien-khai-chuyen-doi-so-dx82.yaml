@@ -4,7 +4,6 @@ name:
 type: startup
 sectors:
 - ai
-- web3
 - edu
 website: https://dx82.vn/
 region: da-nang
