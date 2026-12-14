@@ -2179,9 +2179,9 @@ if os.path.exists(_vcp):
     def _src(keys):
         keys = keys if isinstance(keys, list) else [keys]
         return '<span class="vc-src">' + ", ".join(e(S[k]["by"]) for k in keys if k in S) + "</span>"
-    def _grid(items):
+    def _grid(items, src=True):
         return '<div class="kpis vc-kpis">' + "".join(
-            f'<div class="kpi"><p class="kv">{e(x["value"])}</p><p class="kl">{e(x["label"])}</p><p class="kn small muted">{e(x.get("note",""))}</p>{_src(x["src"])}</div>' for x in items) + "</div>"
+            f'<div class="kpi"><p class="kv">{e(x["value"])}</p><p class="kl">{e(x["label"])}</p><p class="kn small muted">{e(x.get("note",""))}</p>{_src(x["src"]) if src else ""}</div>' for x in items) + "</div>"
     ins = "".join(f'<li><span>{e(x["text"])}</span> {_src(x["src"])}</li>' for x in VC["insights"])
     steps = "".join(f'<li class="up-step"><span class="up-n">{k}</span><h3>{e(x["step"])}</h3><p>{e(x["text"])}</p>{_src(x["src"])}</li>' for k, x in enumerate(VC["unicorn_path"], 1))
     # ---- biểu đồ vẽ lại từ báo cáo ----
@@ -2231,14 +2231,14 @@ if os.path.exists(_vcp):
                 g += f'<rect x="{lw}" y="{y0 + j*15}" width="{max(2, wv):.1f}" height="13" rx="2" fill="{col}"/><text x="{lw + wv + 5:.1f}" y="{y0 + j*15 + 11}" class="ax vb">{e(_fmt(v))}</text>'
         leg = f'<span class="lg-i"><i style="background:#9FB7B5"></i>{e(c["names"][0])}</span><span class="lg-i"><i style="background:{C1}"></i>{e(c["names"][1])}</span>'
         return f'<div class="legend">{leg}</div><svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(c["title"])}">{g}</svg>'
-    def chart_fig(c):
+    def chart_fig(c, src=True):
         t = c["type"]
         body = svg_combo(c) if t in ("combo", "bars") else svg_hbar(c) if t == "hbar" else svg_pair(c)
         return (f'<figure class="vc-fig{" half" if c.get("half") else ""}" id="bd-{c["id"]}"><figcaption>{e(c["title"])}</figcaption>{body}'
-                + (f'<p class="small muted">{e(c["note"])}</p>' if c.get("note") else "") + f'<p class="vc-src">Nguồn: {e(", ".join(S[k]["by"] for k in (c["src"] if isinstance(c["src"], list) else [c["src"]])))}</p></figure>')
-    def charts_for(sec):
+                + (f'<p class="small muted">{e(c["note"])}</p>' if c.get("note") else "") + (f'<p class="vc-src">Nguồn: {e(", ".join(S[k]["by"] for k in (c["src"] if isinstance(c["src"], list) else [c["src"]])))}</p>' if src else "") + '</figure>')
+    def charts_for(sec, src=True):
         xs = [c for c in VC.get("charts", []) if c["section"] == sec]
-        return ('<div class="vc-charts">' + "".join(chart_fig(c) for c in xs) + "</div>") if xs else ""
+        return ('<div class="vc-charts">' + "".join(chart_fig(c, src) for c in xs) + "</div>") if xs else ""
     pipe = VC.get("pipeline") or []
     pipe_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Mắt xích</th><th>2025</th><th>Thay đổi</th><th>Hoạt động</th><th>Tín hiệu</th><th>Đánh giá</th></tr></thead><tbody>'
                  + "".join(f'<tr><td><b>{e(p["stage"])}</b></td><td>{e(p["value"])}</td><td>{e(p["change"])}</td><td>{e(p["deals"])}</td><td>{e(p["signal"])}</td><td><span class="ev-badge {"up" if p["status"] == "Đúng hướng" else "live"}">{e(p["status"])}</span></td></tr>' for p in pipe)
@@ -2249,14 +2249,24 @@ if os.path.exists(_vcp):
     prov = VC.get("provinces") or []
     prov_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Vùng</th><th>Tỉnh, thành phố</th><th>Startup</th><th>Căn cứ, ghi chú</th></tr></thead><tbody>'
                  + "".join(f'<tr><td>{e(g["region"]) if k == 0 else ""}</td><td><b>{e(r[0])}</b></td><td>{e(r[1])}</td><td class="small">{e(r[2])}</td></tr>' for g in prov for k, r in enumerate(g["rows"]))
-                 + f'</tbody></table></div><p class="small muted">{e(VC.get("provinces_note", ""))}</p>{_src("bcqg")}') if prov else ""
+                 + f'</tbody></table></div><p class="small muted">{e(VC.get("provinces_note", ""))}</p>') if prov else ""
     psup = VC.get("province_support") or []
     psup_html = ('<h3 style="margin-top:26px">Hỗ trợ theo giai đoạn ở địa phương</h3><ul class="vc-ins">'
-                 + "".join(f'<li><span><b>{e(x["province"])}:</b> {e(x["text"])}</span> {_src(x["src"])}</li>' for x in psup)
+                 + "".join(f'<li><span><b>{e(x["province"])}:</b> {e(x["text"])}</span></li>' for x in psup)
                  + f'</ul><p class="small muted">{e(VC.get("province_support_note", ""))}</p>') if psup else ""
+    # Mục quốc gia: ghi nguồn một lần ở cuối mục thay vì lặp ở từng thẻ, biểu đồ
+    def _keys(x):
+        return x["src"] if isinstance(x["src"], list) else [x["src"]]
+    nat_items = (VC.get("national") or []) + [c for c in VC.get("charts", []) if c["section"] == "quoc-gia"] + psup
+    nat_keys = list(dict.fromkeys(k for x in nat_items for k in _keys(x) if k in S))
+    nat_only = {k: list(dict.fromkeys(x.get("label") or x.get("title") or "Hỗ trợ theo giai đoạn ở địa phương" for x in nat_items if _keys(x) == [k])) for k in nat_keys}
+    nat_src = ('<div class="vc-src-note small muted" style="margin-top:22px"><p><b>Nguồn:</b></p><ul>'
+               + "".join(f'<li>{e(S[k]["title"])} · {e(S[k]["by"])}, {e(S[k]["date"])}'
+                         + (f'. Dùng cho: {e("; ".join(nat_only[k]))}' if len(nat_keys) > 1 and k != nat_keys[0] and nat_only[k] else "") + '</li>' for k in nat_keys)
+               + '</ul></div>') if nat_keys else ""
     nat_html = (f'<section id="quoc-gia" class="sec"><h2 data-vi="Hệ sinh thái quốc gia 2026" data-en="National ecosystem 2026">Hệ sinh thái quốc gia 2026</h2>'
                 f'<p class="small muted">Theo Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 của Bộ KH&amp;CN (kỳ 15/10/2025–14/10/2026) và dự thảo Báo cáo thường niên 2026 công bố ngày 13/12/2026.</p>'
-                f'{_grid(VC["national"])}{charts_for("quoc-gia")}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}{psup_html}</section>') if VC.get("national") else ""
+                f'{_grid(VC["national"], src=False)}{charts_for("quoc-gia", src=False)}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}{psup_html}{nat_src}</section>') if VC.get("national") else ""
     vc_body = f"""
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
 <p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
