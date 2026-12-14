@@ -4,12 +4,13 @@ name:
   en: Agency for Startups and Technology Enterprises (MOST)
 type: government
 description:
-  vi: Cơ quan của Bộ KH&CN quản lý khởi nghiệp sáng tạo và doanh nghiệp công nghệ; đơn vị chủ quản của NSSC và Trung tâm Ươm tạo công nghệ. Cùng Viện Đổi mới sáng tạo Quốc gia biên soạn Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026; đầu mối số liệu khởi nghiệp của 34 tỉnh, thành phố (Công văn 8494/BKHCN-CKN).
-  en: MOST agency for innovative startups and technology enterprises; parent body of NSSC and the Technology Incubation Centre. Co-authored the National Innovative Startup Ecosystem Report 2026 with the National Innovation Institute and collects startup data from all 34 provinces.
+  vi: 'Cơ quan của Bộ KH&CN quản lý khởi nghiệp sáng tạo và doanh nghiệp công nghệ; chủ quản NSSC, Trung tâm Ươm tạo công nghệ. Biên soạn Báo cáo hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026; đầu mối số liệu khởi nghiệp của 34 tỉnh, thành phố. Vận hành Cơ sở dữ liệu khởi nghiệp sáng tạo quốc gia (csdl.natec.gov.vn), nơi định danh startup và doanh nghiệp KH&CN; dữ liệu cần đăng nhập.'
+  en: 'MOST agency for innovative startups and technology enterprises; parent body of NSSC and the Technology Incubation Centre. Co-authored the National Innovative Startup Ecosystem Report 2026 and collects startup data from all 34 provinces. Runs the National Innovative Startup Database (csdl.natec.gov.vn), where startups and S&T enterprises are registered; login required.'
 region: ha-noi
 verification:
   level: source_checked
 sources:
 - Website NSSC (nssc.gov.vn, 12/2026)
 - Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia, Bộ KH&CN; bản 12/2026)
+- Dự thảo Báo cáo thường niên hệ sinh thái khởi nghiệp sáng tạo Việt Nam 2026 (công bố 13/12/2026); trang csdl.natec.gov.vn (xem 14/12/2026)
 source_url: https://nssc.gov.vn/

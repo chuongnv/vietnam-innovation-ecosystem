@@ -29,6 +29,10 @@ sources:
     title: Báo cáo Tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 (kỳ 15/10/2025–14/10/2026, tổng hợp báo cáo của 34 tỉnh, thành phố; số liệu thị trường vốn dẫn VPCA, NIC, BCG và DealStreetAsia)
     by: Cục Khởi nghiệp và Doanh nghiệp công nghệ, Viện Đổi mới sáng tạo Quốc gia (Bộ KH&CN)
     date: 12/2026
+  bctn:
+    title: 'Dự thảo Báo cáo thường niên hệ sinh thái khởi nghiệp sáng tạo Việt Nam 2026 (công bố 13/12/2026 tại Hà Nội, Ngày hội Khởi nghiệp sáng tạo quốc gia; tổng hợp báo cáo của 28/34 địa phương nhận được đến 10/12/2026). Số liệu theo tin MST, VietnamPlus, Sức khỏe & Đời sống và bản tóm tắt của ban tổ chức; một số số liệu chỉ có trong bản tóm tắt, ghi rõ ở từng chỉ số.'
+    by: Cục Khởi nghiệp và Doanh nghiệp công nghệ, dự thảo Báo cáo thường niên 2026
+    date: 12/2026
 vietnam:
 - label: Vốn VC năm 2025
   value: 509 triệu USD
@@ -782,6 +786,41 @@ charts:
   - - Sự kiện, hội thảo
     - 204
     - 109
+- id: st-enterprises-province
+  section: quoc-gia
+  type: hbar
+  half: true
+  title: Doanh nghiệp KH&CN theo địa phương, đầu 12/2026
+  note: 'Năm địa phương dẫn đầu; Hà Nội và TP.HCM chiếm khoảng 38% cả nước. Nhiều tỉnh miền núi, Tây Nguyên và đồng bằng sông Cửu Long có rất ít hoặc chưa có. Số Quảng Ninh, Đà Nẵng theo bản tóm tắt của ban tổ chức.'
+  src: bctn
+  items:
+  - - Hà Nội
+    - 228
+  - - TP. Hồ Chí Minh
+    - 152
+  - - Hải Phòng
+    - 81
+  - - Quảng Ninh
+    - 41
+  - - Đà Nẵng
+    - 40
+- id: st-enterprises-sector
+  section: quoc-gia
+  type: hbar
+  pct: true
+  half: true
+  title: Cơ cấu lĩnh vực của doanh nghiệp KH&CN (%)
+  note: Còn lại khoảng 8,3% thuộc các lĩnh vực khác.
+  src: bctn
+  items:
+  - - Công nghệ sinh học
+    - 39.3
+  - - Công nghệ thông tin
+    - 23
+  - - Tự động hóa
+    - 19.2
+  - - Vật liệu mới
+    - 10.2
 pipeline:
 - stage: VC
   value: 509 triệu USD
@@ -806,6 +845,18 @@ national:
   value: '508'
   note: trong hơn 81.000 doanh nghiệp KH, CN và ĐMST; ước tính khoảng 4.000 startup
   src: bcqg
+- label: Doanh nghiệp KH&CN
+  value: '993'
+  note: đến đầu 12/2026 (991 trong báo cáo tổng quan 10/2026); Hà Nội và TP.HCM chiếm khoảng 38%; 120 doanh nghiệp đầu tư 2.247,98 tỷ đồng cho KH&CN, ĐMST
+  src: bctn
+- label: Ưu đãi thuế cho doanh nghiệp KH&CN (2025)
+  value: 171,7 tỷ đồng
+  note: 49 doanh nghiệp được miễn, giảm thuế TNDN; thêm 6 doanh nghiệp được miễn, giảm tiền thuê đất 167,26 tỷ đồng (giá trị theo bản tóm tắt của ban tổ chức)
+  src: bctn
+- label: Doanh nhân trẻ tiêu biểu được vinh danh 2026
+  value: '86'
+  note: trong khởi nghiệp, đổi mới sáng tạo; 10 người được chọn tiêu biểu nhất
+  src: bctn
 - label: Xếp hạng StartupBlink 2026
   value: '#50'
   note: tăng 5 bậc, thứ 5 Đông Nam Á; TP.HCM #98, Hà Nội #118, Đà Nẵng #554, Hải Phòng #776
@@ -817,7 +868,7 @@ national:
 - label: Kỳ lân
   value: '3'
   note: Sky Mavis, MoMo, VNLIFE; chưa có kỳ lân mới từ 2021; khoảng 11 startup định giá trên 100 triệu USD
-  src: bcqg
+  src: [bcqg, bctn]
 - label: Quỹ đầu tư
   value: '208'
   note: trên giấy tờ; năm 2025 chỉ 119 nhà đầu tư VC có giao dịch
@@ -842,6 +893,17 @@ national:
   value: 10.000 startup
   note: thị trường VC 1,5 tỷ USD năm 2030 (509 triệu USD năm 2025), 10 tỷ USD năm 2045
   src: bcqg
+province_support:
+- province: TP. Hồ Chí Minh
+  text: Hỗ trợ theo giai đoạn, mỗi dự án tối đa 40 triệu đồng tiền ươm tạo, 80 triệu đồng ươm tạo, 400 triệu đồng tăng tốc.
+  src: bctn
+- province: Hưng Yên
+  text: Tối đa 1 tỷ đồng mỗi doanh nghiệp để sản xuất thử nghiệm, hoàn thiện công nghệ.
+  src: bctn
+- province: Đà Nẵng
+  text: 'Năm 2026 dành 6,274 tỷ đồng cho 67 dự án (58 dự án tiền ươm tạo, 9 dự án phát triển doanh nghiệp). Cơ chế đặc thù: miễn thuế TNDN và TNCN 5 năm trong lĩnh vực khởi nghiệp sáng tạo, vi mạch, AI; hỗ trợ tối đa 2 tỷ đồng mỗi dự án khởi nghiệp sáng tạo; chuyên gia, nhà khoa học được hỗ trợ đến 50 triệu đồng/tháng và lưu trú đến 20 triệu đồng/tháng.'
+  src: bctn
+province_support_note: Số tiền theo bản tóm tắt của ban tổ chức Hội nghị công bố báo cáo (13/12/2026); chưa đối chiếu với văn bản chính sách của từng địa phương.
 provinces_note: Mỗi địa phương xác định startup theo căn cứ khác nhau (công nhận theo NĐ 268/2025/NĐ-CP, xác nhận theo cơ chế đặc thù, rà soát hoặc ước tính), nên không cộng gộp hay so sánh trực tiếp. Số liệu theo báo cáo năm 2026 của từng địa phương.
 provinces:
 - region: Đồng bằng sông Hồng
