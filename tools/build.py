@@ -2250,9 +2250,13 @@ if os.path.exists(_vcp):
     prov_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Vùng</th><th>Tỉnh, thành phố</th><th>Startup</th><th>Căn cứ, ghi chú</th></tr></thead><tbody>'
                  + "".join(f'<tr><td>{e(g["region"]) if k == 0 else ""}</td><td><b>{e(r[0])}</b></td><td>{e(r[1])}</td><td class="small">{e(r[2])}</td></tr>' for g in prov for k, r in enumerate(g["rows"]))
                  + f'</tbody></table></div><p class="small muted">{e(VC.get("provinces_note", ""))}</p>{_src("bcqg")}') if prov else ""
+    psup = VC.get("province_support") or []
+    psup_html = ('<h3 style="margin-top:26px">Hỗ trợ theo giai đoạn ở địa phương</h3><ul class="vc-ins">'
+                 + "".join(f'<li><span><b>{e(x["province"])}:</b> {e(x["text"])}</span> {_src(x["src"])}</li>' for x in psup)
+                 + f'</ul><p class="small muted">{e(VC.get("province_support_note", ""))}</p>') if psup else ""
     nat_html = (f'<section id="quoc-gia" class="sec"><h2 data-vi="Hệ sinh thái quốc gia 2026" data-en="National ecosystem 2026">Hệ sinh thái quốc gia 2026</h2>'
-                f'<p class="small muted">Theo Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 của Bộ KH&amp;CN (kỳ 15/10/2025–14/10/2026).</p>'
-                f'{_grid(VC["national"])}{charts_for("quoc-gia")}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}</section>') if VC.get("national") else ""
+                f'<p class="small muted">Theo Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 của Bộ KH&amp;CN (kỳ 15/10/2025–14/10/2026) và dự thảo Báo cáo thường niên 2026 công bố ngày 13/12/2026.</p>'
+                f'{_grid(VC["national"])}{charts_for("quoc-gia")}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}{psup_html}</section>') if VC.get("national") else ""
     vc_body = f"""
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
 <p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
