@@ -374,6 +374,246 @@
           }
         }
       }
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Tri thức nghiên cứu của nhóm, viện, phòng thí nghiệm: số liệu, hướng nghiên cứu, dịch vụ, sản phẩm công nghệ, tài sản trí tuệ, đề tài, công bố tiêu biểu, phần mềm. Lấy từ trang chính thức của đơn vị; ghi as_of và source.",
+      "required": [
+        "as_of",
+        "source"
+      ],
+      "properties": {
+        "as_of": {
+          "type": "string",
+          "format": "date"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "stats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "value"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "areas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "products": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "summary"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string"
+              },
+              "trl": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9
+              },
+              "summary": {
+                "type": "string"
+              },
+              "applications": {
+                "type": "string"
+              },
+              "ip": {
+                "type": "string"
+              },
+              "projects": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              }
+            }
+          }
+        },
+        "ip": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "number",
+              "kind",
+              "title"
+            ],
+            "properties": {
+              "number": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "filed": {
+                "type": "string",
+                "format": "date"
+              },
+              "accepted": {
+                "type": "string",
+                "format": "date"
+              },
+              "decision": {
+                "type": "string"
+              },
+              "owner": {
+                "type": "string"
+              },
+              "project": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "level": {
+                "type": "string"
+              },
+              "funder": {
+                "type": "string"
+              },
+              "years": {
+                "type": "string"
+              },
+              "lead": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "ongoing",
+                  "completed"
+                ]
+              },
+              "products": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "publications_url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "publications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "year"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "journal": {
+                "type": "string"
+              },
+              "year": {
+                "type": "integer"
+              },
+              "doi": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "rank": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "software": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

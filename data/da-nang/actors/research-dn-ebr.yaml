@@ -1,0 +1,450 @@
+id: research-dn-ebr
+name:
+  vi: Nhóm Nghiên cứu Tiềm năng Môi trường và Tài nguyên Sinh vật (DN-EBR), Trường ĐH Sư phạm – ĐHĐN
+  en: Environment & Biological Resource Research Team (DN-EBR), University of Education – University of Danang
+alt_names:
+- DN-EBR
+- DNEBR
+- Nhóm nghiên cứu DN-EBR
+- Nhóm Nghiên cứu Tiềm năng Môi trường và Tài nguyên Sinh vật
+type: research
+categories:
+- Nhóm nghiên cứu
+- Nhóm nghiên cứu tiềm năng ĐHĐN
+- Công nghệ sinh học, vi tảo
+- Môi trường, vi nhựa
+sectors:
+- climate
+- agrifood
+- deeptech
+founded: 2012
+status: active
+website: https://www.dnebr.com/
+address: 459 Tôn Đức Thắng, phường Hòa Khánh, Đà Nẵng
+contact_email: tdmau@ued.udn.vn
+description:
+  vi: Nhóm nghiên cứu tiềm năng của ĐH Đà Nẵng (2026), đặt tại Trường ĐH Sư phạm. Ba hướng chính là công nghệ sinh học (vi tảo, vi sinh, nấm dược liệu, sinh học phân tử), nông nghiệp thông minh (IoT, thị giác máy tính, cảnh báo sớm) và khoa học môi trường (thu CO₂ bằng vi tảo, vi nhựa, độc chất học, đa dạng sinh học).
+  en: A University of Danang "potential research group" (2026) based at the University of Education. It works in biotechnology (microalgae, microbes, medicinal fungi, molecular biology), smart agriculture (IoT, computer vision, early warning) and environmental science (CO₂ capture by microalgae, microplastics, ecotoxicology, biodiversity).
+leadership:
+- role: Trưởng nhóm
+  name: PGS.TS. Trịnh Đăng Mậu
+  source: https://www.dnebr.com/thanh-vien/
+- role: Người sáng lập, cố vấn khoa học
+  name: PGS.TS. Võ Văn Minh
+  source: https://www.dnebr.com/thanh-vien/
+- role: Thư ký khoa học
+  name: TS. Bùi Thị Như Quỳnh
+  source: https://www.dnebr.com/thanh-vien/
+history:
+- date: '2012'
+  text: Thành lập theo Quyết định 150/QĐ-ĐHĐN-KHCNMT của Đại học Đà Nẵng, do PGS.TS. Võ Văn Minh sáng lập.
+  source: https://www.dnebr.com/
+- date: '2022-12-30'
+  text: Bằng độc quyền sáng chế 1-2022-03859 (nuôi Haematococcus pluvialis bằng muối oxalate nano nhũ hóa) được chấp nhận đơn hợp lệ; chủ đơn là Trường ĐH Sư phạm – ĐHĐN.
+  source: https://www.dnebr.com/san-pham-cong-nghe/
+- date: '2025-05-08'
+  text: Giải pháp hữu ích 2-2025-00181 (sàng lọc nhanh nước ô nhiễm qua chuyển động luân trùng bằng phân tích ảnh) được chấp nhận đơn hợp lệ; chủ đơn là Đại học Đà Nẵng.
+  source: https://www.dnebr.com/san-pham-cong-nghe/
+- date: '2025'
+  text: Ký hợp đồng 1486-2025/HĐ/BSR-ĐHSPĐN với Quỹ phát triển KH&CN của BSR, nuôi vi tảo làm nhiên liệu sinh học từ khí thải và nước thải Nhà máy Lọc dầu Dung Quất (2025–2027).
+  source: https://www.dnebr.com/du-an/
+- date: '2026-05-04'
+  text: Được Đại học Đà Nẵng công nhận là Nhóm nghiên cứu tiềm năng (Quyết định 1691/QĐ-ĐHĐN).
+  source: https://www.dnebr.com/
+research:
+  as_of: '2026-12-15'
+  source: https://www.dnebr.com/
+  stats:
+  - label: Đề tài, dự án KH&CN
+    value: '29'
+    note: 12 đang thực hiện, 17 đã nghiệm thu
+  - label: Công bố khoa học
+    value: '504'
+    note: 319 bài WoS/Scopus/ESCI; 16 bài Q1/Q2
+  - label: Sản phẩm công nghệ và tài sản trí tuệ
+    value: '12'
+    note: 10 sản phẩm, 1 sáng chế, 1 giải pháp hữu ích
+  - label: Thành viên
+    value: '113'
+    note: 17 giảng viên, nghiên cứu viên; 6 NCS, 5 học viên cao học; 85 sinh viên
+  - label: Đề tài sinh viên đã hướng dẫn
+    value: '313'
+    note: từ năm 2012
+  areas:
+  - 'Công nghệ sinh học: vi tảo, vi sinh vật, nấm dược liệu, sinh học phân tử'
+  - 'Nông nghiệp thông minh và sau thu hoạch: IoT, thị giác máy tính, hệ thống cảnh báo sớm, chế biến'
+  - 'Khoa học môi trường và bảo tồn hệ sinh thái: thu giữ CO₂ bằng vi tảo, vi nhựa, độc chất học, đa dạng sinh học'
+  services:
+  - 'R&D từ phòng thí nghiệm tới pilot cho doanh nghiệp: vi tảo, sinh học ứng dụng, độc chất học sinh thái; bể quang sinh học 80 L thu CO₂, giám sát IoT (pH, ánh sáng, nhiệt độ), ngân hàng giống tảo nước ngọt và biển bản địa'
+  - 'Thử độc cấp tính, mãn tính và đa thế hệ trên động vật phù du, theo dõi hành vi bằng AI (RotiTracker AI)'
+  - 'Tách chiết và định danh polymer vi nhựa trong nước, trầm tích và sinh vật; real-time PCR phát hiện gen độc tố; hệ gen so sánh và phiên mã'
+  - 'Học sâu đếm, đo sinh vật thủy sinh; nền tảng Web-GIS cho đa dạng sinh học và sức khỏe thủy vực'
+  - 'Quy trình hợp tác: tiếp nhận yêu cầu theo NDA, thử nghiệm theo SOP, hợp đồng R&D, cấp phép sở hữu trí tuệ hoặc chuyển giao qua Trường, bàn giao và hỗ trợ sau nghiệm thu'
+  products:
+  - code: DNEBR-TECH-01
+    name: Hệ thống cảnh báo sớm sinh học (BEWS) và RotiTracker AI
+    category: Phần mềm AI, thị giác máy tính
+    trl: 7
+    summary: Giám sát chất lượng nước theo thời gian thực bằng cách theo dõi hành vi bơi của luân trùng Brachionus qua phân tích ảnh và học sâu (tốc độ, độ quanh co quỹ đạo), phát hiện sớm hóa chất, kim loại nặng, chất gây rối loạn nội tiết.
+    applications: Nước cấp sinh hoạt; giám sát nước thải công nghiệp; độc chất học trong phòng thí nghiệm
+    ip: Giải pháp hữu ích 2-2025-00181
+    projects: [B2023-DNA-20]
+  - code: DNEBR-TECH-11
+    name: Bản sao số 3D AlgaeSmart, SCADA hai chiều và MES
+    category: Nền tảng số
+    trl: 7
+    summary: Mô hình 3D nhà máy trên trình duyệt nối dữ liệu IoT thời gian thực; điều khiển SCADA hai chiều (Modbus RTU/TCP, ESP32, LoRaWAN) cho bơm, van, sục khí, chiếu sáng; dự báo sinh trưởng, quản lý mẻ (MES), cảnh báo. Đồng phát triển với Công ty CP ABR SolTech, triển khai tại trại tảo ĐHSP (SpiUED, pilot BSR).
+    applications: Sản xuất vi tảo; nuôi trồng thủy sản; nhà kính thông minh; quá trình sinh học
+    projects: [1486-2025/HĐ/BSR-ĐHSPĐN]
+    url: https://abrsoltech.dnebr.com/
+  - code: DNEBR-TECH-02
+    name: Pilot quang sinh học nuôi vi tảo bằng CO₂ và nước thải công nghiệp
+    category: Quy trình, chuyển giao
+    trl: 6
+    summary: Nuôi, thu hoạch và tách dầu từ vi tảo giàu lipid dùng CO₂ và nước thải Nhà máy Lọc dầu Dung Quất. Công suất thiết kế 2.000 kg sinh khối khô mỗi năm; mục tiêu lipid từ 40% và hiệu suất thu dầu từ 85%; có kế hoạch thử chất lượng dầu (ASTM/EN) và đánh giá vòng đời (LCA).
+    applications: Thu giữ và chuyển hóa CO₂ (CCUS); nguyên liệu nhiên liệu hàng không bền vững (SAF); xử lý nước thải công nghiệp
+    projects: [1486-2025/HĐ/BSR-ĐHSPĐN]
+  - code: DNEBR-TECH-05
+    name: Chế phẩm nấm men bao tinh dầu diệt ấu trùng muỗi Aedes
+    category: Chế phẩm sinh học
+    trl: 5
+    summary: Tinh dầu thực vật từ phụ phẩm nông nghiệp được bao trong tế bào nấm men để giảm bay hơi, giữ hoạt tính trong nước, tự phân hủy; nhắm vào lăng quăng muỗi truyền sốt xuất huyết. Đang đăng ký sáng chế.
+    applications: Phòng chống véc-tơ sốt xuất huyết ở khu dân cư, trường học
+    projects: [B2025-DNA-01]
+  - code: DNEBR-TECH-06
+    name: Quy trình nuôi Haematococcus pluvialis (astaxanthin) và Spirulina
+    category: Chế phẩm sinh học
+    trl: 7
+    summary: Quy trình khép kín từ chọn giống, tăng sinh khối bằng muối oxalate nano nhũ hóa, cảm ứng astaxanthin hai giai đoạn, đến sản xuất Spirulina ổn định trong khí hậu miền Trung. Đã chuyển giao, ứng dụng.
+    applications: Thực phẩm chức năng; mỹ phẩm chống oxy hóa; phụ gia thức ăn thủy sản cao cấp
+    ip: Sáng chế 1-2022-03859
+    projects: [35/HĐ-SKHCN-2021, 15/HĐ-KHCN]
+  - code: DNEBR-TECH-07
+    name: Giống nấm Đông trùng hạ thảo (Cordyceps militaris) lai bào tử đơn
+    category: Chế phẩm sinh học
+    trl: 7
+    summary: Lai bào tử đơn kết hợp đánh giá phân tử để tạo dòng ổn định di truyền, quả thể đồng đều, hàm lượng Cordycepin và Adenosine đã kiểm chứng; kèm quy trình nhân giống và nuôi trồng. Đã chuyển giao, ứng dụng.
+    applications: Sản xuất nấm dược liệu công nghệ cao; cung cấp giống gốc cho doanh nghiệp nông nghiệp
+    projects: [50/HĐ-SKHCN-2022]
+  - code: DNEBR-TECH-08
+    name: Bộ công cụ EcoHealth-DN đánh giá sức khỏe hệ sinh thái thủy vực
+    category: Nền tảng số
+    trl: 7
+    summary: Kết hợp sinh vật chỉ thị (động vật, thực vật phù du) với số liệu lý hóa nước thành chỉ số sức khỏe tổng hợp cho miền Trung; trực quan hóa và cảnh báo điểm nóng, dựa trên dữ liệu quan trắc dài hạn. Đã chuyển giao, ứng dụng.
+    applications: Cơ quan môi trường; quy hoạch hồ đô thị; đánh giá tác động môi trường; giáo dục sinh thái
+    projects: [HĐ-SKHCN-2022-ECOHEALTH]
+  - code: DNEBR-TECH-09
+    name: Nền tảng Web-GIS đa dạng sinh học bán đảo Sơn Trà
+    category: Nền tảng số
+    trl: 5
+    summary: Cơ sở dữ liệu trực tuyến và bản đồ Web-GIS ghi nhận loài, hình ảnh, tọa độ và tình trạng bảo tồn; triển khai 2026–2027 cùng UBND phường Sơn Trà, GreenViet và Hội Động vật học Frankfurt (FZS).
+    applications: Quản lý khu bảo tồn; du lịch sinh thái; nghiên cứu bảo tồn
+    projects: ['2068']
+  - code: DNEBR-TECH-10
+    name: Quy trình chuẩn quan trắc và phân tích vi nhựa thủy vực
+    category: Quy trình, chuyển giao
+    trl: 7
+    summary: Quy trình chuẩn lấy mẫu, loại chất hữu cơ, tách tỷ trọng và định danh polymer bằng quang phổ cho nước, trầm tích và nhuyễn thể hai mảnh vỏ; kèm cơ sở dữ liệu nền cho miền Trung. Đã chuyển giao, ứng dụng.
+    applications: Quan trắc ô nhiễm biển, cửa sông, nước ngọt; đánh giá tác động môi trường; đào tạo
+    projects: [B2021-DNA-11, B2020-DN03-50]
+  - code: DNEBR-TECH-12
+    name: Phục tráng và trồng bảo tồn Nghĩa Sâm (Abelmoschus sagittifolius)
+    category: Quy trình, chuyển giao
+    trl: 7
+    summary: Phục tráng nguồn gen, nhân giống và trồng bảo tồn cây dược liệu bản địa Nghĩa Sâm, có đánh giá hình thái và thử nghiệm đồng ruộng tại Quảng Ngãi. Đã chuyển giao, ứng dụng.
+    applications: Bảo tồn nguồn gen bản địa; vùng trồng chất lượng cao; sản phẩm địa phương
+    projects: [01/HĐ-CGKHCN-ĐHSP, T2024-LK-20]
+  ip:
+  - number: 1-2022-03859
+    kind: Sáng chế
+    title: Phương pháp nuôi Haematococcus pluvialis bằng muối oxalate nano nhũ hóa
+    filed: '2022-06-20'
+    accepted: '2022-12-30'
+    decision: 22848w/QĐ-SHTT
+    owner: Trường Đại học Sư phạm – ĐHĐN
+    project: 35/HĐ-SKHCN-2021
+  - number: 2-2025-00181
+    kind: Giải pháp hữu ích
+    title: Sàng lọc nhanh nước ô nhiễm qua chuyển động của luân trùng bằng phân tích hình ảnh
+    filed: '2025-03-21'
+    accepted: '2025-05-08'
+    decision: 68676/QĐ-SHTT.IP
+    owner: Đại học Đà Nẵng
+    project: B2023-DNA-20
+  projects:
+  # Đang thực hiện
+  - code: 106.02-2025.179
+    title: Hệ gen so sánh của vi tảo lục bản địa Việt Nam
+    level: NAFOSTED
+    years: 2025–2028
+    lead: PGS.TS. Nguyễn Minh Lý
+    status: ongoing
+  - code: 106.01-2025.196
+    title: Real-time PCR phát hiện gen độc tố tảo Lam
+    level: NAFOSTED
+    years: 2025–2028
+    lead: TS. Bùi Thị Như Quỳnh
+    status: ongoing
+  - code: 1486-2025/HĐ/BSR-ĐHSPĐN
+    title: Vi tảo làm nhiên liệu sinh học tận dụng khí thải và nước thải Nhà máy Lọc dầu Dung Quất
+    level: Hợp tác doanh nghiệp
+    funder: Quỹ phát triển KH&CN, Công ty CP Lọc hóa dầu Bình Sơn (BSR)
+    years: 2025–2027
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: ongoing
+    products: [DNEBR-TECH-11, DNEBR-TECH-02]
+  - code: B2025-DNA-01
+    title: Chế phẩm nấm men bao tinh dầu diệt ấu trùng muỗi
+    level: Cấp Bộ GD&ĐT
+    funder: Ngân sách nhà nước
+    years: 2025–2026
+    lead: PGS.TS. Võ Văn Minh
+    status: ongoing
+    products: [DNEBR-TECH-05]
+  - code: '2068'
+    title: Nền tảng số quản lý đa dạng sinh học bán đảo Sơn Trà
+    level: Cấp thành phố Đà Nẵng
+    funder: Ngân sách địa phương (UBND phường Sơn Trà)
+    years: 2026–2027
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: ongoing
+    products: [DNEBR-TECH-09]
+  - code: B2025-DN03-14
+    title: Hệ phiên mã và tích lũy lipid của Desmodesmus sp.
+    level: Cấp ĐHĐN
+    years: 2026–2028
+    lead: TS. Bùi Thị Như Quỳnh
+    status: ongoing
+  - code: B2025-DN03-16
+    title: Vi khuẩn phân giải alginate từ rong nâu (AOS)
+    level: Cấp ĐHĐN
+    years: 2026–2027
+    lead: TS. Lê Vũ Khánh Trang
+    status: ongoing
+  - code: DA-197
+    title: Bicarbonate và sinh khối Arthrospira sp.
+    level: Sinh viên NCKH
+    years: 2026–2027
+    lead: ThS. Mai Thị Hồng (hướng dẫn)
+    status: ongoing
+  - code: DA-196
+    title: Vi nhựa ở cá biển ven bờ Đà Nẵng theo tầng sinh cảnh
+    level: Khóa luận
+    years: 2026–2027
+    lead: ThS. Mai Thị Hồng (hướng dẫn)
+    status: ongoing
+  - code: DA-195
+    title: Hình thái và tính mềm dẻo kiểu hình của Brachionus calyciflorus
+    level: Khóa luận
+    years: 2026–2027
+    lead: ThS. Mai Thị Hồng (hướng dẫn)
+    status: ongoing
+  - code: DA-194
+    title: Đa dạng hình thái và di truyền Brachionus forficula
+    level: Khóa luận
+    years: 2026–2027
+    lead: ThS. Mai Thị Hồng (hướng dẫn)
+    status: ongoing
+  - code: DA-193
+    title: Lược mang và khả năng lưu giữ vi nhựa ở cá biển
+    level: Sinh viên NCKH
+    years: 2026–2027
+    lead: ThS. Mai Thị Hồng (hướng dẫn)
+    status: ongoing
+  # Đã nghiệm thu
+  - code: 01/HĐ-CGKHCN-ĐHSP
+    title: Phục tráng giống Nghĩa Sâm tại Quảng Ngãi
+    level: Cấp tỉnh (chuyển giao)
+    funder: Ngân sách địa phương
+    years: '2025'
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+    products: [DNEBR-TECH-12]
+  - code: T2025-ĐH-01
+    title: Mô hình sản xuất vi tảo công nghệ cao và sản phẩm quà tặng ĐHSP
+    level: Cấp Trường
+    years: 2025–2026
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+  - code: T2024-LK-20
+    title: Nguồn gốc và giá trị dược liệu cây Nghĩa Sâm
+    level: Cấp Trường
+    funder: Công ty CP ABR
+    years: '2024'
+    lead: PGS.TS. Nguyễn Minh Lý
+    status: completed
+    products: [DNEBR-TECH-12]
+  - code: B2023-DNA-20
+    title: Hệ thống cảnh báo sớm sinh học (BEWS) dựa trên thị giác máy tính
+    level: Cấp Bộ GD&ĐT
+    funder: Ngân sách nhà nước
+    years: 2023–2025
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+    products: [DNEBR-TECH-01]
+  - code: 50/HĐ-SKHCN-2022
+    title: Lai bào tử đơn chọn giống nấm Đông trùng hạ thảo
+    level: Cấp thành phố Đà Nẵng
+    funder: Sở KH&CN Đà Nẵng
+    years: 2022–2024
+    lead: PGS.TS. Nguyễn Minh Lý
+    status: completed
+    products: [DNEBR-TECH-07]
+  - code: HĐ-SKHCN-2022-ECOHEALTH
+    title: Công cụ giám sát sức khỏe hệ sinh thái thủy vực Đà Nẵng
+    level: Cấp thành phố Đà Nẵng
+    funder: Sở KH&CN Đà Nẵng
+    years: 2022–2024
+    lead: PGS.TS. Võ Văn Minh
+    status: completed
+    products: [DNEBR-TECH-08]
+  - code: 35/HĐ-SKHCN-2021
+    title: Nuôi trồng Haematococcus pluvialis hiệu quả cao ở Đà Nẵng
+    level: Cấp thành phố Đà Nẵng
+    funder: Sở KH&CN Đà Nẵng và vốn đối ứng
+    years: 2021–2023
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+    products: [DNEBR-TECH-06]
+  - code: B2021-DNA-11
+    title: Tác động vi nhựa đến hệ sinh thái cửa sông ven biển Trung Bộ
+    level: Cấp Bộ GD&ĐT
+    funder: Ngân sách nhà nước
+    years: 2021–2022
+    lead: PGS.TS. Võ Văn Minh
+    status: completed
+    products: [DNEBR-TECH-10]
+  - code: B2020-DN03-50
+    title: Hiện trạng ô nhiễm vi nhựa ở thủy vực nước ngọt Đà Nẵng
+    level: Cấp ĐHĐN
+    years: 2020–2023
+    lead: ThS. Lê Thị Mai
+    status: completed
+    products: [DNEBR-TECH-10]
+  - code: 15/HĐ-KHCN
+    title: Mô hình nuôi Spirulina ở Bình Sơn, Quảng Ngãi
+    level: Cấp huyện (Bình Sơn, Quảng Ngãi)
+    funder: Ngân sách huyện Bình Sơn và vốn đối ứng hợp tác xã
+    years: 2020–2021
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+    products: [DNEBR-TECH-06]
+  - code: B2020-DNA-08
+    title: Luân trùng làm sinh vật chỉ thị chất lượng nước miền Trung
+    level: Cấp Bộ GD&ĐT
+    years: 2020–2021
+    lead: TS. Trần Nguyễn Quỳnh Anh
+    status: completed
+  - code: 35/HĐ-SKHCN-2019
+    title: Mô hình nuôi Spirulina phù hợp khí hậu Đà Nẵng
+    level: Cấp thành phố Đà Nẵng
+    funder: Sở KH&CN Đà Nẵng và nguồn khác
+    years: 2019–2020
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+  - code: B2019-DN03-36
+    title: Chlorella vulgaris và Azospirillum xử lý N, P trong nước thải
+    level: Cấp ĐHĐN
+    years: 2019–2021
+    lead: TS. Phạm Thị Mỹ
+    status: completed
+  - code: T2019-TN-01
+    title: Tetradesmus sp. xử lý dinh dưỡng và tích lũy lipid
+    level: Cấp Trường
+    years: 2019–2020
+    lead: TS. Trần Nguyễn Quỳnh Anh
+    status: completed
+  - code: B2018-ĐN03-28
+    title: Chlorella vulgaris xử lý kim loại nặng trong nước thải sinh hoạt
+    level: Cấp ĐHĐN
+    years: 2018–2020
+    lead: ThS. Đàm Minh Anh
+    status: completed
+  - code: B2018-ĐN03-26
+    title: Phân loại tự động họ Lecanidae bằng hình dạng học
+    level: Cấp ĐHĐN
+    years: 2018–2020
+    lead: PGS.TS. Trịnh Đăng Mậu
+    status: completed
+  - code: T2018-TD-ROTIFERA
+    title: Đa dạng sinh học Rotifera ở miền Trung Việt Nam
+    level: Cấp Trường
+    years: 2018–2019
+    lead: PGS.TS. Võ Văn Minh
+    status: completed
+  publications_url: https://www.dnebr.com/cong-trinh-tieu-bieu/
+  publications:
+  - title: Larvicidal activity and component interactions of Leonotis nepetifolia essential oil against Aedes aegypti
+    journal: Parasitology International 114, 103295
+    year: 2026
+    doi: 10.1016/j.parint.2026.103295
+    rank: WoS Q2
+  - title: 'Microplastics in the environment and biota in Vietnam: a review of occurrence, characteristics, sources, and risks'
+    journal: Environmental Monitoring and Assessment 198(5), 113011
+    year: 2026
+    doi: 10.1007/s10661-026-15328-8
+    rank: WoS Q2
+  - title: 'Behavioral Disruption in Brachionus plicatilis Exposed to Bisphenol A: A Locomotion-Based Assessment'
+    journal: Toxics 13(9), 723
+    year: 2025
+    doi: 10.3390/toxics13090723
+    rank: WoS Q1
+  - title: Effects of Salinity, Temperature, and Diet on the Biological Characteristics of Brachionus plicatilis Müller, 1786
+    journal: Biology 14(7), 878
+    year: 2025
+    doi: 10.3390/biology14070878
+    rank: WoS Q1
+  - title: 'A new species of Nitokra Boeck, 1865 (Copepoda: Harpacticoida: Ameiridae) from a hyporheic zone in central Vietnam'
+    journal: Zootaxa 5590(1), 46–60
+    year: 2025
+    doi: 10.11646/zootaxa.5590.1.2
+    rank: WoS Q2
+  - title: 'Microplastics in the surface water of urban lakes in central Vietnam: Pollution level, characteristics, and ecological risk assessment'
+    journal: Case Studies in Chemical and Environmental Engineering 9, 100622
+    year: 2024
+    doi: 10.1016/j.cscee.2024.100622
+    rank: Scopus Q1
+  - title: Abundance of Microplastics in Two Venus Clams (Meretrix lyrata and Paratapes undulatus) from Estuaries in Central Vietnam
+    journal: Water 15(7), 1312
+    year: 2023
+    doi: 10.3390/w15071312
+    rank: WoS Q1
+  - title: Association of bud and anther morphology with developmental stages of the male gametophyte of melon (Cucumis melo L.)
+    journal: Vavilov Journal of Genetics and Breeding 26(2), 146–152
+    year: 2022
+    doi: 10.18699/VJGB-22-18
+    rank: ESCI Q2
+  - title: 'Isolation of indole-3-acetic acid-producing Azospirillum brasilense from Vietnamese wet rice: Co-immobilization of isolate and microalgae as a sustainable biorefinery'
+    journal: Journal of Biotechnology 349, 12–20
+    year: 2022
+    doi: 10.1016/j.jbiotec.2022.03.007
+    rank: WoS Q2
+  - title: 'Urban drainage channels as microplastics pollution hotspots in developing areas: A case study in Da Nang, Vietnam'
+    journal: Marine Pollution Bulletin 175, 113323
+    year: 2022
+    doi: 10.1016/j.marpolbul.2022.113323
+    rank: WoS Q1
+  - title: 'The Species Diversity of Tropical Freshwater Rotifers (Rotifera: Monogononta) in Relation to Environmental Factors'
+    journal: Water 13(9), 1156
+    year: 2021
+    doi: 10.3390/w13091156
+    rank: WoS Q1
+  - title: Baseline assessment of microplastic concentrations in marine and freshwater environments of a developing Southeast Asian country, Viet Nam
+    journal: Marine Pollution Bulletin 162, 111870
+    year: 2021
+    doi: 10.1016/j.marpolbul.2020.111870
+    rank: WoS Q1
+  software:
+  - name: DN-EBR Lab
+    summary: Quản lý nhóm nghiên cứu và sổ tay thí nghiệm điện tử (ELN); Android 8.0 trở lên, bản 2.1.0, có bản web.
+    url: https://www.dnebr.com/tai-phan-mem/
+  - name: Algae Digital Twin (AlgaeSmart MES · SCADA 3D)
+    summary: Giám sát và vận hành sản xuất vi tảo qua bản sao số 3D; Android 8.0 trở lên, bản 1.1.2, có bản web.
+    url: https://abrsoltech.dnebr.com/
+region: da-nang
+verification:
+  level: source_checked
+  date: '2026-12-15'
+sources:
+- Website DN-EBR (dnebr.com, truy cập 15/12/2026)
+source_url: https://www.dnebr.com/
