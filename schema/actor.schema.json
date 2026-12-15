@@ -572,11 +572,18 @@
               "title": {
                 "type": "string"
               },
+              "authors": {
+                "type": "string"
+              },
               "journal": {
                 "type": "string"
               },
               "year": {
                 "type": "integer"
+              },
+              "type": {
+                "type": "string",
+                "description": "Loại công bố: Bài tạp chí, Bài hội nghị, Chương sách..."
               },
               "doi": {
                 "type": "string"
@@ -587,6 +594,17 @@
               },
               "rank": {
                 "type": "string"
+              },
+              "citations": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "open_access": {
+                "type": "boolean"
+              },
+              "own_affiliation": {
+                "type": "boolean",
+                "description": "false khi công bố không đứng tên đơn vị (thành viên viết khi ở nơi khác). Mặc định true."
               }
             }
           }
