@@ -21,6 +21,10 @@ founded: 2021
 status: active
 website: https://i-star.info/
 address: 54 Nguyễn Lương Bằng, phường Liên Chiểu, Đà Nẵng
+coordinates:
+- 108.1497
+- 16.0738
+coordinates_source: Khuôn viên Trường ĐH Bách khoa – ĐHĐN, ước lượng thủ công 12/2026
 contact_email: i-star@dut.udn.vn
 description:
   vi: Nhóm nghiên cứu tiềm năng (từ 7/2025) của Khoa Xây dựng Cầu đường, Trường ĐH Bách khoa – ĐHĐN, thành lập 7/2021. Hơn 27 nhà khoa học làm về vật liệu, kết cấu xây dựng bền vững, địa kỹ thuật và hạ tầng thích ứng khí hậu, giám sát hạ tầng bằng AI/IoT, giao thông bền vững. Có AMAST Lab, I-STAR Industry và I-STAR Academy.
