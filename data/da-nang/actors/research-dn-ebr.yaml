@@ -21,6 +21,10 @@ founded: 2012
 status: active
 website: https://www.dnebr.com/
 address: 459 Tôn Đức Thắng, phường Hòa Khánh, Đà Nẵng
+coordinates:
+- 108.159
+- 16.0617
+coordinates_source: Khuôn viên Trường ĐH Sư phạm – ĐHĐN, ước lượng thủ công 12/2026
 contact_email: tdmau@ued.udn.vn
 description:
   vi: Nhóm nghiên cứu tiềm năng của ĐH Đà Nẵng (2026), đặt tại Trường ĐH Sư phạm. Ba hướng chính là công nghệ sinh học (vi tảo, vi sinh, nấm dược liệu, sinh học phân tử), nông nghiệp thông minh (IoT, thị giác máy tính, cảnh báo sớm) và khoa học môi trường (thu CO₂ bằng vi tảo, vi nhựa, độc chất học, đa dạng sinh học).
