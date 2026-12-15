@@ -687,13 +687,36 @@ for a in actors:
                     + (f'<p class="small muted" data-vi="Đang thực hiện ({len(_on)})" data-en="Ongoing ({len(_on)})">Đang thực hiện ({len(_on)})</p><ul class="list-plain rs-list">' + "".join(_pli(x) for x in _on) + "</ul>" if _on else "")
                     + (f'<details class="rs-more"><summary data-vi="Đã nghiệm thu ({len(_done)})" data-en="Completed ({len(_done)})">Đã nghiệm thu ({len(_done)})</summary><ul class="list-plain rs-list">' + "".join(_pli(x) for x in _done) + "</ul></details>" if _done else ""))
         if R.get("publications"):
-            def _pub(x):
+            def _pub(x, authors=False):
                 link = x.get("url") or (f'https://doi.org/{x["doi"]}' if x.get("doi") else "")
                 t = f'<a href="{e(link)}" rel="noopener">{e(x["title"])}</a>' if link else e(x["title"])
-                return f'<li><span class="date">{e(x["year"])}</span> {t} <span class="muted small">{e(" · ".join(v for v in (x.get("journal"), x.get("rank")) if v))}</span></li>'
-            _rs += ('<h3 style="margin:22px 0 6px" data-vi="Công bố tiêu biểu" data-en="Selected publications">Công bố tiêu biểu</h3><ul class="list-plain rs-list">'
-                    + "".join(_pub(x) for x in sorted(R["publications"], key=lambda x: -x["year"])) + "</ul>"
-                    + (f'<p class="small"><a href="{e(R["publications_url"])}" rel="noopener" data-vi="Toàn bộ danh mục công bố" data-en="Full publication list">Toàn bộ danh mục công bố</a></p>' if R.get("publications_url") else ""))
+                meta = [x.get("journal"), x.get("type"), x.get("rank"),
+                        f'{x["citations"]:,} trích dẫn'.replace(",", ".") if x.get("citations") else "",
+                        "Open Access" if x.get("open_access") else ""]
+                return (f'<li><span class="date">{e(x["year"])}</span> {t}'
+                        + (f'<br><span class="small">{e(x["authors"])}</span>' if authors and x.get("authors") else "")
+                        + f' <span class="muted small">{e(" · ".join(v for v in meta if v))}</span></li>')
+            _pubs = R["publications"]
+            _src_link = (f'<p class="small"><a href="{e(R["publications_url"])}" rel="noopener" data-vi="Toàn bộ danh mục công bố" data-en="Full publication list">Toàn bộ danh mục công bố</a></p>' if R.get("publications_url") else "")
+            if len(_pubs) <= 20:
+                _rs += ('<h3 style="margin:22px 0 6px" data-vi="Công bố tiêu biểu" data-en="Selected publications">Công bố tiêu biểu</h3><ul class="list-plain rs-list">'
+                        + "".join(_pub(x) for x in sorted(_pubs, key=lambda x: -x["year"])) + "</ul>" + _src_link)
+            else:
+                # danh mục đầy đủ: 10 bài trích dẫn nhiều nhất, rồi toàn bộ theo năm (thu gọn)
+                _own = [x for x in _pubs if x.get("own_affiliation", True)]
+                _ext = [x for x in _pubs if not x.get("own_affiliation", True)]
+                _top = sorted(_own, key=lambda x: (-(x.get("citations") or 0), -x["year"]))[:10]
+                def _by_year(xs):
+                    out = ""
+                    for y in sorted({x["year"] for x in xs}, reverse=True):
+                        ys = sorted((x for x in xs if x["year"] == y), key=lambda x: (-(x.get("citations") or 0), x["title"].lower()))
+                        out += f'<h4 style="margin:14px 0 4px">{y} <span class="muted small">({len(ys)})</span></h4><ul class="list-plain rs-list">' + "".join(_pub(x, True) for x in ys) + "</ul>"
+                    return out
+                _rs += ('<h3 style="margin:22px 0 6px" data-vi="Công bố được trích dẫn nhiều nhất" data-en="Most cited publications">Công bố được trích dẫn nhiều nhất</h3><ul class="list-plain rs-list">'
+                        + "".join(_pub(x, True) for x in _top) + "</ul>"
+                        + f'<details class="rs-more"><summary data-vi="Toàn bộ {len(_own)} công bố đứng tên đơn vị, theo năm" data-en="All {len(_own)} publications under the organisation\'s affiliation, by year">Toàn bộ {len(_own)} công bố đứng tên đơn vị, theo năm</summary>{_by_year(_own)}</details>'
+                        + (f'<details class="rs-more"><summary data-vi="{len(_ext)} công bố khác của thành viên, đứng tên đơn vị khác" data-en="{len(_ext)} other publications by members under other affiliations">{len(_ext)} công bố khác của thành viên, đứng tên đơn vị khác</summary>{_by_year(_ext)}</details>' if _ext else "")
+                        + _src_link)
         if R.get("services"):
             _rs += '<h3 style="margin:22px 0 6px" data-vi="Dịch vụ, hợp tác với doanh nghiệp" data-en="Services and industry collaboration">Dịch vụ, hợp tác với doanh nghiệp</h3>' + _ul(R["services"])
         if R.get("software"):
