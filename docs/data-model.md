@@ -99,6 +99,10 @@ Hồ sơ cá nhân tự đăng ký công khai trên nền tảng của chính qu
 
 `case_studies`: `title`, `url`, `publisher`, `date`, `summary`, `points` (ý chính, viết lại), `metrics` (`label`, `value`, `note`). `funding_rounds`: `date` (YYYY-MM), `round`, `amount_usd`, `lead` và `investors` (id tác nhân), `source`. Quan hệ `invested_in` (quỹ → startup) trong `relations.csv` tạo mục "Danh mục đầu tư" trên trang nhà đầu tư.
 
+## Tri thức nghiên cứu (`research`)
+
+Dành cho nhóm nghiên cứu, viện, phòng thí nghiệm. Bắt buộc `as_of` (ngày lấy dữ liệu) và `source` (trang chính thức). Các phần tùy chọn: `stats` (`label`, `value`, `note`), `areas` (hướng nghiên cứu), `services` (dịch vụ, cách hợp tác với doanh nghiệp), `products` (`code`, `name`, `category`, `trl` 1–9, `summary`, `applications`, `ip`, `projects` là mã đề tài, `url`), `ip` (`number`, `kind`, `title`, `filed`, `accepted`, `decision`, `owner`, `project`), `projects` (`code`, `title`, `level`, `funder`, `years`, `lead`, `status` là `ongoing` hoặc `completed`, `products`), `publications` (`title`, `journal`, `year`, `doi` hoặc `url`, `rank`) kèm `publications_url` trỏ tới danh mục đầy đủ, `software` (`name`, `summary`, `url`). Trang hồ sơ hiện thành mục "Nghiên cứu khoa học". Chỉ ghi công bố tiêu biểu; danh mục đầy đủ để ở trang của đơn vị. Ví dụ: `data/da-nang/actors/research-dn-ebr.yaml`.
+
 ## Sự kiện thường niên năm sau (dự kiến)
 
 Khi dựng trang, mỗi chuỗi sự kiện `recurrence: annual` lấy lần tổ chức gần nhất và tạo một bản "Dự kiến" cho năm sau (năm hiện tại + 1), cùng ngày tháng của lần gần nhất. Bản dự kiến hiện trong thẻ "Sắp tới", trên lịch và trang thành phố với nhãn "Dự kiến"; trang chi tiết ghi rõ ngày chưa được ban tổ chức công bố, có `noindex`, không có tệp lịch `.ics`, không có dữ liệu có cấu trúc `Event` và không nằm trong `events.json`. Khi có lịch chính thức, thêm sự kiện năm mới vào `events.yaml`: bản dự kiến tự biến mất.

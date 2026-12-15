@@ -647,6 +647,62 @@ for a in actors:
                      + "".join(f'<li class="fr"><span class="fr-d">{e(fmt_date(h["date"]) if len(h["date"]) == 10 else h["date"])}</span><div><p>{e(h["text"])}</p>'
                                + (f'<p class="small"><a href="{e(h["source"])}" rel="noopener" data-vi="Nguồn" data-en="Source">Nguồn</a></p>' if h.get("source", "").startswith("http") else "") + "</div></li>" for h in sorted(a["history"], key=lambda h: h["date"]))
                      + "</ol></div>")
+    # tri thức nghiên cứu (research): số liệu, hướng, sản phẩm, SHTT, đề tài, công bố
+    rs_html = ""
+    R = a.get("research") or {}
+    if R:
+        def _ul(xs):
+            return '<ul class="cs-points">' + "".join(f"<li>{e(x)}</li>" for x in xs) + "</ul>"
+        _rs = ""
+        if R.get("stats"):
+            _rs += '<div class="kpis cs-kpis">' + "".join(
+                f'<div class="kpi"><p class="kv">{e(m["value"])}</p><p class="kl">{e(m["label"])}</p>'
+                + (f'<p class="kn small muted">{e(m["note"])}</p>' if m.get("note") else "") + "</div>" for m in R["stats"]) + "</div>"
+        if R.get("areas"):
+            _rs += '<h3 style="margin:18px 0 6px" data-vi="Hướng nghiên cứu" data-en="Research areas">Hướng nghiên cứu</h3>' + _ul(R["areas"])
+        if R.get("products"):
+            _cards = ""
+            for x in R["products"]:
+                _meta = " · ".join(v for v in (x.get("code"), x.get("category"), f'TRL {x["trl"]}/9' if x.get("trl") else "") if v)
+                _cards += (f'<div class="cs-card rs-prod"><p class="small muted">{e(_meta)}</p><h4>{e(x["name"])}</h4><p>{e(x["summary"])}</p>'
+                           + (f'<p class="small"><span class="muted" data-vi="Ứng dụng:" data-en="Applications:">Ứng dụng:</span> {e(x["applications"])}</p>' if x.get("applications") else "")
+                           + (f'<p class="small"><span class="muted" data-vi="Sở hữu trí tuệ:" data-en="IP:">Sở hữu trí tuệ:</span> {e(x["ip"])}</p>' if x.get("ip") else "")
+                           + (f'<p class="small"><span class="muted" data-vi="Đề tài:" data-en="Projects:">Đề tài:</span> {e(", ".join(x["projects"]))}</p>' if x.get("projects") else "")
+                           + (f'<p class="small"><a href="{e(x["url"])}" rel="noopener" data-vi="Xem sản phẩm" data-en="View product">Xem sản phẩm</a></p>' if x.get("url") else "")
+                           + "</div>")
+            _rs += (f'<h3 style="margin:22px 0 10px" data-vi="Sản phẩm công nghệ ({len(R["products"])})" data-en="Technology products ({len(R["products"])})">Sản phẩm công nghệ ({len(R["products"])})</h3>'
+                    f'<div class="rs-grid">{_cards}</div>')
+        if R.get("ip"):
+            _rs += ('<h3 style="margin:22px 0 6px" data-vi="Sở hữu trí tuệ" data-en="Intellectual property">Sở hữu trí tuệ</h3><ul class="list-plain">'
+                    + "".join(f'<li><b>{e(x["kind"])} {e(x["number"])}</b>: {e(x["title"])}'
+                              + f'<span class="muted small"> · {e(", ".join(v for v in ("nộp " + fmt_date(x["filed"]) if x.get("filed") else "", "chấp nhận đơn hợp lệ " + fmt_date(x["accepted"]) if x.get("accepted") else "", x.get("owner"), x.get("project")) if v))}</span></li>'
+                              for x in R["ip"]) + "</ul>")
+        if R.get("projects"):
+            def _pli(x):
+                return (f'<li><b>{e(x["title"])}</b><br><span class="muted small">'
+                        + e(" · ".join(v for v in (x.get("level"), x.get("code"), x.get("years"), x.get("funder"), x.get("lead")) if v)) + "</span></li>")
+            _on = [x for x in R["projects"] if x["status"] == "ongoing"]
+            _done = [x for x in R["projects"] if x["status"] == "completed"]
+            _rs += (f'<h3 style="margin:22px 0 6px" data-vi="Đề tài, dự án ({len(R["projects"])})" data-en="Projects ({len(R["projects"])})">Đề tài, dự án ({len(R["projects"])})</h3>'
+                    + (f'<p class="small muted" data-vi="Đang thực hiện ({len(_on)})" data-en="Ongoing ({len(_on)})">Đang thực hiện ({len(_on)})</p><ul class="list-plain rs-list">' + "".join(_pli(x) for x in _on) + "</ul>" if _on else "")
+                    + (f'<details class="rs-more"><summary data-vi="Đã nghiệm thu ({len(_done)})" data-en="Completed ({len(_done)})">Đã nghiệm thu ({len(_done)})</summary><ul class="list-plain rs-list">' + "".join(_pli(x) for x in _done) + "</ul></details>" if _done else ""))
+        if R.get("publications"):
+            def _pub(x):
+                link = x.get("url") or (f'https://doi.org/{x["doi"]}' if x.get("doi") else "")
+                t = f'<a href="{e(link)}" rel="noopener">{e(x["title"])}</a>' if link else e(x["title"])
+                return f'<li><span class="date">{e(x["year"])}</span> {t} <span class="muted small">{e(" · ".join(v for v in (x.get("journal"), x.get("rank")) if v))}</span></li>'
+            _rs += ('<h3 style="margin:22px 0 6px" data-vi="Công bố tiêu biểu" data-en="Selected publications">Công bố tiêu biểu</h3><ul class="list-plain rs-list">'
+                    + "".join(_pub(x) for x in sorted(R["publications"], key=lambda x: -x["year"])) + "</ul>"
+                    + (f'<p class="small"><a href="{e(R["publications_url"])}" rel="noopener" data-vi="Toàn bộ danh mục công bố" data-en="Full publication list">Toàn bộ danh mục công bố</a></p>' if R.get("publications_url") else ""))
+        if R.get("services"):
+            _rs += '<h3 style="margin:22px 0 6px" data-vi="Dịch vụ, hợp tác với doanh nghiệp" data-en="Services and industry collaboration">Dịch vụ, hợp tác với doanh nghiệp</h3>' + _ul(R["services"])
+        if R.get("software"):
+            _rs += ('<h3 style="margin:22px 0 6px" data-vi="Phần mềm" data-en="Software">Phần mềm</h3><ul class="list-plain">'
+                    + "".join((f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' if x.get("url") else f'<li><b>{e(x["name"])}</b>')
+                              + (f' <span class="muted small">{e(x["summary"])}</span>' if x.get("summary") else "") + "</li>" for x in R["software"]) + "</ul>")
+        rs_html = (f'<div class="section" id="nghien-cuu"><h2 data-vi="Nghiên cứu khoa học" data-en="Research">Nghiên cứu khoa học</h2>{_rs}'
+                   f'<p class="small muted" style="margin-top:14px"><span data-vi="Theo website của đơn vị, cập nhật {e(fmt_date(R["as_of"]))}." data-en="From the organisation\'s website, as of {e(fmt_date(R["as_of"]))}.">Theo website của đơn vị, cập nhật {e(fmt_date(R["as_of"]))}.</span> '
+                   f'<a href="{e(R["source"])}" rel="noopener" data-vi="Nguồn" data-en="Source">Nguồn</a></p></div>')
     # case study, vòng vốn, nhà đầu tư, danh mục đầu tư
     cs_html = ""
     _cs_full = [cs for cs in a.get("case_studies") or [] if cs.get("summary") or cs.get("metrics") or cs.get("points")]
@@ -737,7 +793,7 @@ for a in actors:
 {f'<p class="muted" style="margin-top:6px">{e(a["name"]["en"])}</p>' if a["name"].get("en") else ""}
 {desc_html}{mail_button(aid) if a["type"] == "expert" else ""}{src_html}
 <dl class="facts">{facts_html}</dl>
-{mg_html}{lead_html}{ev_html}{opp_html}{hist_html}{cs_html}{fr_html}{pf_html}{pf_html_p}{rel_html}{sim_html}{men_html}
+{mg_html}{lead_html}{rs_html}{ev_html}{opp_html}{hist_html}{cs_html}{fr_html}{pf_html}{pf_html_p}{rel_html}{sim_html}{men_html}
 </article>
 <aside class="side">
 <div class="box"><h2 data-vi="Độ tin cậy" data-en="Reliability">Độ tin cậy</h2>

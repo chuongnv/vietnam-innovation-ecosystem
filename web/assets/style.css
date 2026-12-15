@@ -526,3 +526,7 @@ img.person{border-radius:50%!important;object-fit:cover!important;padding:0!impo
 .ai-ico{width:20px;height:20px;border-radius:5px;vertical-align:-4px;margin-right:6px;object-fit:contain;background:#fff}
 .ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .ai-chip{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.92rem}
+.rs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.rs-prod{padding:16px}.rs-prod h4{font-size:1.05rem;margin:4px 0 6px;line-height:1.35}.rs-prod p{margin:4px 0}
+.rs-list li{margin:8px 0;line-height:1.5}
+.rs-more summary{cursor:pointer;font-weight:700;margin:10px 0 4px;color:var(--ink-2)}
