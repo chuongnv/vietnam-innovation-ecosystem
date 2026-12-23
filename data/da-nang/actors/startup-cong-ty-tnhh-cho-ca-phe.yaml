@@ -5,15 +5,30 @@ type: startup
 sectors:
 - agrifood
 website: https://chocaphe.vn/
+legal_name: "Công ty TNHH Chợ Cà Phê"
+tax_code: '0402241206'
+contact_email: "contact@chocaphe.vn"
+address: "48 Hồng Thái, Hòa Minh, Đà Nẵng"
+description:
+  vi: "Nền tảng số cho ngành cà phê: theo dõi giá, kết nối nhà rang xay, nhà cung cấp nhân xanh và quán cà phê."
+  en: "Digital platform for the coffee trade: price tracking and links between roasters, green bean suppliers and cafés."
+products:
+- name: "Ứng dụng Chợ Cà Phê"
+  summary:
+    vi: "Ứng dụng giao thương cà phê B2B: báo giá sỉ, mẫu thử, đặt hàng."
+    en: "B2B coffee trading app: wholesale quotes, samples and orders."
+- name: "Bảng giá cà phê"
+  summary:
+    vi: "Giá nhân xô Tây Nguyên, sàn London và New York."
+    en: "Central Highlands bean prices plus London and New York exchanges."
 region: da-nang
 website_status: Hoạt động
 verification:
   level: source_checked
 sources:
+- Website chocaphe.vn (12/2026)
 - startupdanang.vn
 - indanang.vn
 - Website chính thức
 legacy_id: s16
-description:
-  vi: Sàn giao dịch cà phê nhân và rang xay, cập nhật giá cà phê hằng ngày.
-  en: A trading platform for green and roasted coffee, with daily coffee price updates.
+source_url: https://chocaphe.vn/

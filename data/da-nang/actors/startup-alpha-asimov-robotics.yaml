@@ -9,15 +9,38 @@ categories:
 sectors:
 - deeptech
 website: https://www.alphaasimov.com/
+legal_name: "Công ty TNHH Alpha Asimov Robotics"
+tax_code: '0109810355'
+founded: 2021
+contact_email: "info@alphaasimov.com"
+address: "Tầng 30, 17 Quang Trung, phường Hải Châu, Đà Nẵng"
 description:
-  vi: Công nghệ sâu.
-  en: Deep tech.
+  vi: "Phát triển robot giao hàng tự hành và robot tuần tra an ninh tự hành."
+  en: "Develops autonomous delivery robots and autonomous security patrol robots."
+products:
+- name: "Robot giao hàng"
+  summary:
+    vi: "Robot tự hành giao hàng trong khu đô thị và khuôn viên."
+    en: "Autonomous robot delivering goods in residential areas and campuses."
+- name: "Robot tuần tra"
+  summary:
+    vi: "Robot tự hành tuần tra an ninh."
+    en: "Autonomous security patrol robot."
+leadership:
+- role: "Đồng sáng lập, Tổng giám đốc"
+  name: "Nguyễn Tuấn Anh"
+  source: https://www.alphaasimov.com/about?lang=en
+- role: "Đồng sáng lập, phụ trách công nghệ"
+  name: "Lê Anh Sơn"
+  source: https://www.alphaasimov.com/about?lang=en
 region: da-nang
 website_status: Hoạt động
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website alphaasimov.com (12/2026)
 - startupdanang.vn
 - Bản đồ hệ sinh thái
 legacy_id: s17;d81
 linkedin: https://www.linkedin.com/company/82521598
+source_url: https://www.alphaasimov.com/about?lang=en

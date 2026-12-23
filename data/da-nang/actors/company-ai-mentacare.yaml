@@ -8,6 +8,7 @@ sectors:
 description:
   vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực AI, phần mềm và công nghệ y tế."
   en: "A company registered in Da Nang, working in AI and software and health technology."
+tax_code: '0402313041'
 region: da-nang
 verification:
   level: unverified

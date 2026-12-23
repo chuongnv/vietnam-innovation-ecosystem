@@ -14,11 +14,39 @@ address: 70 Tran Kim Xuyen, Đà Nẵng
 description:
   vi: '5Sao: ứng dụng gọi thợ sửa chữa, vệ sinh, thi công và chăm sóc nhà.'
   en: '5Sao: an app for booking tradespeople for repairs, cleaning, construction and home care.'
+legal_name: "Công ty Cổ phần Công nghệ FiveSS"
+tax_code: '0402128553'
+contact_email: "contact@5sao.com.vn"
+contact_phone: "1900 636 083"
+products:
+- name: "Ứng dụng 5Sao"
+  summary:
+    vi: "Đặt thợ sửa chữa, vệ sinh, điện lạnh và điện nước tại nhà."
+    en: "Book home repair, cleaning, cooling and plumbing services."
+- name: "Xây dựng và cải tạo"
+  summary:
+    vi: "Thi công, nội thất, cơ điện và nhà thông minh."
+    en: "Construction, interiors, M&E and smart home."
+leadership:
+- role: "Chủ tịch HĐQT, CEO"
+  name: "Đỗ Quý Sự"
+  source: https://5sao.com.vn/doi-ngu-nhan-su
+- role: "Phó giám đốc, Kế toán trưởng"
+  name: "Đỗ Thị Huệ"
+  source: https://5sao.com.vn/doi-ngu-nhan-su
+- role: "Phó giám đốc"
+  name: "Nguyễn Quốc Cường"
+  source: https://5sao.com.vn/doi-ngu-nhan-su
+- role: "CTO"
+  name: "Trần Phương Nam"
+  source: https://5sao.com.vn/doi-ngu-nhan-su
 region: da-nang
 website_status: Hoạt động
 verification:
   level: source_checked
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402128553
+- Website 5sao.com.vn (12/2026)
 - startupdanang.vn
 - Danh mục ươm tạo của DNES (11/2026)
 - Website chính thức
@@ -26,3 +54,4 @@ sources:
 - HOIP – Nền tảng kết nối ĐMST TP.HCM (SIHUB), 11/2026
 - Cổng dịch vụ dữ liệu Đà Nẵng – DAVAS 2026 (Sở KH&CN, 26/06/2026)
 legacy_id: s55
+source_url: https://5sao.com.vn/doi-ngu-nhan-su

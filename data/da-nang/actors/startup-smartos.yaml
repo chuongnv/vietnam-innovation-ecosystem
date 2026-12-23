@@ -36,10 +36,27 @@ case_studies:
     value: '7'
   - label: Diện tích
     value: 20.000+ m²
+legal_name: "Công ty Cổ phần Smartos"
+tax_code: '0402150125'
+founded: 2022
+products:
+- name: "Quản lý co-working, văn phòng"
+  summary:
+    vi: "Đặt chỗ, thanh toán, hóa đơn và quản lý thành viên."
+    en: "Bookings, payments, invoices and members."
+- name: "Quản lý căn hộ cho thuê"
+  summary:
+    vi: "Theo dõi phòng, công nợ, bảo trì."
+    en: "Units, receivables and maintenance."
+- name: "Quản lý tòa nhà"
+  summary:
+    vi: "Vận hành tòa nhà trên một hệ thống."
+    en: "Building operations in one system."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website smartos.space (12/2026)
 - Website chính thức (22/11/2026)
 - Cổng dịch vụ dữ liệu Đà Nẵng – DAVAS 2026 (Sở KH&CN, 26/06/2026)
 source_url: https://smartos.space/

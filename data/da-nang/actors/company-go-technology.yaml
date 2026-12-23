@@ -8,6 +8,7 @@ sectors:
 description:
   vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực công nghệ du lịch và tài chính số."
   en: "A company registered in Da Nang, working in travel technology and fintech."
+tax_code: '0402292440'
 region: da-nang
 verification:
   level: unverified

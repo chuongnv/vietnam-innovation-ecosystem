@@ -9,10 +9,23 @@ website: https://daotaonghedulich.com/
 description:
   vi: Nền tảng đào tạo nhân sự du lịch, khách sạn ứng dụng AI, giúp chuẩn hóa kỹ năng và chất lượng dịch vụ.
   en: AI-powered training platform for tourism and hospitality staff, helping standardise skills and service quality.
+legal_name: "Công ty TNHH Phát triển công nghệ ATM"
+contact_email: "info@daotaonghedulich.com"
+address: "210 Lý Nhân Tông, phường Cẩm Lệ, Đà Nẵng"
+products:
+- name: "HOSTRAIN (ATM Academy)"
+  summary:
+    vi: "Khóa học trực tuyến nghiệp vụ lễ tân, buồng phòng, nhà hàng và an ninh khách sạn."
+    en: "Online courses in front office, housekeeping, restaurant service and hotel security."
+- name: "Mô phỏng tình huống bằng AI"
+  summary:
+    vi: "Học viên luyện xử lý tình huống nghề với AI."
+    en: "Learners practise job situations with AI."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website daotaonghedulich.com (12/2026)
 - indanang.vn
 - Cổng dịch vụ dữ liệu Đà Nẵng – DAVAS 2026 (Sở KH&CN, 26/06/2026)
 source_url: https://indanang.vn/ecosystem-activities/davas-2026

@@ -8,25 +8,43 @@ sectors:
 - climate
 website: https://5rtech.com.vn/
 address: Workshop Area No. 1, Road No. 9, High-Tech Park, Đà Nẵng
-description:
-  vi: Tái chế tấm pin năng lượng mặt trời.
-  en: Solar panel recycling.
-leadership:
-- role: Đại diện
-  name: Đỗ Thế Cần
-  source: https://www.ybadanang.com/su-kien/2026-11-27-co4growth-pitching/
 history:
 - date: '2026-11-27'
   text: Top 5 Khóa 4 Chương trình Tăng tốc Co4Growth "Vững Tài chính – Sáng Niềm tin" (SVF); nhận vốn mồi không hoàn lại 98 triệu đồng từ Standard Chartered Foundation.
   source: https://www.facebook.com/startupvietnamfoundation/posts/1576555184502728
+legal_name: "Công ty Cổ phần 5RTECH"
+tax_code: '0402158050'
+description:
+  vi: "Phát triển công nghệ xử lý và tái chế tấm pin năng lượng mặt trời thải bỏ."
+  en: "Develops technology to process and recycle discarded solar panels."
+products:
+- name: "Tái chế pin mặt trời"
+  summary:
+    vi: "Giải pháp xử lý, tái chế tấm pin năng lượng mặt trời phế thải."
+    en: "Processing and recycling of end-of-life solar panels."
+leadership:
+- role: "Nhà sáng lập"
+  name: "Lê Thành Nhân"
+  source: https://5rtech.com.vn/
+- role: "Đồng sáng lập"
+  name: "Lê Hữu Dũng"
+  source: https://5rtech.com.vn/
+- role: "Đồng sáng lập"
+  name: "Đỗ Thế Cần"
+  source: https://5rtech.com.vn/
+- role: "CFO, CHRO"
+  name: "Phan Thị Thanh Trà"
+  source: https://5rtech.com.vn/
 region: da-nang
 website_status: Hoạt động
 verification:
   level: source_checked
 sources:
+- Website 5rtech.com.vn (12/2026)
 - startupdanang.vn
 - indanang.vn
 - Website chính thức
 - Sở KH&CN Đà Nẵng – Hệ sinh thái khởi nghiệp ĐMST Đà Nẵng (2025)
 - YBA Đà Nẵng – Tổng kết và Pitching gọi vốn Co4Growth Khóa 4 (27/11/2026)
 legacy_id: s47
+source_url: https://5rtech.com.vn/

@@ -18,10 +18,13 @@ history:
 - date: '2026-08-22'
   text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát giải pháp TORA theo Quyết định 3810/QĐ-UBND, thời hạn 36 tháng.
   source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
+legal_name: "Công ty Cổ phần DANOVA LABS"
+tax_code: '0402323811'
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402323811
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
 - Thời báo Ngân hàng (15/9/2026)

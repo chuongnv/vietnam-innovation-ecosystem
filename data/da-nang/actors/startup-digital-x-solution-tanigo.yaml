@@ -11,8 +11,16 @@ website: https://tanigo.vn/
 description:
   vi: 'Doanh nghiệp Đà Nẵng phát triển Tanigo, nền tảng quản lý quan hệ khách hàng (CRM) và tự động hóa tiếp thị có tích hợp AI cho doanh nghiệp Việt Nam; đang thử nghiệm trợ lý AI nội bộ cho cơ quan nhà nước.'
   en: 'Da Nang company developing Tanigo, an AI-enabled customer relationship management (CRM) and marketing automation platform for Vietnamese businesses; also piloting an internal AI assistant for government agencies.'
+contact_email: "contact@tanigo.vn"
+products:
+- name: "Tanigo"
+  summary:
+    vi: "Công cụ tự động hóa marketing: email, livechat, Zalo, Messenger, chấm điểm khách hàng."
+    en: "Marketing automation: email, live chat, Zalo, Messenger and lead scoring."
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website tanigo.vn (12/2026)
 - Bản đồ hệ sinh thái
+source_url: https://tanigo.vn/

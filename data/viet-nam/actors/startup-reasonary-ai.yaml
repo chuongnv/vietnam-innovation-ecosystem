@@ -6,13 +6,30 @@ sectors:
 - ai
 - fintech
 website: https://reasonary.ai
+legal_name: "Công ty TNHH Reasonary AI Vietnam"
+tax_code: '0402304583'
+contact_email: "support@reasonary.ai"
 description:
-  vi: Trợ lý AI dự báo sự kiện, hỗ trợ cá nhân ra quyết định tài chính.
-  en: AI assistant forecasting events, helping individuals make financial decisions.
+  vi: "Phát triển Auker, mô hình AI phân bổ công cụ phù hợp cho từng việc nhỏ để giảm chi phí sử dụng AI."
+  en: "Builds Auker, an agentic AI model that assigns the right model to each sub-task to cut AI costs."
+products:
+- name: "Auker"
+  summary:
+    vi: "Mô hình AI đa tác tử cho nghiên cứu, rà soát hợp đồng và dự báo kịch bản."
+    en: "Agentic model for research, contract review and scenario forecasting."
+leadership:
+- role: "Nhà sáng lập, Chủ tịch"
+  name: "Hai Dang"
+  source: https://reasonary.ai/company
+- role: "Nhà sáng lập, CEO"
+  name: "Vu Huynh"
+  source: https://reasonary.ai/company
 region: viet-nam
 verification:
   level: source_checked
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402304583
+- Website reasonary.ai (12/2026)
 - indanang.vn
 - Cổng dịch vụ dữ liệu Đà Nẵng – DAVAS 2026 (Sở KH&CN, 26/06/2026)
 source_url: https://indanang.vn/ecosystem-activities/davas-2026

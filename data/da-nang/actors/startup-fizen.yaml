@@ -11,14 +11,36 @@ founded: 2023
 status: active
 website: https://fizen.io
 linkedin: https://www.linkedin.com/company/fizen-io
+legal_name: "Công ty Cổ phần Fizen Việt Nam"
+tax_code: '0402283566'
+products:
+- name: "Ví Fizen"
+  summary:
+    vi: "Ví tự lưu ký, thanh toán bằng mã QR."
+    en: "Self-custody wallet with QR payments."
+- name: "Fizen Crypto Card"
+  summary:
+    vi: "Thẻ ảo và thẻ vật lý."
+    en: "Virtual and physical cards."
+- name: "Tiện ích du lịch"
+  summary:
+    vi: "eSIM, thẻ quà tặng, đặt dịch vụ du lịch."
+    en: "eSIMs, gift cards and travel bookings."
+leadership:
+- role: "Nhà sáng lập, CEO"
+  name: "Leo Vu"
+  source: https://fizen.io/company
 region: da-nang
 verification:
   level: partner_verified
   date: '2026-11-07'
   by: Decentralab
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402283566
+- Website fizen.io (12/2026)
 - Danh mục ươm tạo của Decentralab (11/2026)
 - Website chính thức
 description:
   vi: Ví USDT tự lưu ký kèm thanh toán QR, eSIM du lịch và chuyển tiền quốc tế.
   en: Self-custodial USDT wallet with QR payments, travel eSIM and international money transfers.
+source_url: https://fizen.io/company

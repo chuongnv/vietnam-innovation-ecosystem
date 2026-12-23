@@ -16,15 +16,26 @@ founded: 2023
 status: active
 website: https://copin.io
 description:
-  vi: 31.000 người dùng.
-  en: 31,000 users.
+  vi: "Nền tảng dữ liệu và phân tích giao dịch phái sinh phi tập trung: hồ sơ trader, vị thế, lãi lỗ, bảng xếp hạng. 31.000 người dùng."
+  en: "Data and analytics platform for decentralised perpetual trading: trader profiles, positions, PnL and leaderboards. 31,000 users."
+products:
+- name: "API dữ liệu trader"
+  summary:
+    vi: "API cung cấp dữ liệu trader on-chain từ nhiều sàn phái sinh phi tập trung."
+    en: "API with on-chain trader data from many perpetual DEXs."
+- name: "Copy trading"
+  summary:
+    vi: "Công cụ theo dõi và sao chép giao dịch của trader on-chain."
+    en: "Tool to follow and copy on-chain traders."
 region: da-nang
 verification:
   level: partner_verified
   date: '2026-11-07'
   by: Decentralab
 sources:
+- Website copin.io (12/2026)
 - Bản đồ hệ sinh thái
 - Danh mục ươm tạo của Decentralab (11/2026)
 - StartupBlink (trang công khai, 11/2026)
 legacy_id: d75
+source_url: https://copin.io

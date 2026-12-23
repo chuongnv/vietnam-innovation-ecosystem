@@ -9,10 +9,22 @@ website: https://greenfi.vn
 description:
   vi: "Vận hành GreenFi, nền tảng công nghệ cho đầu tư bất động sản."
   en: "Runs GreenFi, a technology platform for real estate investment."
+tax_code: '0111093306'
+contact_email: "chamsockhachhang@greenfi.vn"
+address: "Tòa nhà SME Hoàng Gia, phố Cầu Đơ, Hà Đông, Hà Nội"
+products:
+- name: "GreenFi"
+  summary:
+    vi: "Nền tảng số hóa tài sản bất động sản bằng NFT để dự án gọi vốn cộng đồng."
+    en: "Platform that digitises real estate as NFTs for community fundraising."
+leadership:
+- role: "Người đại diện"
+  name: "Lê Thị Thanh Thủy"
+  source: https://greenfi.vn
 region: ha-noi
 verification:
   level: source_checked
 sources:
+- Website greenfi.vn (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0111093306"
-- "Website greenfi.vn"
 source_url: https://greenfi.vn

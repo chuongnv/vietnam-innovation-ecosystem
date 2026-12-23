@@ -8,10 +8,42 @@ website: https://doraverse.com
 description:
   vi: "Phát triển Doraverse, nền tảng AI cho công việc văn phòng gồm trợ lý, trò chuyện, tài liệu, tác vụ và cuộc họp."
   en: "Develops Doraverse, an AI workspace with assistants, chat, documents, tasks and meetings."
+tax_code: '0402278478'
+contact_email: "support@doraverse.com"
+address: "433 Nguyễn Hữu Thọ, phường Cẩm Lệ, Đà Nẵng"
+products:
+- name: "AI Cowork"
+  summary:
+    vi: "Không gian làm việc với AI: tài liệu, slide, website."
+    en: "AI workspace for documents, slides and websites."
+- name: "Meeting Notes"
+  summary:
+    vi: "Ghi chú và dịch cuộc họp."
+    en: "Meeting notes and live translation."
+- name: "AI Namecard"
+  summary:
+    vi: "Chuyển ảnh danh thiếp thành liên hệ."
+    en: "Turns business card photos into contacts."
+leadership:
+- role: "Đồng sáng lập, CEO"
+  name: "Khanh Ho"
+  source: https://doraverse.com/company/about
+- role: "Đồng sáng lập, CEO"
+  name: "Nobuyasu Kondo"
+  source: https://doraverse.com/company/about
+- role: "Đồng sáng lập"
+  name: "Lam Ho"
+  source: https://doraverse.com/company/about
+- role: "Đồng sáng lập"
+  name: "Tuan Thong Le Anh"
+  source: https://doraverse.com/company/about
+- role: "Đồng sáng lập, CTO"
+  name: "Khanh Tran Quang"
+  source: https://doraverse.com/company/about
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website doraverse.com (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0402278478"
-- "Website doraverse.com"
 source_url: https://doraverse.com

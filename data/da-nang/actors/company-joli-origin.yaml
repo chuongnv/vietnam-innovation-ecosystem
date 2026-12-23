@@ -9,10 +9,24 @@ website: https://joliorigin.com
 description:
   vi: "Cung cấp chứng nhận số cho sản phẩm vật lý, định danh bằng NFC và RFID, ghi nhận chủ sở hữu và chuyển nhượng."
   en: "Issues digital certificates for physical products using NFC and RFID identity, with ownership records and transfers."
+tax_code: '0402323466'
+products:
+- name: "Chứng nhận số"
+  summary:
+    vi: "Giấy khai sinh số gắn chip NFC và RFID cho sản phẩm."
+    en: "Digital birth certificate bound to NFC and RFID chips."
+- name: "Chuyển nhượng, bán lại"
+  summary:
+    vi: "Chuyển quyền sở hữu khi sản phẩm đổi chủ."
+    en: "Transfer of title when an item is resold."
+- name: "Thử đồ AI"
+  summary:
+    vi: "Thử trang phục và tư vấn phong cách bằng AI."
+    en: "AI try-on and styling."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website joliorigin.com (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0402323466 (dữ liệu Cục Thuế, 12/2026)"
-- "Website joliorigin.com"
 source_url: https://joliorigin.com

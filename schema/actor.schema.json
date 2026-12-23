@@ -34,6 +34,15 @@
         }
       }
     },
+    "legal_name": {
+      "type": "string",
+      "description": "Tên pháp nhân đầy đủ theo đăng ký doanh nghiệp"
+    },
+    "tax_code": {
+      "type": "string",
+      "pattern": "^[0-9]{10}(-[0-9]{3})?$",
+      "description": "Mã số thuế, mã số doanh nghiệp"
+    },
     "type": {
       "enum": [
         "startup",
@@ -107,6 +116,40 @@
         "en": {
           "type": "string",
           "maxLength": 400
+        }
+      }
+    },
+    "products": {
+      "type": "array",
+      "description": "Sản phẩm, dịch vụ chính theo website của tổ chức; tự viết mô tả ngắn",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "vi": {
+                "type": "string",
+                "maxLength": 200
+              },
+              "en": {
+                "type": "string",
+                "maxLength": 200
+              }
+            }
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          }
         }
       }
     },

@@ -5,13 +5,25 @@ type: company
 sectors:
 - deeptech
 website: https://quanova.org
+tax_code: '0111047123'
+founded: 2025
+contact_email: "hello@quanova.org"
 description:
-  vi: "Hoạt động trong lĩnh vực công nghệ lượng tử."
-  en: "Works in quantum technology."
+  vi: "Tổ chức công nghệ lượng tử tại Đà Nẵng: đào tạo, tư vấn ứng dụng và kết nối hợp tác nghiên cứu."
+  en: "Quantum technology organisation in Da Nang offering training, advisory and research partnerships."
+products:
+- name: "Đào tạo lượng tử"
+  summary:
+    vi: "Khóa học và hội thảo về khoa học, công nghệ lượng tử."
+    en: "Courses and workshops in quantum science and technology."
+- name: "Tư vấn ứng dụng"
+  summary:
+    vi: "Đánh giá cơ hội và mức sẵn sàng về lượng tử cho tổ chức."
+    en: "Helps organisations assess quantum opportunities and readiness."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website quanova.org (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0111047123"
-- "Website quanova.org"
 source_url: https://quanova.org

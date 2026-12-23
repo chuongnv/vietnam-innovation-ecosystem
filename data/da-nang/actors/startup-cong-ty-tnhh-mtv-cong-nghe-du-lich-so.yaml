@@ -5,10 +5,12 @@ type: startup
 sectors:
 - tourism
 website: https://vrstyler.com/en
+tax_code: '0402230162'
+website_status: Không truy cập được (12/2026)
 region: da-nang
-website_status: Không truy cập được, cần kiểm tra
 verification:
   level: unverified
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402230162
 - startupdanang.vn
 legacy_id: s23

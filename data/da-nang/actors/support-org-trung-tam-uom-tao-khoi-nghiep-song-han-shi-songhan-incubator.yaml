@@ -11,13 +11,38 @@ status: active
 website: https://songhan.vn/
 contact_email: info@songhan.vn
 address: 179 Trần Hưng Đạo, Đà Nẵng
+legal_name: "Công ty Cổ phần Trung tâm Ươm tạo Khởi nghiệp Sông Hàn"
 description:
-  vi: Her Mentor 2026, ươm tạo phụ nữ khởi nghiệp.
-  en: Her Mentor 2026, incubating women-led startups.
+  vi: "Vườn ươm hỗ trợ startup hoàn thiện mô hình kinh doanh, chuẩn hóa tài chính và gọi vốn; tư vấn cho doanh nghiệp vừa và nhỏ. Có chương trình Her Mentor 2026 cho phụ nữ khởi nghiệp."
+  en: "Incubator helping startups refine business models, finances and fundraising; also advises small and medium businesses. Runs Her Mentor 2026 for women founders."
+products:
+- name: "VTS (Vietnam Tourism Startup)"
+  summary:
+    vi: "Chương trình ươm tạo startup du lịch."
+    en: "Incubation programme for tourism startups."
+- name: "SME Accelerator"
+  summary:
+    vi: "Chương trình tăng tốc doanh nghiệp vừa và nhỏ."
+    en: "Accelerator for small and medium businesses."
+- name: "SHi Zone"
+  summary:
+    vi: "Không gian làm việc cho startup."
+    en: "Workspace for startups."
+leadership:
+- role: "Đồng sáng lập, CEO"
+  name: "Lý Đình Quân"
+  source: https://songhan.vn/page/gioi-thieu
+- role: "Đồng sáng lập"
+  name: "Ngô Minh Hải"
+  source: https://songhan.vn/page/gioi-thieu
+- role: "Đồng sáng lập"
+  name: "Nguyễn Tiến Trung"
+  source: https://songhan.vn/page/gioi-thieu
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website songhan.vn (12/2026)
 - startupdanang.vn
 - Thông tin tổ chức (11/2026)
 - indanang.vn
