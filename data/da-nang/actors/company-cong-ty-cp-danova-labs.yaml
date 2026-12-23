@@ -13,10 +13,18 @@ sectors:
 description:
   vi: 'Công ty phát triển TORA, giải pháp trung gian không lưu ký chuyển đổi tài sản số (USDT) sang VND và ngược lại, được thử nghiệm có kiểm soát tại Đà Nẵng.'
   en: 'Company developing TORA, a non-custodial intermediary that converts digital assets (USDT) to VND and back, piloted under Da Nang''s controlled sandbox.'
+status: active
+history:
+- date: '2026-08-22'
+  text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát giải pháp TORA theo Quyết định 3810/QĐ-UBND, thời hạn 36 tháng.
+  source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
+- Thời báo Ngân hàng (15/9/2026)
+- VnEconomy (26/8/2026)
+source_url: https://thoibaonganhang.vn/tao-moi-truong-thu-nghiem-an-toan-va-hieu-qua-cho-cac-giai-phap-tai-san-so-187558.html
 legacy_id: d89

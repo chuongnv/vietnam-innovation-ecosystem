@@ -2,6 +2,7 @@ id: company-alphatrue-solutions
 name:
   vi: AlphaTrue Solutions
 alt_names:
+- Công ty Cổ phần AlphaTrue Solutions
 - Basal Pay
 type: company
 categories:
@@ -14,10 +15,22 @@ website: https://basalpay.com
 description:
   vi: 'Công ty tại Đà Nẵng phát triển Basal Pay, ứng dụng cho phép du khách nước ngoài đổi tài sản số (chủ yếu USDT) sang VND và thanh toán bằng mã QR tại điểm bán, được thí điểm trong khung thử nghiệm có kiểm soát của thành phố.'
   en: 'A Da Nang company developing Basal Pay, an app that lets foreign visitors convert digital assets (mainly USDT) into VND and pay merchants by QR code, piloted under the city''s controlled regulatory sandbox.'
+founded: 2025
+status: active
+history:
+- date: '2025-08-26'
+  text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát phần mềm Basal Pay theo Quyết định 1181/QĐ-UBND, thời hạn 36 tháng.
+  source: https://viettimes.vn/thu-nghiem-trao-doi-tai-san-ma-hoa-voi-tien-phap-dinh-pho-chu-tich-tp-da-nang-noi-gi-post188906.html
+- date: '2026-10-16'
+  text: Báo chí ghi nhận phạm vi thử nghiệm Basal Pay đã mở rộng từ 3 lên 10 khu vực du lịch.
+  source: https://vov.vn/du-lich/da-nang-thuc-day-sandbox-tai-san-ma-hoa-phat-trien-du-lich-so-post1341941.vov
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
+- VietTimes (27/8/2025)
+- VOV (16/10/2026)
+source_url: https://viettimes.vn/thu-nghiem-trao-doi-tai-san-ma-hoa-voi-tien-phap-dinh-pho-chu-tich-tp-da-nang-noi-gi-post188906.html
 legacy_id: d93
