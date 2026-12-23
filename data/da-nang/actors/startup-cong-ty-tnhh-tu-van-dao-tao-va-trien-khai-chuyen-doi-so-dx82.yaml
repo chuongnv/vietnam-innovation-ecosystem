@@ -6,14 +6,31 @@ sectors:
 - ai
 - edu
 website: https://dx82.vn/
+contact_email: "support@dx82.vn"
+address: "04 Hải Phòng, phường Hải Châu, Đà Nẵng"
+description:
+  vi: "Tư vấn, đào tạo và triển khai chuyển đổi số, tập trung vào CRM và tự động hóa bán hàng, chăm sóc khách hàng."
+  en: "Digital transformation consulting, training and delivery, focused on CRM and automation of sales and customer care."
+products:
+- name: "CRM Automation"
+  summary:
+    vi: "Triển khai CRM và tự động hóa chăm sóc khách hàng."
+    en: "CRM rollout and automated customer care."
+- name: "Đào tạo chuyển đổi số"
+  summary:
+    vi: "Đào tạo quy trình bán hàng và vận hành số."
+    en: "Training on digital sales and operations."
+leadership:
+- role: "Nhà sáng lập, CEO"
+  name: "Nguyễn Thị Nga"
+  source: https://dx82.vn/nguoi-lanh-dao/
 region: da-nang
 website_status: Chặn truy cập tự động, cần kiểm tra tay
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website dx82.vn (12/2026)
 - startupdanang.vn
 - Website chính thức
 legacy_id: s11
-description:
-  vi: Tư vấn, đào tạo và triển khai chuyển đổi số cho doanh nghiệp.
-  en: Digital transformation consulting, training and implementation for businesses.
+source_url: https://dx82.vn/nguoi-lanh-dao/

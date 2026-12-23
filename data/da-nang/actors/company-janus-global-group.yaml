@@ -8,10 +8,16 @@ website: https://www.agrixvn.com
 description:
   vi: "Phát triển AgriX, nền tảng số cho tài sản nông nghiệp."
   en: "Develops AgriX, a digital platform for agricultural assets."
+tax_code: '0402345678'
+products:
+- name: "AgriX"
+  summary:
+    vi: "Nền tảng AI xác minh và kết nối tài sản nông nghiệp với nguồn vốn."
+    en: "AI platform that verifies agricultural assets and connects them to capital."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website agrixvn.com (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0402345678 (dữ liệu Cục Thuế, 12/2026)"
-- "Website www.agrixvn.com"
 source_url: https://www.agrixvn.com

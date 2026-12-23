@@ -13,15 +13,41 @@ founded: 2018
 status: active
 website: https://deltaxrobotics.com/
 linkedin: https://www.linkedin.com/company/deltaxrobotics
+legal_name: "Công ty Cổ phần DeltaX Robotics"
+tax_code: '0402220968'
+contact_email: "support@deltaxrobot.com"
 description:
-  vi: Công nghệ sâu.
-  en: Deep tech.
+  vi: "Thiết kế và sản xuất robot delta giá phải chăng cho gắp thả, phân loại và đóng gói, kèm phần mềm điều khiển không cần lập trình."
+  en: "Designs and makes affordable delta robots for pick and place, sorting and packaging, with no-code control software."
+products:
+- name: "Delta X S"
+  summary:
+    vi: "Robot delta công nghiệp giá phải chăng."
+    en: "Affordable industrial delta robot."
+- name: "Delta X 3"
+  summary:
+    vi: "Robot delta để bàn, tải 1 kg."
+    en: "Desktop delta robot, 1 kg payload."
+- name: "DeltaX Studio"
+  summary:
+    vi: "Phần mềm điều khiển robot, tích hợp thị giác máy tính."
+    en: "Robot control software with computer vision."
+leadership:
+- role: "CEO"
+  name: "Trung Doan"
+  source: https://deltaxrobotics.com/about-us/
+- role: "CTO"
+  name: "Than Nguyen"
+  source: https://deltaxrobotics.com/about-us/
 region: da-nang
 website_status: Hoạt động
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402220968
+- Website deltaxrobotics.com (12/2026)
 - startupdanang.vn
 - Bản đồ hệ sinh thái
 - Danh mục ươm tạo của DNES (11/2026)
 legacy_id: s19;d80
+source_url: https://deltaxrobotics.com/about-us/

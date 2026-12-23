@@ -5,13 +5,24 @@ type: company
 sectors:
 - deeptech
 website: https://danateq.vn
+tax_code: '0402142269'
+address: "26 Dương Trí Trạch, phường An Hải Bắc, Sơn Trà, Đà Nẵng"
 description:
-  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực robot, phần cứng."
-  en: "A company registered in Da Nang, working in robotics and hardware."
+  vi: "Cung cấp camera không dây và phần mềm phân tích hình ảnh bằng AI cho giao thông, nông nghiệp, công nghiệp và an ninh."
+  en: "Provides wireless cameras and AI image analysis software for transport, agriculture, industry and security."
+products:
+- name: "Camera không dây"
+  summary:
+    vi: "Camera lắp được ở nơi chưa có hạ tầng điện."
+    en: "Cameras that can run where there is no power grid."
+- name: "Phần mềm giám sát"
+  summary:
+    vi: "Gom camera nhiều nơi vào một hệ thống, đếm và phân tích hành vi bằng AI."
+    en: "Brings cameras from many sites into one system with AI counting and behaviour analysis."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website danateq.vn (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0402142269"
-- "Website danateq.vn"
 source_url: https://danateq.vn

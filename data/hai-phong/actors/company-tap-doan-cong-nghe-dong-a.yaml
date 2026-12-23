@@ -8,6 +8,7 @@ sectors:
 description:
   vi: "Doanh nghiệp đăng ký tại Hải Phòng, hoạt động trong lĩnh vực công nghệ du lịch và AI, phần mềm."
   en: "A company registered in Hai Phong, working in travel technology and AI and software."
+tax_code: '0202307932'
 region: hai-phong
 verification:
   level: unverified

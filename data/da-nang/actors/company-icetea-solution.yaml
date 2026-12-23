@@ -20,10 +20,20 @@ history:
 - date: '2026-08-22'
   text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát giải pháp Umi Pay theo Quyết định 3811/QĐ-UBND, thời hạn 36 tháng.
   source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
+legal_name: "Công ty Cổ phần Dịch vụ tài sản số ICETEA SOLUTION"
+tax_code: '0402316275'
+contact_email: "hello@umipay.vn"
+address: "Tầng 7, tòa nhà TP, đường 30 Tháng 4, phường Hòa Cường, Đà Nẵng"
+products:
+- name: "Umi Pay"
+  summary:
+    vi: "Ứng dụng đổi hai chiều USDT/USDC và VND, không giữ tài sản của người dùng."
+    en: "Non-custodial app for two-way USDT/USDC and VND conversion."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website umipay.vn (12/2026)
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
 - Thời báo Ngân hàng (15/9/2026)

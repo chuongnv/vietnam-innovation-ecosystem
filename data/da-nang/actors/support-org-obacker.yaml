@@ -5,13 +5,34 @@ type: support_org
 categories:
 - Dịch vụ pháp lý, back-office
 website: https://obacker.com
+legal_name: "Công ty Cổ phần Obacker"
+tax_code: '0402298185'
+founded: 2025
+contact_email: "contact@obacker.com"
+contact_phone: "02 888 999 789"
+address: "Tầng 2, 06 Trần Phú, phường Hải Châu, Đà Nẵng"
 description:
-  vi: LegalTech; hội thảo pháp lý, thuế, dữ liệu cùng DISSC (12/2025).
-  en: LegalTech; legal, tax and data workshop with DISSC (December 2025).
+  vi: "Dịch vụ back-office trọn gói cho doanh nghiệp: kế toán, thuế, pháp lý, nhân sự và hành chính văn phòng. Cùng DISSC tổ chức hội thảo pháp lý, thuế, dữ liệu (12/2025)."
+  en: "Back-office services for businesses: accounting, tax, legal, HR and office administration. Co-hosted a legal, tax and data workshop with DISSC (December 2025)."
+products:
+- name: "Thành lập công ty"
+  summary:
+    vi: "Thành lập doanh nghiệp trong nước và có vốn nước ngoài."
+    en: "Company formation, including foreign-invested companies."
+- name: "Kế toán, lương, bảo hiểm"
+  summary:
+    vi: "Kế toán thuế, tính lương và bảo hiểm xã hội."
+    en: "Accounting, payroll and social insurance."
+- name: "Mua bán, sáp nhập"
+  summary:
+    vi: "Hỗ trợ thủ tục mua bán và sáp nhập doanh nghiệp."
+    en: "Support for mergers and acquisitions."
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website obacker.com (12/2026)
 - Bản đồ hệ sinh thái
 - Website chính thức
 legacy_id: d23
+source_url: https://obacker.com

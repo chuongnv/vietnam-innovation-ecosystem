@@ -22,10 +22,18 @@ history:
 - date: '2025-12-31'
   text: UBND thành phố Đà Nẵng công bố việc cho phép thử nghiệm MIMO theo Quyết định 2895/QĐ-UBND.
   source: https://vneconomy.vn/da-nang-bat-dau-thu-nghiem-cho-phep-chuyen-doi-tai-san-so-usdt-sang-tien-phap-dinh-vnd.htm
+legal_name: "Công ty Cổ phần Dragon Lab"
+address: "31 Nại Hiên Đông 9, phường Sơn Trà, Đà Nẵng"
+products:
+- name: "MIMO"
+  summary:
+    vi: "Ứng dụng chuyển đổi USDT sang VND, xuất hóa đơn điện tử cho mỗi giao dịch."
+    en: "App converting USDT to VND, with an e-invoice for every transaction."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website dragonlab.com.vn (12/2026)
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
 - Website chính thức

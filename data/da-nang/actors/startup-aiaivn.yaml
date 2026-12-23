@@ -10,11 +10,50 @@ sectors:
 - tourism
 website: https://aiaivn.com
 linkedin: https://www.linkedin.com/company/aiaivn-scg
+legal_name: "Công ty Cổ phần Trí tuệ nhân tạo Việt Nam AIAIVN"
+founded: 2024
+contact_email: "info@aiaivn.com"
 description:
-  vi: Trợ lý ảo AI cho doanh nghiệp; thí điểm du lịch thông minh, di sản.
-  en: AI virtual assistants for businesses; piloting smart tourism and heritage.
+  vi: "Phát triển giải pháp GenAI cho du lịch và dịch vụ: ki-ốt bán vé, thuyết minh tự động đa ngôn ngữ, robot và trợ lý ảo."
+  en: "Builds GenAI solutions for tourism and services: ticketing kiosks, multilingual audio guides, robots and virtual assistants."
+products:
+- name: "Kiosk"
+  summary:
+    vi: "Ki-ốt bán vé tự động, thanh toán quốc tế và in hóa đơn tại chỗ."
+    en: "Self-service ticketing kiosk with international payment and invoice printing."
+- name: "TripPass"
+  summary:
+    vi: "Website bán vé và dịch vụ du lịch."
+    en: "Website selling tickets and travel services."
+- name: "HeriStepAI"
+  summary:
+    vi: "Thuyết minh tự động đa ngôn ngữ bằng AI và IoT."
+    en: "Automatic multilingual guide using AI and IoT."
+- name: "Robot AI"
+  summary:
+    vi: "Robot chào đón, cung cấp thông tin và phục vụ."
+    en: "Robot for greeting, information and serving."
+- name: "Trợ lý ảo AI"
+  summary:
+    vi: "Trả lời thông tin cho khách 24/7."
+    en: "Answers visitor questions 24/7."
+leadership:
+- role: "Chủ tịch, CEO"
+  name: "Anthony Tuan Phan"
+  source: https://aiaivn.com/about-us
+- role: "Đồng sáng lập, CTO"
+  name: "Yasuno Ken"
+  source: https://aiaivn.com/about-us
+- role: "Đồng sáng lập, CGO"
+  name: "My Huong"
+  source: https://aiaivn.com/about-us
+- role: "COO"
+  name: "Nguyen T. Huy"
+  source: https://aiaivn.com/about-us
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website aiaivn.com (12/2026)
 - Bản đồ hệ sinh thái
+source_url: https://aiaivn.com/about-us

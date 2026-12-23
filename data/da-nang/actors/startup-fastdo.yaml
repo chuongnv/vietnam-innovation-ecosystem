@@ -10,15 +10,35 @@ sectors:
 status: active
 website: https://fastdo.vn/
 linkedin: https://www.linkedin.com/company/fastdovn
+legal_name: "Công ty TNHH Công nghệ Fastdo AI"
+tax_code: '0402276079'
+address: "Công viên phần mềm số 2, đường Như Nguyệt, phường Hải Châu, Đà Nẵng"
 description:
-  vi: Phần mềm quản lý công việc tích hợp AI.
-  en: AI-integrated work management software.
+  vi: "Phần mềm quản trị công việc và nhân sự cho doanh nghiệp vừa và nhỏ."
+  en: "Work and people management software for small and medium businesses."
+products:
+- name: "Quản trị công việc"
+  summary:
+    vi: "Kế hoạch, OKRs, quy trình, checklist và cuộc họp."
+    en: "Plans, OKRs, workflows, checklists and meetings."
+- name: "Quản trị nhân sự"
+  summary:
+    vi: "Chấm công, xếp ca, tính lương."
+    en: "Timekeeping, shift scheduling and payroll."
+- name: "Truyền thông nội bộ"
+  summary:
+    vi: "Ghi nhận, đào tạo và truyền thông nội bộ."
+    en: "Recognition, training and internal communication."
+alt_names:
+- Công ty TNHH Quản trị số Fastdo
 region: da-nang
 website_status: Hoạt động
 verification:
   level: source_checked
 sources:
+- Website fastdo.vn (12/2026)
 - startupdanang.vn
 - Danh mục ươm tạo của DNES (11/2026)
 - Bản đồ hệ sinh thái
 legacy_id: s56
+source_url: https://fastdo.vn/

@@ -13,8 +13,29 @@ linkedin: https://www.linkedin.com/company/nuverxai
 description:
   vi: Edge AI, AI agent và robot hỗ trợ xã hội cho chăm sóc người cao tuổi; giai đoạn Pre-seed.
   en: Edge AI, AI agents and socially assistive robots for elderly care; pre-seed stage.
+legal_name: "Công ty TNHH Đổi mới Sáng tạo & AI - NuverxAI"
+tax_code: '0402270246'
+contact_email: "info@nuverxai.com"
+address: "36A Thanh Hải, phường Hải Châu, Đà Nẵng"
+products:
+- name: "Robot đồng hành NuverxAI"
+  summary:
+    vi: "Robot để bàn trò chuyện với người cao tuổi, phát hiện té ngã qua camera và gọi người thân. Đang thử nghiệm."
+    en: "Tabletop companion for older people that detects falls by camera and calls family. In testing."
+leadership:
+- role: "Đồng sáng lập, CEO"
+  name: "Lê Minh Tuấn"
+  source: https://nuverxai.com/team
+- role: "Đồng sáng lập, CRO"
+  name: "Khuất Thanh Tùng"
+  source: https://nuverxai.com/team
+- role: "Đồng sáng lập, CPO"
+  name: "Lê Minh Trung Kiên"
+  source: https://nuverxai.com/team
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website nuverxai.com (12/2026)
 - Bản đồ hệ sinh thái
+source_url: https://nuverxai.com/team

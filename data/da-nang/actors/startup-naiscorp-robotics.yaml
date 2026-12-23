@@ -11,12 +11,33 @@ sectors:
 - health
 website: https://naiscorp.com
 linkedin: https://www.linkedin.com/company/naiscorp
+legal_name: "Công ty Cổ phần Công nghệ thông minh Naiscorp Robotics"
+founded: 2006
 description:
-  vi: Robot cho ngân hàng, bán lẻ, y tế, giáo dục, chăm sóc người cao tuổi; đối tác thương mại hóa là SPT.
-  en: Robots for banking, retail, healthcare, education and elderly care; commercialisation partner is SPT.
+  vi: "Phát triển robot và AI cho y tế, ngân hàng, hành chính công và khách sạn; đối tác thương mại hóa là SPT."
+  en: "Develops robots and AI for healthcare, banking, public services and hospitality; commercialisation partner is SPT."
+products:
+- name: "HealthMate"
+  summary:
+    vi: "Robot hỗ trợ y tế, đo dấu hiệu sinh tồn không tiếp xúc."
+    en: "Healthcare robot with contactless vital signs monitoring."
+- name: "SIBox"
+  summary:
+    vi: "Thiết bị AI biến camera sẵn có thành hệ thống cảnh báo."
+    en: "Edge AI box turning existing cameras into an alert system."
+- name: "Kiba"
+  summary:
+    vi: "AI Agent cho doanh nghiệp trên Zalo và các kênh chat."
+    en: "Enterprise AI agent on Zalo and other chat channels."
+leadership:
+- role: "Lãnh đạo"
+  name: "Tai Nguyen"
+  source: https://naiscorp.com/en/about
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website naiscorp.com (12/2026)
 - Bản đồ hệ sinh thái
 - indanang.vn
+source_url: https://naiscorp.com/en/about

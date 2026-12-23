@@ -8,12 +8,33 @@ categories:
 sectors:
 - ai
 website: https://makeai.vn
+legal_name: "Công ty Cổ phần MakeAI"
+contact_email: "contact@makeai.vn"
 description:
-  vi: Dự án phần mềm AI trong hệ sinh thái khởi nghiệp thành phố.
-  en: An AI software project in the city's startup ecosystem.
+  vi: "Nghiên cứu, phát triển và triển khai giải pháp AI tiếng Việt cho cơ quan, nhà trường và doanh nghiệp."
+  en: "Researches, builds and deploys Vietnamese-language AI for public agencies, schools and businesses."
+products:
+- name: "COffice AI"
+  summary:
+    vi: "Trợ lý AI cho công việc văn phòng."
+    en: "AI assistant for office work."
+- name: "LocalAI RAG"
+  summary:
+    vi: "Kho tri thức AI riêng của tổ chức."
+    en: "Private AI knowledge base."
+- name: "OmniTwin"
+  summary:
+    vi: "Bản sao số cho phường, xã."
+    en: "Digital twin for wards and communes."
+- name: "MakeAI EDU"
+  summary:
+    vi: "Dạy, học và thi với AI."
+    en: "Teaching, learning and testing with AI."
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website makeai.vn (12/2026)
 - Bản đồ hệ sinh thái
 - Website chính thức
+source_url: https://makeai.vn

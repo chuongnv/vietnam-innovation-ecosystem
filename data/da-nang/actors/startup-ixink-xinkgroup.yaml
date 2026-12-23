@@ -12,8 +12,28 @@ website: https://xinkgroup.com/
 description:
   vi: 'Công ty phần mềm tại Đà Nẵng (thành lập 2024) phát triển phần mềm, thiết kế giao diện và chuyển đổi số; sở hữu iXinK, sản phẩm dùng AI tạo sinh hỗ trợ người bán hàng trực tuyến thiết kế.'
   en: 'Da Nang software company (founded 2024) offering software development, UI design and digital transformation; owns iXinK, a generative-AI design product for online sellers.'
+legal_name: "Công ty Cổ phần XinkGroup"
+tax_code: '0402241823'
+founded: 2024
+contact_email: "hi@xinkgroup.com"
+address: "Tầng 4, tòa nhà ICT1, Công viên phần mềm số 2, phường Hải Châu, Đà Nẵng"
+products:
+- name: "EasySale, EasyTask, EasyCheckin"
+  summary:
+    vi: "Phần mềm bán hàng, công việc và chấm công."
+    en: "Sales, task and attendance software."
+- name: "XinKData"
+  summary:
+    vi: "Quản lý và chuẩn hóa dữ liệu doanh nghiệp."
+    en: "Business data management."
+- name: "Agent Kit"
+  summary:
+    vi: "AI Agent làm việc trong CRM, ERP sẵn có của doanh nghiệp."
+    en: "AI agents working inside existing CRM and ERP systems."
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
+- Website xinkgroup.com (12/2026)
 - Bản đồ hệ sinh thái
+source_url: https://xinkgroup.com/

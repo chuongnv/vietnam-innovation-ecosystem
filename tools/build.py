@@ -537,6 +537,10 @@ for a in actors:
     facts.append(("Khu vực", "Area", f'<span data-i18n="r_{a["region"].replace("-", "_")}">{e(a["region"])}</span>'))
     if a.get("place") in place_by_id:
         facts.append(("Phường, xã", "Ward", e(place_by_id[a["place"]]["name"])))
+    if a.get("legal_name"):
+        facts.append(("Pháp nhân", "Legal entity", e(a["legal_name"])))
+    if a.get("tax_code"):
+        facts.append(("Mã số thuế", "Tax code", e(a["tax_code"])))
     if a.get("address"):
         facts.append(("Địa chỉ", "Address", e(a["address"])))
     if a.get("website"):
@@ -628,11 +632,23 @@ for a in actors:
     src_html = e(src) + (f'<br><a href="{e(a["source_url"])}" rel="noopener" class="small">{e(a["source_url"])}</a>' if a.get("source_url") else "")
     issue_q = urllib.parse.urlencode({"template": "them-hoac-sua-ho-so.yml", "title": f"[Hồ sơ] {name}",
                                       "name": name, "website": a.get("website", ""), "region": REGION_VI.get(a["region"], "")})
+    prod_html = ""
+    if a.get("products"):
+        def _pd(x):
+            sm = x.get("summary") or {}
+            vi, en = sm.get("vi", ""), sm.get("en") or sm.get("vi", "")
+            return (f'<div class="cs-card rs-prod"><h3 style="margin:0 0 6px;font-size:1rem">{e(x["name"])}</h3>'
+                    + (f'<p data-vi="{e(vi)}" data-en="{e(en)}">{e(vi)}</p>' if vi else "")
+                    + (f'<p class="small"><a href="{e(x["url"])}" rel="noopener" data-vi="Xem sản phẩm" data-en="View product">Xem sản phẩm</a></p>' if x.get("url") else "")
+                    + "</div>")
+        prod_html = ('<div class="section"><h2 data-vi="Sản phẩm, dịch vụ" data-en="Products and services">Sản phẩm, dịch vụ</h2><div class="rs-grid">'
+                     + "".join(_pd(x) for x in a["products"]) + "</div></div>")
     lead_html = ""
     if a.get("leadership"):
         lead_html = ('<div class="section"><h2 data-vi="Lãnh đạo, đội ngũ" data-en="Leadership, team">Lãnh đạo, đội ngũ</h2><ul class="lead-list">'
                      + "".join(f'<li><b>{e(x["name"])}</b><span class="muted">{e(x["role"])}' + (f' · từ {e(x["since"][5:7] + "/" + x["since"][:4]) if len(x.get("since","")) >= 7 else ""}' if x.get("since") else "") + "</span></li>" for x in a["leadership"])
                      + '</ul><p class="small muted" data-vi="Theo công bố chính thức của tổ chức." data-en="As published by the organisation.">Theo công bố chính thức của tổ chức.</p></div>')
+    lead_html = prod_html + lead_html
     merged_from = [r["from"] for r in relations if r["to"] == aid and r.get("type") == "merged_into" and r["from"] in by_id]
     merged_to = [r["to"] for r in relations if r["from"] == aid and r.get("type") == "merged_into" and r["to"] in by_id]
     mg_html = ""

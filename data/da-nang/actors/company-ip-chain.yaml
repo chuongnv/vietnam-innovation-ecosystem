@@ -7,6 +7,7 @@ sectors:
 description:
   vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực blockchain."
   en: "A company registered in Da Nang, working in blockchain."
+tax_code: '0402304449'
 region: da-nang
 verification:
   level: unverified

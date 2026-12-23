@@ -9,10 +9,17 @@ website: https://zenmone.com
 description:
   vi: "Phát triển Zenmone, giải pháp thanh toán cho khách du lịch quốc tế."
   en: "Develops Zenmone, a payment solution for international travelers."
+tax_code: '0402299566'
+contact_email: "info@zenmone.com"
+products:
+- name: "Zenmone"
+  summary:
+    vi: "Khách quốc tế thanh toán dịch vụ tại Việt Nam bằng tài khoản ngân hàng của mình."
+    en: "Lets international travellers pay in Vietnam from their own bank account."
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Website zenmone.com (12/2026)
 - "Đăng ký doanh nghiệp, mã số thuế 0402299566 (dữ liệu Cục Thuế, 12/2026)"
-- "Website zenmone.com"
 source_url: https://zenmone.com

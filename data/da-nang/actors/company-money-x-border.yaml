@@ -21,10 +21,27 @@ history:
 - date: '2026-08-22'
   text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát hạ tầng quyết toán ngoại biên đa tuyến theo Quyết định 3812/QĐ-UBND, thời hạn 24 tháng.
   source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
+legal_name: "Công ty TNHH Money X-Border"
+tax_code: '0402297079'
+products:
+- name: "Multi-Rail Settlement"
+  summary:
+    vi: "Hạ tầng quyết toán kết nối ngân hàng, thẻ, thanh toán nội địa và stablecoin."
+    en: "Settlement infrastructure linking banking, card, local payment and stablecoin rails."
+- name: "Money Unlocked"
+  summary:
+    vi: "Kết nối nguồn tiền quốc tế với điểm chấp nhận thanh toán nội địa."
+    en: "Connects global funding sources with local payment acceptance."
+leadership:
+- role: "Nhà sáng lập, CEO"
+  name: "Tuyen Nguyen"
+  source: https://xborder.io/en/about-us
 region: da-nang
 verification:
   level: source_checked
 sources:
+- Đăng ký doanh nghiệp, mã số thuế 0402297079
+- Website xborder.io (12/2026)
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
 - Thời báo Ngân hàng (15/9/2026)

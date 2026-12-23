@@ -8,6 +8,7 @@ sectors:
 description:
   vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực công nghệ giáo dục và AI, phần mềm."
   en: "A company registered in Da Nang, working in education technology and AI and software."
+tax_code: '0402334210'
 region: da-nang
 verification:
   level: source_checked

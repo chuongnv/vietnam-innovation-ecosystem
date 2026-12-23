@@ -10,14 +10,21 @@ categories:
 status: active
 website: https://decentralab.asia
 address: 70 Phan Thanh, Đà Nẵng
+legal_name: "DECENTRALAB PTE. LTD. (Singapore)"
 description:
-  vi: Web3, hạ tầng dữ liệu; sản phẩm Copin.io.
-  en: Web3, data infrastructure; product Copin.io.
+  vi: "Studio Web3 phát triển ứng dụng phi tập trung, đơn vị tạo ra Copin.io."
+  en: "Web3 studio building decentralised applications, maker of Copin.io."
+products:
+- name: "Phát triển dApp"
+  summary:
+    vi: "Xây dựng ứng dụng phi tập trung trên blockchain."
+    en: "Decentralised application development."
 region: da-nang
 website_status: Hoạt động
 verification:
   level: source_checked
 sources:
+- Website decentralab.asia (12/2026)
 - Bản đồ hệ sinh thái
 - startupdanang.vn
 - Thông tin tổ chức (11/2026)
