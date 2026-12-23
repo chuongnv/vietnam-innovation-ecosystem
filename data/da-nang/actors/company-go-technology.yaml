@@ -1,0 +1,15 @@
+id: company-go-technology
+name:
+  vi: "Công ty TNHH MTV Go Technology"
+type: company
+sectors:
+- tourism
+- fintech
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực công nghệ du lịch và tài chính số."
+  en: "A company registered in Da Nang, working in travel technology and fintech."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402292440"

@@ -1,0 +1,18 @@
+id: company-zenmone
+name:
+  vi: "Công ty CP Zenmone"
+type: company
+sectors:
+- tourism
+- fintech
+website: https://zenmone.com
+description:
+  vi: "Phát triển Zenmone, giải pháp thanh toán cho khách du lịch quốc tế."
+  en: "Develops Zenmone, a payment solution for international travelers."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402299566 (dữ liệu Cục Thuế, 12/2026)"
+- "Website zenmone.com"
+source_url: https://zenmone.com

@@ -1,0 +1,15 @@
+id: company-tap-doan-cong-nghe-dong-a
+name:
+  vi: "Công ty CP Tập đoàn công nghệ Đông A"
+type: company
+sectors:
+- tourism
+- ai
+description:
+  vi: "Doanh nghiệp đăng ký tại Hải Phòng, hoạt động trong lĩnh vực công nghệ du lịch và AI, phần mềm."
+  en: "A company registered in Hai Phong, working in travel technology and AI and software."
+region: hai-phong
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0202307932"

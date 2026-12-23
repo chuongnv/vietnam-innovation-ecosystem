@@ -1,0 +1,18 @@
+id: company-joli-origin
+name:
+  vi: "Công ty CP Joli Origin"
+type: company
+sectors:
+- ai
+- commerce
+website: https://joliorigin.com
+description:
+  vi: "Cung cấp chứng nhận số cho sản phẩm vật lý, định danh bằng NFC và RFID, ghi nhận chủ sở hữu và chuyển nhượng."
+  en: "Issues digital certificates for physical products using NFC and RFID identity, with ownership records and transfers."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402323466 (dữ liệu Cục Thuế, 12/2026)"
+- "Website joliorigin.com"
+source_url: https://joliorigin.com

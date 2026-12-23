@@ -1,0 +1,14 @@
+id: company-ip-chain
+name:
+  vi: "Công ty CP IP Chain"
+type: company
+sectors:
+- web3
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực blockchain."
+  en: "A company registered in Da Nang, working in blockchain."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402304449"

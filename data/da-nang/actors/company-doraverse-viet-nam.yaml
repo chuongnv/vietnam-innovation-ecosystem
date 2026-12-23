@@ -1,0 +1,17 @@
+id: company-doraverse-viet-nam
+name:
+  vi: "Công ty CP Doraverse Việt Nam"
+type: company
+sectors:
+- ai
+website: https://doraverse.com
+description:
+  vi: "Phát triển Doraverse, nền tảng AI cho công việc văn phòng gồm trợ lý, trò chuyện, tài liệu, tác vụ và cuộc họp."
+  en: "Develops Doraverse, an AI workspace with assistants, chat, documents, tasks and meetings."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402278478"
+- "Website doraverse.com"
+source_url: https://doraverse.com

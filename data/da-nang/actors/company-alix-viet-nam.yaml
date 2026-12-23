@@ -1,0 +1,14 @@
+id: company-alix-viet-nam
+name:
+  vi: "Công ty TNHH ALIX Việt Nam"
+type: company
+sectors:
+- fintech
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực tài chính số."
+  en: "A company registered in Da Nang, working in fintech."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402285066"

@@ -1,0 +1,18 @@
+id: company-vietshopx247
+name:
+  vi: "Công ty CP Công nghệ phát triển xanh VietShopX247"
+type: company
+sectors:
+- commerce
+- agrifood
+website: https://vietshopx247.com
+description:
+  vi: "Vận hành VietShopX247, sàn thương mại điện tử nông sản Việt và sản phẩm OCOP."
+  en: "Runs VietShopX247, an e-commerce platform for Vietnamese farm produce and OCOP products."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402325008"
+- "Website vietshopx247.com"
+source_url: https://vietshopx247.com

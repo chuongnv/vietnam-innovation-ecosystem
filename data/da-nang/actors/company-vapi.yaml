@@ -1,0 +1,14 @@
+id: company-vapi
+name:
+  vi: "Công ty TNHH VAPI"
+type: company
+sectors:
+- fintech
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực tài chính số."
+  en: "A company registered in Da Nang, working in fintech."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402357955 (dữ liệu Cục Thuế, 12/2026)"

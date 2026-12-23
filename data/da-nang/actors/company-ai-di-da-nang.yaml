@@ -1,0 +1,14 @@
+id: company-ai-di-da-nang
+name:
+  vi: "Công ty TNHH AI+Di Đà Nẵng"
+type: company
+sectors:
+- ai
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực AI, phần mềm."
+  en: "A company registered in Da Nang, working in AI and software."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402310890 (dữ liệu Cục Thuế, 12/2026)"

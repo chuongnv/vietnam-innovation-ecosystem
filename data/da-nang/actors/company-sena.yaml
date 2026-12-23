@@ -1,0 +1,15 @@
+id: company-sena
+name:
+  vi: "Công ty TNHH Công nghệ và Khoa học ứng dụng SENA"
+type: company
+sectors:
+- edu
+- ai
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực công nghệ giáo dục và AI, phần mềm."
+  en: "A company registered in Da Nang, working in education technology and AI and software."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402334210 (dữ liệu Cục Thuế, 12/2026)"

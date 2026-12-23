@@ -1,0 +1,15 @@
+id: company-ai-mentacare
+name:
+  vi: "Công ty CP Công nghệ AI Mentacare"
+type: company
+sectors:
+- ai
+- health
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực AI, phần mềm và công nghệ y tế."
+  en: "A company registered in Da Nang, working in AI and software and health technology."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402313041"
