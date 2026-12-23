@@ -1,0 +1,14 @@
+id: company-qtn
+name:
+  vi: "Công ty TNHH QTN"
+type: company
+sectors:
+- deeptech
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực robot, phần cứng."
+  en: "A company registered in Da Nang, working in robotics and hardware."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0401811301"

@@ -1,0 +1,14 @@
+id: company-teknova
+name:
+  vi: "Công ty CP Đổi mới sáng tạo Teknova"
+type: company
+sectors:
+- ai
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực AI, phần mềm."
+  en: "A company registered in Da Nang, working in AI and software."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402300331"

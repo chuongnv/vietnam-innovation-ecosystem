@@ -1,0 +1,15 @@
+id: company-von-labs-viet-nam
+name:
+  vi: "Công ty TNHH MTV VON LABS Việt Nam"
+type: company
+sectors:
+- fintech
+- web3
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực tài chính số và blockchain."
+  en: "A company registered in Da Nang, working in fintech and blockchain."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402311904"

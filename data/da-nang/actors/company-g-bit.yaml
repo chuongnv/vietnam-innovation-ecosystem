@@ -1,0 +1,14 @@
+id: company-g-bit
+name:
+  vi: "Công ty CP Giải pháp G BIT"
+type: company
+sectors:
+- fintech
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực tài chính số."
+  en: "A company registered in Da Nang, working in fintech."
+region: da-nang
+verification:
+  level: unverified
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402298587"

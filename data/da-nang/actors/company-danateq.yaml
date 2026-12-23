@@ -1,0 +1,17 @@
+id: company-danateq
+name:
+  vi: "Công ty CP Giải pháp công nghệ DANATEQ"
+type: company
+sectors:
+- deeptech
+website: https://danateq.vn
+description:
+  vi: "Doanh nghiệp đăng ký tại Đà Nẵng, hoạt động trong lĩnh vực robot, phần cứng."
+  en: "A company registered in Da Nang, working in robotics and hardware."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402142269"
+- "Website danateq.vn"
+source_url: https://danateq.vn

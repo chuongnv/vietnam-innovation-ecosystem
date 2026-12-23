@@ -1,0 +1,18 @@
+id: company-dewly-ai
+name:
+  vi: "Công ty TNHH Dewly AI"
+type: company
+sectors:
+- ai
+- tourism
+website: https://www.dewly.ai
+description:
+  vi: "Phát triển Dewly, trợ lý AI xử lý yêu cầu của khách cho đơn vị vận hành lưu trú ngắn hạn."
+  en: "Develops Dewly, an AI duty manager that handles guest issues for short-term rental operators."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402340133"
+- "Website www.dewly.ai"
+source_url: https://www.dewly.ai

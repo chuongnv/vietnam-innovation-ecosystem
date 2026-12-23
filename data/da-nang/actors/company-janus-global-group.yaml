@@ -1,0 +1,17 @@
+id: company-janus-global-group
+name:
+  vi: "Công ty CP Đầu tư Janus Global Group"
+type: company
+sectors:
+- agrifood
+website: https://www.agrixvn.com
+description:
+  vi: "Phát triển AgriX, nền tảng số cho tài sản nông nghiệp."
+  en: "Develops AgriX, a digital platform for agricultural assets."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402345678 (dữ liệu Cục Thuế, 12/2026)"
+- "Website www.agrixvn.com"
+source_url: https://www.agrixvn.com

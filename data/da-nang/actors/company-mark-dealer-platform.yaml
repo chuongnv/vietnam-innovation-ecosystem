@@ -1,0 +1,17 @@
+id: company-mark-dealer-platform
+name:
+  vi: "Công ty TNHH Mark Dealer Platform"
+type: company
+sectors:
+- commerce
+website: https://markdealer.com
+description:
+  vi: "Vận hành Mark Dealer, sàn giao dịch nhãn hiệu, sáng chế và bản quyền."
+  en: "Runs Mark Dealer, a marketplace for trademarks, patents and copyrights."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0402301991"
+- "Website markdealer.com"
+source_url: https://markdealer.com

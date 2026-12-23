@@ -1,0 +1,17 @@
+id: company-quanova
+name:
+  vi: "Công ty TNHH Quanova"
+type: company
+sectors:
+- deeptech
+website: https://quanova.org
+description:
+  vi: "Hoạt động trong lĩnh vực công nghệ lượng tử."
+  en: "Works in quantum technology."
+region: da-nang
+verification:
+  level: source_checked
+sources:
+- "Đăng ký doanh nghiệp, mã số thuế 0111047123"
+- "Website quanova.org"
+source_url: https://quanova.org
