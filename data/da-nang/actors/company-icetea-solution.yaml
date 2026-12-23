@@ -2,6 +2,7 @@ id: company-icetea-solution
 name:
   vi: ICETEA SOLUTION
 alt_names:
+- Công ty Cổ phần Dịch vụ tài sản số ICETEA SOLUTION
 - Umi Pay
 type: company
 categories:
@@ -14,10 +15,18 @@ website: https://umipay.vn
 description:
   vi: 'Công ty cổ phần dịch vụ tài sản số phát triển Umi Pay, nền tảng chuyển đổi hai chiều giữa USDT/USDC và VND, được cấp phép thử nghiệm có kiểm soát tại Đà Nẵng.'
   en: 'A digital asset services company that develops Umi Pay, a two-way USDT/USDC and VND conversion platform licensed for controlled testing in Da Nang.'
+status: active
+history:
+- date: '2026-08-22'
+  text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát giải pháp Umi Pay theo Quyết định 3811/QĐ-UBND, thời hạn 36 tháng.
+  source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
+- Thời báo Ngân hàng (15/9/2026)
+- VnEconomy (26/8/2026)
+source_url: https://thoibaonganhang.vn/tao-moi-truong-thu-nghiem-an-toan-va-hieu-qua-cho-cac-giai-phap-tai-san-so-187558.html
 legacy_id: d90

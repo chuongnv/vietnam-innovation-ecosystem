@@ -2,6 +2,7 @@ id: company-money-x-border
 name:
   vi: Money X-Border
 alt_names:
+- Công ty TNHH Money X-Border
 - Quyết toán ngoại biên
 type: company
 categories:
@@ -15,10 +16,18 @@ linkedin: https://www.linkedin.com/company/money-x-border/
 description:
   vi: 'Doanh nghiệp tại Đà Nẵng xây dựng hạ tầng quyết toán xuyên biên giới cho doanh nghiệp, hỗ trợ thanh toán đa tiền tệ, chi trả và thu hộ quốc tế qua một API; tham gia khung thử nghiệm có kiểm soát của thành phố.'
   en: 'A Da Nang company building cross-border settlement infrastructure for businesses, supporting multi-currency settlement, international payouts and collections through one API; part of the city''s controlled sandbox.'
+status: active
+history:
+- date: '2026-08-22'
+  text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát hạ tầng quyết toán ngoại biên đa tuyến theo Quyết định 3812/QĐ-UBND, thời hạn 24 tháng.
+  source: https://en.vneconomy.vn/da-nang-accelerates-crypto-sandbox-and-rwa-tokenization-for-infrastructure-funding.htm
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
+- Thời báo Ngân hàng (15/9/2026)
+- VnEconomy (26/8/2026)
+source_url: https://thoibaonganhang.vn/tao-moi-truong-thu-nghiem-an-toan-va-hieu-qua-cho-cac-giai-phap-tai-san-so-187558.html
 legacy_id: d91

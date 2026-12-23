@@ -12,13 +12,24 @@ sectors:
 - fintech
 website: https://dragonlab.com.vn
 description:
-  vi: Giải pháp MIMO trong sandbox, 36 tháng.
-  en: MIMO solution in the sandbox, 36 months.
+  vi: Công ty tại Đà Nẵng phát triển MIMO, giải pháp trung gian chuyển đổi hai chiều giữa USDT và VND theo cơ chế không lưu ký, được thử nghiệm có kiểm soát trong 36 tháng tại Đà Nẵng.
+  en: A Da Nang company developing MIMO, a non-custodial intermediary for two-way USDT and VND conversion, in a 36-month controlled trial in Da Nang.
+status: active
+history:
+- date: '2025-12-18'
+  text: Giấy phép thử nghiệm có kiểm soát giải pháp MIMO bắt đầu có hiệu lực, đến ngày 17/12/2028.
+  source: https://baodautu.vn/da-nang-cho-phep-thu-nghiep-co-kiem-soat-giai-phap-chuyen-doi-tai-san-so-d481265.html
+- date: '2025-12-31'
+  text: UBND thành phố Đà Nẵng công bố việc cho phép thử nghiệm MIMO theo Quyết định 2895/QĐ-UBND.
+  source: https://vneconomy.vn/da-nang-bat-dau-thu-nghiem-cho-phep-chuyen-doi-tai-san-so-usdt-sang-tien-phap-dinh-vnd.htm
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - Bản đồ hệ sinh thái
 - Sở KH&CN Đà Nẵng (công bố sandbox 2026)
 - Website chính thức
+- Báo Đầu tư
+- VnEconomy (31/12/2025)
+source_url: https://baodautu.vn/da-nang-cho-phep-thu-nghiep-co-kiem-soat-giai-phap-chuyen-doi-tai-san-so-d481265.html
 legacy_id: d92
