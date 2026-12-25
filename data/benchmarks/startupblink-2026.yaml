@@ -3,6 +3,7 @@
 # Một số trang hiện hai con số khác nhau cho cùng chỉ số (ví dụ số startup); ở đây ghi số trong phần mô tả cơ sở dữ liệu.
 # Chuỗi theo năm (global_rank_by_year, funding_by_year_usd, deals_by_year) đọc từ dữ liệu của biểu đồ trên trang công khai, 22/11/2026. Năm 2018 không có xếp hạng.
 # insights: tóm tắt (viết lại) từ báo cáo GSEI 2026 và ấn phẩm Sở KH&CN Đà Nẵng 2025, ghi nguồn từng dòng.
+# verdict: câu tóm tắt đầu trang thành phố. Thành phố có verdict dùng cách trình bày mới (mốc so sánh, bảng khu vực lên đầu, rút gọn trên điện thoại).
 # gii_2025: Global Innovation Index 2025 (WIPO), báo cáo PDF.
 source: StartupBlink, Global Startup Ecosystem Index 2026
 accessed: '2026-11-21'
@@ -149,6 +150,9 @@ country:
 cities:
 - id: ho-chi-minh
   name: TP. Hồ Chí Minh
+  verdict:
+    vi: Trung tâm khởi nghiệp lớn nhất cả nước, lần đầu vào top 100 thế giới và chiếm 86% vốn startup năm 2025 theo StartupBlink. Startup Genome đánh giá cao cụm AI, nhưng chấm thấp về thoái vốn, nhân lực và thị trường. Vốn giai đoạn sớm mới bằng khoảng một phần tư bình quân khu vực.
+    en: Vietnam's largest startup hub, in the global top 100 for the first time and with 86% of the country's 2025 startup funding, according to StartupBlink. Startup Genome rates its AI cluster highly but scores exits, talent and market reach low. Early-stage funding is about a quarter of the regional average.
   url: https://www.startupblink.com/startup-ecosystem/ho-chi-minh-city-vn
   national_rank: 1
   global_rank: 98

@@ -555,3 +555,30 @@ img.person{border-radius:50%!important;object-fit:cover!important;padding:0!impo
 .opp-detail h3{font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.15;letter-spacing:-.02em;margin:4px 0}
 .opp-detail .opp.closed h3{color:var(--ink)}
 .mapbox,#map{isolation:isolate}
+
+/* Trang thành phố, cách trình bày mới: mốc so sánh, cột điểm, rút gọn trên điện thoại */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-bottom:12px}
+.cmp h3{font-size:1rem;margin:0 0 8px}
+.cmp-r{display:grid;grid-template-columns:150px minmax(0,1fr) 110px;gap:12px;align-items:center;padding:4px 0;font-size:.92rem}
+.cmp-r i{display:block;height:10px;background:var(--ink-2)}
+.cmp-r b{font-weight:400;text-align:right;white-space:nowrap}
+.cmp-r:nth-of-type(1){font-weight:600}.cmp-r:nth-of-type(1) b{font-weight:700}.cmp-r:nth-of-type(1) i{background:var(--sea)}
+.sg small{display:block;font-weight:400;color:var(--ink-2);font-size:.82rem}
+.sg td{vertical-align:bottom}
+.fsc i{display:inline-block;width:14px;margin-right:7px;background:var(--ink-2);vertical-align:baseline}
+.sg .cur .fsc i{background:var(--sea)}
+.fold>summary{list-style:none}.fold>summary::-webkit-details-marker{display:none}
+.fold>summary :is(h3,h4){display:inline-block}
+@media (min-width:701px){.fold>summary{pointer-events:none}}
+@media (max-width:860px){.cmp{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){
+  .city-v2 .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+  .city-v2 .kpi .kv{font-size:1.3rem}
+  .cmp-r{grid-template-columns:126px minmax(0,1fr) 100px;gap:8px}
+  .sg th:first-child,.sg td:first-child{position:sticky;left:0;background:var(--paper);z-index:1}
+  .sg .cur td:first-child{background:var(--wash)}
+  .fold>summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:44px}
+  .fold>summary::after{content:"+";color:var(--sea);font-size:1.2rem}.fold[open]>summary::after{content:"–"}
+  .city-v2 .fold.ins-th{padding:0}.city-v2 .ins-themes{gap:0}.city-v2 .fold :is(h3,h4){margin:0}
+  .city-v2 .ev-aside,.city-v2 .ev-tags,.city-v2 .ev-loc,.city-v2 .ev-main>.ev-day:nth-of-type(n+4){display:none}
+}

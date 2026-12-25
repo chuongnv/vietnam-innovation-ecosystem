@@ -369,3 +369,8 @@ Cổng có 3.523 bộ dữ liệu, phần lớn là dữ liệu hành chính c�
 - TP.HCM là đại diện duy nhất của Việt Nam: nhóm 91–100 bảng mới nổi, nhóm 26–30 châu Á. Hà Nội, Đà Nẵng, Hải Phòng không có trong các bảng được công bố.
 - Trang Địa phương và trang TP.HCM thêm bảng "Đông Nam Á theo Startup Genome 2026"; mục "Tình hình" thêm 1 dòng cho Việt Nam, 2 dòng cho TP.HCM.
 - Chưa so được với năm 2025: đường dẫn bảng 2025 trên trang nguồn chuyển về trang chủ.
+
+## Trang TP.HCM: bản thử cách trình bày mới (26/12/2026)
+
+- Thành phố có trường `verdict` trong `data/benchmarks/startupblink-2026.yaml` dùng cách trình bày mới: câu tóm tắt đầu trang, mốc so sánh cho từng chỉ số (năm trước, tỷ trọng cả nước, tính từ cùng nguồn StartupBlink), mục "So với khu vực" ngay sau Tổng quan, điểm Startup Genome vẽ thành cột.
+- Trên điện thoại: chỉ số xếp hai cột, các chủ đề ở "Tình hình" và sự kiện đã qua gập lại, hiện 3 sự kiện sắp tới. Hiện mới áp dụng cho TP.HCM.
