@@ -1,0 +1,61 @@
+id: creator-vietnam-floodcaster
+name:
+  vi: Vietnam-Floodcaster
+  en: Vietnam-Floodcaster
+alt_names:
+- Vietnam Floodcaster
+- Vietnam Flood Forecasting System
+type: creator
+categories:
+- Dự án độc lập
+- Dữ liệu mở
+- Thủy văn, phòng chống thiên tai
+sectors:
+- climate
+- ai
+status: active
+website: https://vietnam-floodcaster.vercel.app/
+description:
+  vi: Trang nghiên cứu, thử nghiệm độc lập và miễn phí, gộp dữ liệu mở về dòng chảy sông, mưa và mây vệ tinh thành một bản đồ dự báo cho 9 hệ thống sông chính. Không phải hệ thống cảnh báo lũ chính thức; khi cần cảnh báo, hãy theo dõi Trung tâm Dự báo KTTV quốc gia và chính quyền địa phương.
+  en: Free, independent research site that combines open river-flow, rainfall and satellite data into one forecast map for Vietnam's nine main river systems. It is not an official flood warning service; for warnings, follow the national forecasting centre (NCHMF) and local authorities.
+products:
+- name: Dự báo dòng chảy 7 ngày
+  summary:
+    vi: Dự báo lưu lượng tại 45 điểm trên 9 hệ thống sông và khả năng vượt ngưỡng của mô hình. Các ngưỡng này không phải cấp báo động chính thức.
+    en: Flow forecasts at 45 points on nine river systems, with the chance of passing model thresholds. These are not official alarm levels.
+  url: https://vietnam-floodcaster.vercel.app/#all
+- name: Mưa và mây đối lưu theo lưu vực
+  summary:
+    vi: Mưa 24 giờ qua và 3 ngày tới từ mô hình thời tiết, kèm vị trí mây dông từ ảnh vệ tinh Himawari-9.
+    en: Rainfall for the past 24 hours and next 3 days from weather models, plus storm clouds seen by Himawari-9.
+- name: Đối chiếu với lũ đã qua
+  summary:
+    vi: Dòng chảy lớn nhất từng năm 1981–2025 theo mô hình của Google và kết quả các dự báo trước đây, so với ước tính của mô hình, không phải số đo thực tế.
+    en: Yearly peak flows for 1981–2025 from Google's model, and how past forecasts did against model estimates, not river measurements.
+- name: Tra cứu cấp báo động lũ
+  summary:
+    vi: Mực nước báo động I, II, III tại các trạm theo Quyết định 05/2020/QĐ-TTg.
+    en: Official alarm levels I, II and III at river stations, from Decision 05/2020/QĐ-TTg.
+case_studies:
+- title: 'Nguồn dữ liệu: Flood Forecasting, mô hình AI dự báo lũ'
+  url: https://sites.research.google/gr/floodforecasting/
+  publisher: Google Research
+- title: 'Nguồn dữ liệu: GloFAS, dự báo lũ toàn cầu'
+  url: https://global-flood.emergency.copernicus.eu/
+  publisher: Copernicus Emergency Management Service
+- title: 'Nguồn dữ liệu: ảnh vệ tinh Himawari'
+  url: https://registry.opendata.aws/noaa-himawari/
+  publisher: JMA, NOAA
+- title: 'Nguồn dữ liệu: dự báo mưa và dòng chảy (API mở)'
+  url: https://open-meteo.com/
+  publisher: Open-Meteo
+- title: 'Nguồn dữ liệu: HydroSHEDS, lưu vực và mạng lưới sông'
+  url: https://www.hydrosheds.org/
+  publisher: HydroSHEDS
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-23'
+sources:
+- Website Vietnam-Floodcaster, xem ngày 23/12/2026
+source_url: https://vietnam-floodcaster.vercel.app/
