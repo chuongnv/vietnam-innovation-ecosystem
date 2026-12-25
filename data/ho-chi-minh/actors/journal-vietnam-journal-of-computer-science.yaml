@@ -1,0 +1,30 @@
+id: journal-vietnam-journal-of-computer-science
+name:
+  vi: "Vietnam Journal of Computer Science"
+alt_names:
+- "VJCS"
+- "ISSN 2196-8888"
+- "eISSN 2196-8896"
+type: journal
+categories:
+- Tạp chí khoa học
+- Khoa học máy tính
+- Scopus
+- Web of Science (ESCI)
+sectors:
+- ai
+status: active
+website: https://www.worldscientific.com/worldscinet/vjcs
+description:
+  vi: "Tạp chí khoa học máy tính của Trường Đại học Nguyễn Tất Thành: hệ thống thông tin, trí tuệ nhân tạo, học máy, đa tác tử, tối ưu. Xuất bản với Springer từ 2013, với World Scientific từ 2019. Truy cập mở, tác giả không phải trả phí."
+  en: "Computer science journal of Nguyen Tat Thanh University: information systems, AI, machine learning, multi-agent systems, optimisation. Published with Springer from 2013 and World Scientific from 2019. Open access, no charge to authors."
+region: ho-chi-minh
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "World Scientific – VJCS"
+- "SGGP – VJCS vào Scopus (5/2021)"
+- "wos-journal.info – ESCI"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://en.sggp.org.vn/vietnams-sixth-scientific-journal-included-in-scopus-post88713.html
