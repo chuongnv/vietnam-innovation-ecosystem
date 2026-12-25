@@ -58,7 +58,7 @@
     var base = L.tileLayer(TILE.replace("{style}", dark() ? "World_Dark_Gray_Base" : "World_Light_Gray_Base"), { maxZoom: 16, attribution: ATTR });
     var ocean = L.tileLayer(OCEAN, { maxZoom: OCEAN_MAX_ZOOM, attribution: OCEAN_ATTR });
     L.layerGroup(ISLANDS.map(function (ll) {
-      return L.circleMarker(ll, { radius: 3, weight: 1.5, color: "#1F3B3D", fillColor: "#F4F1E8", fillOpacity: 1, interactive: false });
+      return L.circleMarker(ll, { radius: 3, weight: 1.5, color: "#151515", fillColor: "#FFFFFF", fillOpacity: 1, interactive: false });
     })).addTo(map);
     var fixed = FIXED.map(function (x) { var m = label(x.ll, x.cls); m._vie = x; return m.addTo(map); });
     var prov = Object.keys(PROVINCES).map(function (id) { var m = label(PROVINCES[id], "prov"); m._vieId = id; return m; });
@@ -94,11 +94,11 @@
         if (!el._map) el._map = setup(el);
         var map = el._map; el._layer.clearLayers();
         var css = getComputedStyle(document.documentElement);
-        var sea = css.getPropertyValue("--sea").trim() || "#0B6E69", sun = css.getPropertyValue("--sun").trim() || "#E9A800";
+        var sea = css.getPropertyValue("--sea").trim() || "#C8201C", sun = css.getPropertyValue("--sun").trim() || "#1F4E8C";
         var b = [];
         feats.forEach(function (f) {
           var c = f.geometry.coordinates, p = f.properties, ll = [c[1], c[0]];
-          var m = L.circleMarker(ll, { radius: p.precision === "ward" ? 7 : 9, weight: 2, color: "#102A2C", fillColor: p.precision === "ward" ? sun : sea, fillOpacity: .9 });
+          var m = L.circleMarker(ll, { radius: p.precision === "ward" ? 7 : 9, weight: 2, color: "#FFFFFF", fillColor: p.precision === "ward" ? sun : sea, fillOpacity: .9 });
           var d = document.createElement("div"), a = document.createElement("a"); a.href = VIE.root + (p.url || ("to-chuc/" + p.id + "/"));
           a.textContent = VIE.name({ name: { vi: p.name, en: p.name_en } });
           d.append(a, document.createElement("br"), VIE.el("span", "muted", VIE.typeLabel(p.type) + (p.precision === "ward" ? " (" + VIE.t("by_ward") + ")" : "")));

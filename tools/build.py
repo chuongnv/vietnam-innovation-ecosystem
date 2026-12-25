@@ -112,9 +112,6 @@ NAV = [("dir", "danh-ba/", "nav_dir"),
 CUR = ' aria-current="page"'
 LEAF = ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
         '<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>')
-LOGO = ('<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="8" cy="9" r="4" fill="var(--sea)"/>'
-        '<circle cx="22" cy="8" r="3" fill="var(--ink)"/><circle cx="15" cy="22" r="5" fill="var(--sun)"/>'
-        '<path d="M8 9 22 8M8 9l7 13M22 8l-7 14" stroke="var(--ink)" stroke-width="1.5" fill="none"/></svg>')
 
 BRAND = "Bản đồ hệ sinh thái khởi nghiệp ĐMST Việt Nam"
 AUTHOR = {"@type": "Person", "name": "Nguyễn Văn Chương (Chuong Nguyen)", "url": "https://github.com/chuongnv", "jobTitle": "Người khởi xướng, điều phối dự án"}
@@ -154,13 +151,12 @@ def page(title, body, active="", desc="", scripts=(), head=""):
 <meta name="description" content="{e(desc or 'Danh bạ mở về startup, vườn ươm, quỹ, không gian sáng tạo và chính sách khởi nghiệp đổi mới sáng tạo Việt Nam.')}">
 <meta property="og:title" content="{e(full_title)}">
 <meta name="author" content="Nguyễn Văn Chương (Chuong Nguyen) và cộng đồng đóng góp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<link rel="preload" href="{SITE_ROOT}assets/franklin-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{SITE_ROOT}assets/franklin-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{asset('style.css')}">
 <link rel="icon" href="{SITE_ROOT}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{SITE_ROOT}assets/apple-touch-icon.png">
 <link rel="manifest" href="{SITE_ROOT}manifest.json">
-<meta name="theme-color" content="#0B6E69">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="alternate" type="application/rss+xml" title="Cập nhật – {BRAND}" href="{SITE_ROOT}feed.xml">
 {head}
@@ -169,7 +165,7 @@ def page(title, body, active="", desc="", scripts=(), head=""):
 <body>
 <a class="sr" href="#main">Bỏ qua thanh điều hướng</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="{SITE_ROOT}" title="{BRAND}">{LOGO}<span>Hệ sinh thái ĐMST</span></a>
+<a class="brand" href="{SITE_ROOT}" title="{BRAND}">Bản đồ hệ sinh thái ĐMST</a>
 <nav class="nav" aria-label="Chính">{nav}</nav>
 <div class="tools">
 <a class="btn ghost contrib" href="https://github.com/{REPO}/blob/main/CONTRIBUTING.md" data-i18n="nav_contribute">Đóng góp</a>
@@ -415,22 +411,29 @@ def opp_card(o, compact=False):
         shown = ", ".join(f'<a href="{SITE_ROOT}{apath(x)}">{e(by_id[x]["name"]["vi"])}</a>' for x in ps[:12])
         more = f' <span class="muted">+{len(ps) - 12}</span>' if len(ps) > 12 else ""
         rows.append((f"Tham gia, được chọn ({len(ps)})", f"Participants ({len(ps)})", shown + more))
-    rows_html = "" if compact else "".join(f'<dt data-vi="{a}" data-en="{b}">{a}</dt><dd>{c}</dd>' for a, b, c in rows)
+    rows_html = "".join(f'<dt data-vi="{a}" data-en="{b}">{a}</dt><dd>{c}</dd>' for a, b, c in rows)
     links = []
     if o.get("apply_url"): links.append(f'<a class="btn primary" href="{e(o["apply_url"])}" rel="noopener" data-vi="Đăng ký" data-en="Apply">Đăng ký</a>')
     if o.get("primary_source"): links.append(f'<a class="btn ghost" href="{e(o["primary_source"])}" rel="noopener" data-vi="Trang đơn vị tổ chức" data-en="Organiser page">Trang đơn vị tổ chức</a>')
     elif o.get("secondary_sources"): links.append(f'<a class="btn ghost" href="{e(o["secondary_sources"][0])}" rel="noopener" data-vi="Bài viết liên quan" data-en="Related article">Bài viết liên quan</a>')
     miss = opp_missing(o)
     miss_html = ""
-    if miss and not compact:
+    if miss:
         mv = ", ".join(a for a, _ in miss); me = ", ".join(b for _, b in miss)
         miss_html = (f'<p class="gap small"><span data-vi="Còn thiếu: {mv}." data-en="Missing: {me}.">Còn thiếu: {mv}.</span> '
                      f'<a href="https://github.com/{REPO}/edit/main/data/{o["_region"]}/opportunities.yaml" data-vi="Bổ sung" data-en="Add it">Bổ sung</a></p>')
+    if compact:
+        lv, le, ld = dates[-1] if st == "closed" else next((d for d in dates if str(d[2]) >= TODAY), dates[-1]) if dates else ("Chưa rõ ngày", "No date", None)
+        return (f'<article class="opp row {st}" data-type="{o["type"]}" data-status="{st}">'
+                f'<p class="opp-when">{f"<b>{e(fmt_date(ld))}</b>" if ld else ""}<span data-vi="{lv}" data-en="{le}">{lv}</span></p>'
+                f'<div><h3><a class="opp-t" href="{SITE_ROOT}co-hoi/{o["id"].removeprefix("opp-")}/">{e(o["title"])}</a></h3><p class="small muted">{org}</p>'
+                f'<p class="opp-line"><span class="pill {st}" data-vi="{sv}" data-en="{se}">{sv}</span><span class="tag" data-vi="{tv}" data-en="{te}">{tv}</span>'
+                f'<span class="tag" data-i18n="r_{o["_region"].replace("-", "_")}">{o["_region"]}</span></p></div></article>')
     return (f'<article class="opp {st}" data-type="{o["type"]}" data-status="{st}">'
             f'<p class="opp-meta"><span class="pill {st}" data-vi="{sv}" data-en="{se}">{sv}</span><span class="tag" data-vi="{tv}" data-en="{te}">{tv}</span><span class="tag" data-i18n="r_{o["_region"].replace("-", "_")}">{o["_region"]}</span></p>'
             f'<h3><a class="opp-t" href="{SITE_ROOT}co-hoi/{o["id"].removeprefix("opp-")}/">{e(o["title"])}</a></h3><p class="small muted">{org}</p><p class="opp-dates small">{date_html}</p>'
             + (f'<dl class="facts opp-facts">{rows_html}</dl>' if rows_html else "")
-            + (f'<p class="opp-links">{"".join(links)}</p>' if links and not compact else "") + miss_html + '</article>')
+            + (f'<p class="opp-links">{"".join(links)}</p>' if links else "") + miss_html + '</article>')
 
 # (trang chủ được dựng sau mục thành phố)
 
@@ -442,7 +445,7 @@ static_rows = "".join(
     for a in sorted(actors, key=lambda x: x["name"]["vi"].lower()))
 dir_body = f"""
 <div class="wrap page-head dir-head"><h1 data-i18n="nav_dir">Danh bạ</h1>
-<p class="lead" data-vi="{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái. Gõ để tìm, chọn biểu tượng để lọc; đường dẫn giữ nguyên bộ lọc để gửi cho người khác." data-en="{len(actors)} organisations, startups, funds, universities and agencies. Type to search, tap an icon to filter; the link keeps your filters.">{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái.</p>
+<p class="lead" data-vi="{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái. Đường dẫn giữ nguyên bộ lọc, có thể gửi cho người khác." data-en="{len(actors)} organisations, startups, funds, universities and agencies. The link keeps your filters, so you can share it.">{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái.</p>
 <div class="bigsearch" role="search"><span class="bs-ico" id="bs-ico"></span>
 <label class="sr" for="q" data-i18n="search_ph">Tìm</label>
 <input id="q" type="search" autocomplete="off" data-i18n-ph="search_ph2" placeholder="Tìm theo tên, lĩnh vực, mô tả…" aria-controls="sugg" aria-expanded="false">
@@ -456,7 +459,7 @@ dir_body = f"""
 <span class="spacer"></span>
 <label class="sr" for="sort">Sắp xếp</label>
 <select id="sort"><option value="rich" data-vi="Thông tin đầy đủ trước" data-en="Most complete first">Thông tin đầy đủ trước</option><option value="az" data-i18n="sort_az">Tên A–Z</option><option value="ver" data-i18n="sort_ver">Đã xác minh trước</option></select>
-<div class="seg" role="group" aria-label="Kiểu hiển thị"><button type="button" id="v-cards" aria-pressed="true" data-i18n="view_cards">Thẻ</button><button type="button" id="v-list" aria-pressed="false" data-i18n="view_list">Danh sách</button><button type="button" id="v-map" aria-pressed="false" data-vi="Bản đồ" data-en="Map">Bản đồ</button></div>
+<div class="seg" role="group" aria-label="Kiểu hiển thị"><button type="button" id="v-list" aria-pressed="true" data-i18n="view_list">Danh sách</button><button type="button" id="v-cards" aria-pressed="false" data-i18n="view_cards">Thẻ</button><button type="button" id="v-map" aria-pressed="false" data-vi="Bản đồ" data-en="Map">Bản đồ</button></div>
 <button type="button" class="btn ghost" id="csv" title="Tải CSV theo bộ lọc hiện tại"><span data-vi="Tải CSV" data-en="Download CSV">Tải CSV</span></button>
 </div>
 <div class="morepanel" id="morepanel" hidden>
@@ -512,10 +515,35 @@ def similar(a, pool, n=6, exclude=()):
         if x["id"] not in seen:
             seen.add(x["id"]); out.append(x)
     return out
+def row_meta(x, with_type=True):
+    """Dòng phụ dưới tên: loại (khi danh sách có nhiều loại), lĩnh vực, địa phương."""
+    parts = []
+    if with_type:
+        parts.append(f'<span data-i18n="t_{x["type"]}">{e(VIE_TYPE.get(x["type"], x["type"]))}</span>')
+    elif x.get("sectors"):
+        parts.append(e(SECT_VI.get(x["sectors"][0], "")))
+    parts.append(f'<span data-i18n="r_{x["region"].replace("-", "_")}">{e(REGION_VI.get(x["region"], x["region"]))}</span>')
+    return ", ".join(v for v in parts if v)
+
 def mini_cards(xs):
-    return '<div class="fsgrid">' + "".join(
-        f'<a class="fs" href="{SITE_ROOT}{apath(x["id"])}">{logo_img(x, 44)}<span class="nm">{e(x["name"]["vi"])}</span>'
-        f'<span class="muted small" data-i18n="t_{x["type"]}">{x["type"]}</span></a>' for x in xs) + "</div>"
+    """Danh sách hồ sơ dạng hàng có kẻ. Không hồ sơ nào có logo thì bỏ hẳn cột logo."""
+    mixed = len({x["type"] for x in xs}) > 1
+    logos = any(x.get("logo") for x in xs)
+    return f'<div class="fsgrid{"" if logos else " nologo"}">' + "".join(
+        f'<a class="fs" href="{SITE_ROOT}{apath(x["id"])}">{logo_img(x, 36) if logos else ""}<span class="nm">{e(x["name"]["vi"])}</span>'
+        f'<span class="muted small">{row_meta(x, mixed)}</span></a>' for x in xs) + "</div>"
+
+def profile_list(xs):
+    """Danh sách đầy đủ: tên, mô tả, địa phương trên một hàng."""
+    logos = any(x.get("logo") for x in xs)
+    out = ""
+    for x in xs:
+        d = x.get("description") or {}
+        vi, en = d.get("vi") or "", d.get("en") or d.get("vi") or ""
+        out += (f'<li><a href="{SITE_ROOT}{apath(x["id"])}"><span class="nm">{logo_img(x, 32) if logos else ""}<span>{e(x["name"]["vi"])}</span></span>'
+                f'<span class="d" data-vi="{e(vi)}" data-en="{e(en)}">{e(vi)}</span>'
+                f'<span class="small muted" data-i18n="r_{x["region"].replace("-", "_")}">{e(REGION_VI.get(x["region"], x["region"]))}</span></a></li>')
+    return f'<ul class="plist">{out}</ul>'
 
 # Sự kiện mà mỗi tổ chức tổ chức, tham gia hoặc có diễn giả, giám khảo (để trang hồ sơ liên kết sang trang sự kiện)
 events_by_org = collections.defaultdict(list)
@@ -827,8 +855,7 @@ for a in actors:
 <div class="wrap crumbs"><a href="{SITE_ROOT}danh-ba/" data-i18n="nav_dir">Danh bạ</a> / <a href="{dir_link(type=a['type'])}" data-i18n="t_{a['type']}">{a['type']}</a></div>
 <div class="wrap actor">
 <article>
-<p>{type_tag(a["type"])}</p>
-{logo_img(a, 72, "lg alogo")}<h1 style="margin-top:8px">{e(name)}</h1>
+{logo_img(a, 64, "lg alogo") if a.get("logo") else ""}<h1>{e(name)}</h1>
 {f'<p class="muted" style="margin-top:6px">{e(a["name"]["en"])}</p>' if a["name"].get("en") else ""}
 {desc_html}{mail_button(aid) if a["type"] == "expert" else ""}{src_html}
 <dl class="facts">{facts_html}</dl>
@@ -970,7 +997,7 @@ def ind_table(inds):
 
 # ---------- biểu đồ SVG (dựng sẵn, không cần thư viện) ----------
 import math as _m
-SER_COL = ["var(--sea)", "var(--sun)", "#C2410C", "#6D28D9", "var(--ink-2)"]
+SER_COL = ["var(--sea)", "var(--sun)", "var(--ink)", "#A66A00", "var(--ink-2)"]
 def _fmt_usd(v):
     if v >= 1e9: return f"{v/1e9:.1f} tỷ".replace(".", ",")
     if v >= 1e6: return f"{v/1e6:.0f} tr" if v >= 1e7 else f"{v/1e6:.1f} tr".replace(".", ",")
@@ -1013,7 +1040,7 @@ def funding_chart(fund, deals, title=""):
     g = "".join(f'<line x1="{L}" x2="{W-R}" y1="{yv(t):.1f}" y2="{yv(t):.1f}" class="gl"/><text x="{L-8}" y="{yv(t)+4:.1f}" class="ax" text-anchor="end">{_fmt_usd(t)}</text>' for t in [top * i / nint for i in range(nint + 1)])
     for i, y in enumerate(ys):
         v = fund[y]; x = xs(i)
-        g += f'<rect x="{x-bw/2:.1f}" y="{yv(v):.1f}" width="{bw:.1f}" height="{max(0, H-B-yv(v)):.1f}" rx="3" fill="var(--sea)"><title>{y}: {_fmt_usd(v)} USD, {deals.get(y, 0)} thương vụ</title></rect>'
+        g += f'<rect x="{x-bw/2:.1f}" y="{yv(v):.1f}" width="{bw:.1f}" height="{max(0, H-B-yv(v)):.1f}" fill="var(--sea)"><title>{y}: {_fmt_usd(v)} USD, {deals.get(y, 0)} thương vụ</title></rect>'
         g += f'<text x="{x:.1f}" y="{yv(v)-6:.1f}" class="ax" text-anchor="middle">{deals.get(y, 0)}</text>'
         g += f'<text x="{x:.1f}" y="{H-12}" class="ax" text-anchor="middle">{y}</text>'
     return f'<figure class="chart"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(title)}">{g}</svg></figure>'
@@ -1044,8 +1071,8 @@ if BENCH:
 <nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a><a href="#thanh-pho" data-vi="Các thành phố" data-en="Cities">Các thành phố</a><a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a></nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{kp}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(co.get("insights"))}
-{('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền →</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
-<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, 8 nhận định, con đường hình thành unicorn →</span></a>
+{('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
+<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, 8 nhận định, con đường hình thành unicorn</span></a>
 {('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2025 (hạng trên 139)" data-en="GII 2025 pillars (rank of 139)">Bảy trụ cột GII 2025 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2025"]["pillars"])) if co.get("gii_2025") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
@@ -1108,7 +1135,7 @@ if BENCH:
             if not xs: continue
             tabs += (f'<button type="button" role="tab" class="dt{" on" if first else ""}" data-p="{gid}" aria-selected="{"true" if first else "false"}">'
                      f'<span data-vi="{e(gvi)}" data-en="{e(gen)}">{e(gvi)}</span><b>{len(xs)}</b></button>')
-            more = (f'<a class="btn ghost" href="{dir_link(type=",".join(types), region=",".join(regs))}" data-vi="Xem tất cả {len(xs)} trong danh bạ →" data-en="See all {len(xs)} in the directory →">Xem tất cả {len(xs)} trong danh bạ →</a>')
+            more = (f'<a class="btn ghost" href="{dir_link(type=",".join(types), region=",".join(regs))}" data-vi="Xem tất cả {len(xs)} trong danh bạ" data-en="See all {len(xs)} in the directory">Xem tất cả {len(xs)} trong danh bạ</a>')
             panes += (f'<div class="dpane" data-p="{gid}"{"" if first else " hidden"}><div class="dgrid">{"".join(dcard(a) for a in xs[:12])}</div>'
                       f'<p class="dmore">{more}</p></div>')
             first = False
@@ -1161,32 +1188,34 @@ NEEDS = [
     ("Tôi làm nghiên cứu, đào tạo, chính sách", "I work in research, education or policy", "Trường, viện, cơ quan nhà nước và văn bản chính sách.", "Universities, institutes, government and policy documents.", ["university", "government"], "university"),
 ]
 needs_html = "".join(
-    f'<a class="need" href="{dir_link(type=",".join(ts))}"><span class="nico">{icon_svg(ic, 26)}</span><span class="q" data-vi="{e(q)}" data-en="{e(qe)}">{e(q)}</span>'
-    f'<span class="a" data-vi="{e(d)}" data-en="{e(de)}">{e(d)}</span><span class="n">{n_of(ts)}</span></a>'
-    for q, qe, d, de, ts, ic in NEEDS)
+    f'<li><a href="{dir_link(type=",".join(ts))}"><b data-vi="{e(q)}" data-en="{e(qe)}">{e(q)}</b><span>{n_of(ts)}</span>'
+    f'<span class="d" data-vi="{e(d)}" data-en="{e(de)}">{e(d)}</span></a></li>'
+    for q, qe, d, de, ts, _ in NEEDS)
+_mx = max(counts.values())
+index_html = "".join(
+    f'<li><a href="{dir_link(type=t)}"><span data-i18n="t_{t}">{e(VIE_TYPE.get(t, t))}</span><span><i style="width:{max(1, round(100 * n / _mx))}%"></i></span><b>{n}</b></a></li>'
+    for t, n in counts.most_common())
 st_rank = {"open": 0, "upcoming": 1, "closed": 2}
 live = sorted([o for o in opps if opp_status(o) in ("open", "upcoming")], key=lambda o: (st_rank[opp_status(o)], o.get("deadline") or o.get("event_date") or ""))
 recent = sorted([o for o in opps if opp_status(o) == "closed"], key=opp_key_date, reverse=True)
 show = (live + recent)[:4]
 n_open = sum(1 for o in opps if opp_status(o) == "open")
-opp_title_vi = "Cơ hội đang mở" if live else "Cơ hội gần đây"
-opp_title_en = "Open opportunities" if live else "Recent opportunities"
 home_opps = "".join(opp_card(o, compact=True) for o in show)
-city_cards = f'<a class="city all" href="{SITE_ROOT}danh-ba/"><span class="cn" data-vi="Toàn quốc" data-en="All of Vietnam">Toàn quốc</span><span class="cm">{len(actors)} <span data-vi="tác nhân" data-en="actors">tác nhân</span></span><span class="cr" data-vi="Hạng thế giới #{BENCH.get("country", {}).get("global_rank", "–")}" data-en="Global rank #{BENCH.get("country", {}).get("global_rank", "–")}">Hạng thế giới #{BENCH.get("country", {}).get("global_rank", "–")}</span></a>'
+city_rows = ""
 for c in BENCH.get("cities", []):
     n = sum(1 for a in actors if a["region"] in CITY_REGIONS.get(c["id"], [c["id"]]))
     no = sum(1 for o in opps if o["_region"] in CITY_REGIONS.get(c["id"], [c["id"]]))
-    city_cards += (f'<a class="city" href="{SITE_ROOT}thanh-pho/{c["id"]}/"><span class="cn">{e(c["name"])}</span>'
-                   f'<span class="cm">{n} <span data-vi="tác nhân" data-en="actors">tác nhân</span> · {no} <span data-vi="cơ hội" data-en="opportunities">cơ hội</span></span>'
-                   f'<span class="cr" data-vi="Hạng thế giới #{c["global_rank"]}" data-en="Global rank #{c["global_rank"]}">Hạng thế giới #{c["global_rank"]}</span></a>')
+    city_rows += f'<tr><td><a href="{SITE_ROOT}thanh-pho/{c["id"]}/">{e(c["name"])}</a></td><td>{n}</td><td>{no}</td><td>{c["global_rank"]}</td></tr>'
+city_rows += (f'<tr><td><a href="{SITE_ROOT}danh-ba/" data-vi="Toàn quốc" data-en="All of Vietnam">Toàn quốc</a></td><td>{len(actors)}</td><td>{len(opps)}</td>'
+              f'<td>{BENCH.get("country", {}).get("global_rank", "–")}</td></tr>')
 feat = sorted([a for a in actors if a["type"] == "startup" and a.get("logo") and (a.get("description") or {}).get("vi") and a.get("status") != "inactive"],
               key=lambda a: (VER_ORDER.get(a["verification"]["level"], 9), a["name"]["vi"].lower()))[:12]
-feat_html = "".join(f'<a class="fs" href="{SITE_ROOT}{apath(a["id"])}">{logo_img(a, 44)}<span class="nm">{e(a["name"]["vi"])}</span><span class="muted small">{e(", ".join(s[1] for s in SECTORS if s[0] in a["sectors"][:1]))}</span></a>' for a in feat)
-po_html = "".join(f'<li><b>{e(x["document"])}</b><br><span class="muted">{e(x.get("summary"))}</span></li>' for x in policies[:4])
+feat_html = mini_cards(feat)
+po_html = "".join(f'<li><a href="{SITE_ROOT}chinh-sach/{x["id"].removeprefix("policy-")}/"><b>{e(x["document"])}</b><span>{e(x.get("summary"))}</span></a></li>' for x in policies[:4])
 verified = sum(1 for a in actors if a["verification"]["level"] != "unverified")
 home = f"""
-<section class="hero"><div class="wrap">
-<p class="eyebrow" data-vi="Ai đang làm gì cho khởi nghiệp Việt Nam?" data-en="Who is doing what for startups in Vietnam?">Ai đang làm gì cho khởi nghiệp Việt Nam?</p>
+<div class="wrap home-top">
+<section>
 <h1 data-vi="{BRAND}" data-en="Vietnam Startup &amp; Innovation Ecosystem Map">{BRAND}</h1>
 <p class="lead" data-vi="Danh bạ mở về startup, quỹ, vườn ươm, trường, cơ quan và cơ hội trong hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam, do cộng đồng cùng cập nhật." data-en="An open, community-maintained directory of startups, funds, incubators, universities, agencies and opportunities in Vietnam's innovation ecosystem.">Danh bạ mở về startup, quỹ, vườn ươm, trường, cơ quan và cơ hội trong hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam, do cộng đồng cùng cập nhật.</p>
 <form class="search" action="{SITE_ROOT}danh-ba/" role="search">
@@ -1194,26 +1223,28 @@ home = f"""
 <input id="hq" name="q" type="search" data-i18n-ph="search_ph2" placeholder="Tìm theo tên, lĩnh vực, mô tả…">
 <button class="btn primary" type="submit" data-i18n="search_btn">Tìm</button>
 </form>
-<div class="cities" role="list" aria-label="Chọn thành phố">{city_cards}</div>
-</div></section>
-<section class="band first"><div class="wrap">
-<div class="sec-h"><h2 data-vi="{opp_title_vi}" data-en="{opp_title_en}">{opp_title_vi}</h2><a href="{SITE_ROOT}co-hoi/" data-vi="Tất cả {len(opps)} cơ hội" data-en="All {len(opps)} opportunities">Tất cả {len(opps)} cơ hội</a></div>
+<p class="asof" data-vi="{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}." data-en="{len(actors)} profiles, {verified} checked against a source. Updated {fmt_date(TODAY)}.">{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}.</p>
+<h2 class="sr" data-vi="Bắt đầu từ việc bạn cần" data-en="Start from what you need">Bắt đầu từ việc bạn cần</h2><ul class="qa">{needs_html}</ul>
+</section>
+<section><h2 class="sr" data-vi="Số hồ sơ theo loại" data-en="Profiles by type">Số hồ sơ theo loại</h2><ul class="index">{index_html}</ul></section>
+</div>
+<section class="band"><div class="wrap home-2">
+<div><div class="sec-h"><h2 data-vi="Cơ hội" data-en="Opportunities">Cơ hội</h2><a href="{SITE_ROOT}co-hoi/" data-vi="Tất cả {len(opps)} cơ hội" data-en="All {len(opps)} opportunities">Tất cả {len(opps)} cơ hội</a></div>
 {"" if live else '<p class="muted small" data-vi="Chưa có chương trình nào đang nhận hồ sơ trong danh sách; dưới đây là các cơ hội vừa kết thúc. Biết một chương trình đang mở? Thêm vào để mọi người cùng thấy." data-en="No programme in the list is taking applications right now; below are recent ones. Know an open programme? Add it.">Chưa có chương trình nào đang nhận hồ sơ trong danh sách; dưới đây là các cơ hội vừa kết thúc.</p>'}
-<div class="opp-grid">{home_opps}</div>
+{home_opps}</div>
+<div><section><div class="sec-h"><h2 data-vi="Địa phương" data-en="Places">Địa phương</h2><a href="{SITE_ROOT}thanh-pho/" data-vi="So sánh các thành phố" data-en="Compare cities">So sánh các thành phố</a></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th data-vi="Hồ sơ" data-en="Profiles">Hồ sơ</th><th data-vi="Cơ hội" data-en="Opportunities">Cơ hội</th><th data-vi="Hạng thế giới" data-en="Global rank">Hạng thế giới</th></tr></thead><tbody>{city_rows}</tbody></table></div>
+<p class="small muted" style="margin-top:8px" data-vi="Hạng thế giới theo StartupBlink 2026." data-en="Global rank from StartupBlink 2026.">Hạng thế giới theo StartupBlink 2026.</p></section>
+<section><div class="sec-h"><h2 data-vi="Chính sách mới (Đà Nẵng)" data-en="New policies (Da Nang)">Chính sách mới (Đà Nẵng)</h2><a href="{SITE_ROOT}chinh-sach/" data-i18n="all_policies">Tất cả chính sách</a></div>
+<ul class="pol">{po_html}</ul></section></div>
 </div></section>
-<section class="needs"><div class="wrap">
-<h2 class="sr">Bắt đầu từ việc bạn cần</h2>
-{needs_html}
+<section class="band"><div class="wrap">
+<div class="sec-h"><h2 data-vi="Startup có hồ sơ đầy đủ" data-en="Startups with complete profiles">Startup có hồ sơ đầy đủ</h2><a href="{dir_link(type="startup")}" data-vi="Xem tất cả {n_of(["startup"])} startup" data-en="See all {n_of(["startup"])} startups">Xem tất cả {n_of(["startup"])} startup</a></div>
+{feat_html}
 </div></section>
-<section><div class="wrap" style="padding:48px 24px 8px">
-<div class="sec-h"><h2 data-vi="Startup có hồ sơ đầy đủ" data-en="Startups with complete profiles">Startup có hồ sơ đầy đủ</h2><a href="{dir_link(type="startup")}" data-vi="Xem tất cả startup" data-en="See all startups">Xem tất cả startup</a></div>
-<div class="fsgrid">{feat_html}</div>
-</div></section>
-<section class="band"><div class="wrap split">
-<div><h2 data-vi="Chính sách mới (Đà Nẵng)" data-en="New policies (Da Nang)">Chính sách mới (Đà Nẵng)</h2><ul class="list-plain">{po_html}</ul>
-<p style="margin-top:16px"><a href="{SITE_ROOT}chinh-sach/" data-i18n="all_policies">Tất cả chính sách</a></p></div>
-<div><h2 data-vi="Dữ liệu mở, tải về miễn phí" data-en="Open data, free to download">Dữ liệu mở, tải về miễn phí</h2>
-<p class="muted" style="margin-top:12px" data-vi="{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Lọc trong danh bạ rồi bấm Tải CSV để lấy đúng phần bạn cần; dữ liệu dùng giấy phép CC BY 4.0." data-en="{len(actors)} profiles, {verified} checked against a source. Filter the directory and press Download CSV to get exactly what you need; data is CC BY 4.0.">{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Lọc trong danh bạ rồi bấm Tải CSV để lấy đúng phần bạn cần; dữ liệu dùng giấy phép CC BY 4.0.</p>
+<section class="band"><div class="wrap open-data">
+<h2 data-vi="Dữ liệu mở, tải về miễn phí" data-en="Open data, free to download">Dữ liệu mở, tải về miễn phí</h2>
+<div><p data-vi="Lọc trong danh bạ rồi bấm Tải CSV để lấy đúng phần bạn cần. Dữ liệu dùng giấy phép CC BY 4.0." data-en="Filter the directory and press Download CSV to get exactly what you need. Data is CC BY 4.0.">Lọc trong danh bạ rồi bấm Tải CSV để lấy đúng phần bạn cần. Dữ liệu dùng giấy phép CC BY 4.0.</p>
 <p style="margin-top:16px"><a class="btn primary" href="{SITE_ROOT}danh-ba/" data-vi="Mở danh bạ" data-en="Open the directory">Mở danh bạ</a> <a class="btn ghost" href="https://github.com/{REPO}/issues/new?template=them-hoac-sua-ho-so.yml" data-i18n="add_missing">Thêm hồ sơ còn thiếu</a></p></div>
 </div></section>
 """
@@ -1284,10 +1315,12 @@ def landing(path, title, title_en, intro, intro_en, xs, dir_params, extra="", de
     rc = collections.Counter(x["region"] for x in xs)
     sc = collections.Counter(s for x in xs for s in (x.get("sectors") or ["_none"]))
     tc = collections.Counter(x["type"] for x in xs)
-    k = [kp("Hồ sơ", "Profiles", str(len(xs))),
-         kp("Có logo", "With logo", f'{sum(1 for x in xs if x.get("logo"))}'),
-         kp("Có mô tả", "With description", f'{sum(1 for x in xs if (x.get("description") or {}).get("vi"))}'),
-         kp("Đã xác minh", "Verified", f'{sum(1 for x in xs if x["verification"]["level"] != "unverified")}')]
+    nv = sum(1 for x in xs if x["verification"]["level"] != "unverified")
+    if nv == len(xs):
+        sum_vi, sum_en = f"{len(xs)} hồ sơ, tất cả đã đối chiếu nguồn.", f"{len(xs)} profiles, all checked against a source."
+    else:
+        sum_vi, sum_en = f"{len(xs)} hồ sơ, {nv} đã đối chiếu nguồn.", f"{len(xs)} profiles, {nv} checked against a source."
+    full = len(xs) <= 40   # ít hồ sơ: liệt kê hết kèm mô tả, khỏi phải bấm "Xem tất cả"
     top = rich_sorted(xs)[:24]
     dist = (f'<div class="cols2"><div><h3 data-vi="Theo địa phương" data-en="By place">Theo địa phương</h3>{dist_rows(rc, REG_L)}</div>'
             + (f'<div><h3 data-vi="Theo lĩnh vực" data-en="By sector">Theo lĩnh vực</h3>{dist_rows(sc, SEC_L)}</div>' if "sector" not in dir_params
@@ -1296,12 +1329,10 @@ def landing(path, title, title_en, intro, intro_en, xs, dir_params, extra="", de
 <div class="wrap page-head"><p class="crumb small">{extra and ""}</p>
 <h1 data-vi="{e(title)}" data-en="{e(title_en)}">{e(title)}</h1>
 <p class="lead" data-vi="{e(intro)}" data-en="{e(intro_en)}">{e(intro)}</p>
-<p style="margin-top:18px"><a class="btn primary" href="{dir_link(**dir_params)}" data-vi="Lọc và tải CSV trong danh bạ" data-en="Filter and download CSV in the directory">Lọc và tải CSV trong danh bạ</a>
-<a class="btn ghost" href="{dir_link(view="map", **dir_params)}" data-vi="Xem trên bản đồ" data-en="View on map">Xem trên bản đồ</a></p></div>
+<p class="summary"><span data-vi="{sum_vi}" data-en="{sum_en}">{sum_vi}</span> <a href="{dir_link(**dir_params)}" data-vi="Lọc và tải CSV" data-en="Filter and download CSV">Lọc và tải CSV</a>, <a href="{dir_link(view="map", **dir_params)}" data-vi="xem trên bản đồ" data-en="view on map">xem trên bản đồ</a>.</p></div>
 <div class="wrap" style="padding-bottom:72px">
-<section class="sec"><div class="kpis">{"".join(k)}</div></section>
-<section class="sec"><h2 data-vi="Hồ sơ nổi bật" data-en="Featured profiles">Hồ sơ nổi bật</h2>{mini_cards(top)}
-<p class="small" style="margin-top:12px"><a href="{dir_link(**dir_params)}" data-vi="Xem tất cả {len(xs)}" data-en="See all {len(xs)}">Xem tất cả {len(xs)}</a></p></section>
+{'<section>' + profile_list(sorted(xs, key=lambda x: _fold(x["name"]["vi"]))) + '</section>' if full else f"""<section class="sec"><h2 data-vi="Hồ sơ nhiều thông tin nhất" data-en="Most complete profiles">Hồ sơ nhiều thông tin nhất</h2>{mini_cards(top)}
+<p style="margin-top:14px"><a href="{dir_link(**dir_params)}" data-vi="Xem tất cả {len(xs)} hồ sơ" data-en="See all {len(xs)} profiles">Xem tất cả {len(xs)} hồ sơ</a></p></section>"""}
 <section class="sec"><h2 data-vi="Phân bố" data-en="Distribution">Phân bố</h2>{dist}</section>
 {extra}
 </div>"""
@@ -1553,14 +1584,13 @@ info_page("gioi-thieu/dong-gop/index.html", "Đóng góp", "Contribute", f"""
 
 
 # ================= SỰ KIỆN (kiểu Luma) =================
-EV_CAT = {"capital": ("Vốn, chính sách", "Capital, policy", "#0B6E69", "#E9A800"),
-          "web3": ("Web3, tài sản số", "Web3, digital assets", "#5B21B6", "#22D3EE"),
-          "ai": ("AI, công nghệ sâu", "AI, deep tech", "#1D4ED8", "#A78BFA"),
-          "deeptech": ("Công nghệ, sản xuất", "Technology, manufacturing", "#0F766E", "#F59E0B"),
-          "founders": ("Founder, thị trường", "Founders, markets", "#C2410C", "#FDE68A"),
-          "ecosystem": ("Hệ sinh thái", "Ecosystem", "#102A2C", "#34D399"),
-          "health": ("Sức khỏe, trường thọ", "Health, longevity", "#BE185D", "#FBCFE8")}
-EV_ICON = {"capital": "fund", "web3": "web3", "ai": "ai", "deeptech": "deeptech", "founders": "startup", "ecosystem": "community", "health": "health"}
+EV_CAT = {"capital": ("Vốn, chính sách", "Capital, policy"),
+          "web3": ("Web3, tài sản số", "Web3, digital assets"),
+          "ai": ("AI, công nghệ sâu", "AI, deep tech"),
+          "deeptech": ("Công nghệ, sản xuất", "Technology, manufacturing"),
+          "founders": ("Founder, thị trường", "Founders, markets"),
+          "ecosystem": ("Hệ sinh thái", "Ecosystem"),
+          "health": ("Sức khỏe, trường thọ", "Health, longevity")}
 WD = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
 events = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data", "*", "events.yaml"))):
@@ -1608,13 +1638,6 @@ for k, base in _latest.items():
     projected.append(pe)
 events += projected
 
-def ev_cover(ev, size=120, cls="ev-cover"):
-    vi, en, c1, c2 = EV_CAT.get(ev.get("category"), EV_CAT["ecosystem"])
-    label = ev["title"].split("–")[0].strip()
-    return (f'<div class="{cls}" style="background:linear-gradient(135deg,{c1},{c2})" aria-hidden="true">'
-            f'<span class="ev-ico">{icon_svg_any(EV_ICON.get(ev.get("category"), "community"), 26)}</span>'
-            f'<span class="ev-lab">{e(label)}</span></div>')
-
 def icon_svg_any(k, size=18):
     return f'<span class="jsico" data-ico="{k}" data-size="{size}"></span>'
 
@@ -1630,9 +1653,9 @@ def ev_card_projected(ev):
     return (f'<a class="ev-card proj" href="{SITE_ROOT}su-kien/{ev["id"]}/" data-reg="{ev["_region"]}" data-cat="{ev.get("category","")}">'
             f'<div class="ev-body"><p class="ev-time"><span class="ev-badge proj" data-vi="Dự kiến" data-en="Expected">Dự kiến</span>'
             f'<span data-vi="Tháng {ev["_start"].month}/{ev["_start"].year} · theo lịch {base["_start"].year}" data-en="{ev["_start"].month}/{ev["_start"].year} · based on {base["_start"].year}">Tháng {ev["_start"].month}/{ev["_start"].year} · theo lịch {base["_start"].year}</span></p><h3>{e(ev["title"])}</h3>'
-            f'<p class="ev-org">{icon_svg_any("community", 14)} <span data-vi="Tổ chức bởi" data-en="By">Tổ chức bởi</span> {e(ev.get("organizer",""))}</p>'
-            f'<p class="ev-loc">{icon_svg_any("pin", 14)} {e(ev.get("venue",""))}</p>'
-            f'<p class="ev-tags"><span class="stag">{e(vi)}</span><span class="ev-rep">{icon_svg_any("repeat", 13)} <span data-vi="Thường niên" data-en="Annual">Thường niên</span></span></p></div>{ev_cover(ev)}</a>')
+            f'<p class="ev-org"><span data-vi="Tổ chức bởi" data-en="By">Tổ chức bởi</span> {e(ev.get("organizer",""))}</p>'
+            f'<p class="ev-loc">{e(ev.get("venue",""))}</p>'
+            f'<p class="ev-tags"><span class="stag">{e(vi)}</span><span class="ev-rep"><span data-vi="Thường niên" data-en="Annual">Thường niên</span></span></p></div></a>')
 
 def ev_card(ev):
     vi = EV_CAT.get(ev.get("category"), EV_CAT["ecosystem"])[0]
@@ -1640,13 +1663,13 @@ def ev_card(ev):
         return ev_card_projected(ev)
     badge = {"live": '<span class="ev-badge live" data-vi="Đang diễn ra" data-en="Live">Đang diễn ra</span>',
              "upcoming": '<span class="ev-badge up" data-vi="Sắp tới" data-en="Upcoming">Sắp tới</span>'}.get(ev["_state"], "")
-    rep = (f'<span class="ev-rep">{icon_svg_any("repeat", 13)} <span data-vi="Thường niên" data-en="Annual">Thường niên</span>'
+    rep = (f'<span class="ev-rep"><span data-vi="Thường niên" data-en="Annual">Thường niên</span>'
            + (f' · <span data-vi="dự kiến {e(ev["_next"])}" data-en="next: {e(ev["_next_en"])}">dự kiến {e(ev["_next"])}</span>' if ev.get("_next") else "") + "</span>") if ev.get("recurrence") == "annual" else ""
     return (f'<a class="ev-card" href="{SITE_ROOT}su-kien/{ev["id"]}/" data-reg="{ev["_region"]}" data-cat="{ev.get("category","")}">'
             f'<div class="ev-body"><p class="ev-time">{badge}{e(ev_when(ev))}</p><h3>{e(ev["title"])}</h3>'
-            f'<p class="ev-org">{icon_svg_any("community", 14)} <span data-vi="Tổ chức bởi" data-en="By">Tổ chức bởi</span> {e(ev.get("organizer",""))}</p>'
-            f'<p class="ev-loc">{icon_svg_any("pin", 14)} {e(ev.get("venue",""))}</p>'
-            f'<p class="ev-tags"><span class="stag">{e(vi)}</span>{rep}</p></div>{ev_cover(ev)}</a>')
+            f'<p class="ev-org"><span data-vi="Tổ chức bởi" data-en="By">Tổ chức bởi</span> {e(ev.get("organizer",""))}</p>'
+            f'<p class="ev-loc">{e(ev.get("venue",""))}</p>'
+            f'<p class="ev-tags"><span class="stag">{e(vi)}</span>{rep}</p></div></a>')
 
 def ev_timeline(evs, newest_first=False):
     evs = sorted(evs, key=lambda x: x["_start"], reverse=newest_first)
@@ -1741,7 +1764,7 @@ for ev in events:
     body = f"""
 <div class="wrap crumbs"><a href="{SITE_ROOT}su-kien/" data-i18n="nav_events">Sự kiện</a> / {e(ev["title"])}</div>
 <div class="wrap ev-page">
-<aside class="ev-side">{ev_cover(ev, cls="ev-cover big")}
+<aside class="ev-side">
 <div class="box"><h2 class="small" data-vi="Đơn vị tổ chức" data-en="Hosted by">Đơn vị tổ chức</h2>
 {mini_cards(orgs) if orgs else f'<p>{e(ev.get("organizer",""))}</p>'}</div>
 <p class="small muted" style="margin-top:12px"><span data-vi="Nguồn" data-en="Source">Nguồn</span>: <a href="{e(ev.get("source",""))}" rel="noopener">{e(_re.sub(r"^https?://", "", ev.get("source","")).split("/")[0])}</a></p></aside>
@@ -1888,7 +1911,7 @@ bars = sorted(gc.items(), key=lambda x: -x[1])
 W, rowh = 760, 30
 mxv = max(v for _, v in bars) if bars else 1
 bar_svg = f'<figure class="chart"><svg viewBox="0 0 {W} {len(bars) * rowh + 10}" role="img" aria-label="Số bản đồ AI theo chủ đề">' + "".join(
-    f'<text x="0" y="{k * rowh + 20}" class="ax">{e(GROUP_VI.get(g, g))}</text><rect x="300" y="{k * rowh + 7}" width="{max(4, (W - 360) * v / mxv):.0f}" height="18" rx="4" fill="var(--sea)"/>'
+    f'<text x="0" y="{k * rowh + 20}" class="ax">{e(GROUP_VI.get(g, g))}</text><rect x="300" y="{k * rowh + 7}" width="{max(4, (W - 360) * v / mxv):.0f}" height="18" fill="var(--sea)"/>'
     f'<text x="{306 + (W - 360) * v / mxv:.0f}" y="{k * rowh + 21}" class="ax">{v}</text>' for k, (g, v) in enumerate(bars)) + "</svg></figure>"
 qs = sorted({_q(i["month"]) for i in MMI})
 TREND = ["agents", "physical", "security", "infra", "vertical"]
@@ -1952,7 +1975,7 @@ if os.path.exists(CLD_PATH):
               "Engineering & DevOps": "Kỹ thuật, DevOps", "Data & Analytics": "Dữ liệu, phân tích", "Sales & Revenue": "Bán hàng, doanh thu", "Customer Success & Support": "Chăm sóc, hỗ trợ khách hàng",
               "Legal, Risk & Compliance": "Pháp lý, rủi ro, tuân thủ", "Finance & Accounting": "Tài chính, kế toán", "Operations & Supply Chain": "Vận hành, chuỗi cung ứng",
               "IT & Security": "CNTT, bảo mật", "People Ops & Talent": "Nhân sự, tuyển dụng"}
-    CLS = {"AI-Native": ("AI gốc", "#0B6E69"), "AI-Embedded": ("AI tích hợp", "#C98A04"), "Hyperscaler": ("Hạ tầng đám mây lớn", "#6B4FA0")}
+    CLS = {"AI-Native": ("AI gốc", "#C8201C"), "AI-Embedded": ("AI tích hợp", "#1F4E8C"), "Hyperscaler": ("Hạ tầng đám mây lớn", "#6B6B68")}
     _tot = sum(r["payment_activity_share_pct"] for r in _rows)
     _cls_tot = collections.Counter()
     for r in _rows: _cls_tot[r["ai_classification"]] += r["payment_activity_share_pct"]
@@ -2038,7 +2061,7 @@ if os.path.exists(SOAI_PATH):
     def _num(v):
         if v >= 1000: return format(int(round(v)), ",").replace(",", ".")
         return (f"{v:.1f}" if v % 1 else f"{int(v)}").replace(".", ",") if v < 1000 else str(v)
-    COLS = {"us": "#0B6E69", "cn": "#C0392B", "a": "#2F6FB0", "b": "#C98A04", "c": "#0B6E69"}
+    COLS = {"us": "#1F4E8C", "cn": "#C8201C", "a": "#5B87B8", "b": "#A66A00", "c": "#1F4E8C"}
     def _hbar(items, unit="", log=False, w=640):
         rows = len(items); bh, gap, lw = 28, 10, 270
         H = rows * (bh + gap) + 6
@@ -2048,12 +2071,12 @@ if os.path.exists(SOAI_PATH):
         mx = max(f(v) for v in vals) or 1
         out = [f'<svg class="soai-ch" viewBox="0 0 {w} {H}" role="img">']
         for k, it in enumerate(items):
-            lab, v = it[0], it[1]; col = COLS.get(it[2], "#0B6E69") if len(it) > 2 else "#0B6E69"
+            lab, v = it[0], it[1]; col = COLS.get(it[2], "#1F4E8C") if len(it) > 2 else "#1F4E8C"
             y = k * (bh + gap) + 3; bw = max(4, (w - lw - 110) * f(v) / mx)
             _lg = _ailogo(lab)
             if _lg: out.append(f'<image href="{_lg}" x="{lw-31}" y="{y+2}" width="{bh-4}" height="{bh-4}"/>')
             out.append(f'<text x="{lw-(36 if _lg else 8)}" y="{y+bh*0.68:.1f}" text-anchor="end" class="soai-l">{e(lab)}</text>'
-                       f'<rect x="{lw}" y="{y}" width="{bw:.1f}" height="{bh}" rx="4" fill="{col}"/>'
+                       f'<rect x="{lw}" y="{y}" width="{bw:.1f}" height="{bh}" fill="{col}"/>'
                        f'<text x="{lw+bw+6:.1f}" y="{y+bh*0.68:.1f}" class="soai-v">{_num(v)}{(" " + e(unit)) if unit else ""}</text>')
         out.append("</svg>"); return "".join(out)
     def _pair(items, l1, l2, unit=""):
@@ -2118,7 +2141,7 @@ if os.path.exists(DR_PATH):
         t = f"{v:.{d}f}"
         if "." in t: t = t.rstrip("0").rstrip(".")
         return t.replace(".", ",")
-    RC = ["#0B6E69", "#C0392B", "#2F6FB0", "#C98A04", "#9AA5A8"]
+    RC = ["#1F4E8C", "#C8201C", "#7FA6D1", "#A66A00", "#9A9A97"]
     def _stack(cats, series, labels, unit="", w=760, h=300, total_label=True, colors=RC):
         n = len(cats); pad_l, pad_b, pad_t = 44, 26, 22; cw = (w - pad_l - 10) / n; bw = cw * 0.66
         tots = [sum(v) for v in series]; mx = max(tots) or 1
@@ -2166,7 +2189,7 @@ if os.path.exists(DR_PATH):
     ch4 = _stack([r[0] for r in rv], [[r[1], r[3]] for r in rv], ["OpenAI", "Anthropic"], "tỷ USD", colors=["#2F6FB0", "#C98A04"], total_label=False)
     mult = "".join(f'<tr><td>{e(r[0])}</td><td>{_f(r[1])} tỷ · {_f(r[2]/r[1],0)}×</td><td>{_f(r[3])} tỷ · {_f(r[4]/r[3],0)}×</td></tr>' for r in rv)
     mm = DR["model_makers"]
-    ch5 = _stack([m[0] for m in mm], [[m[1], m[2]] for m in mm], ["Đã có vốn", "Chưa ghi nhận vốn"], colors=["#0B6E69", "#9AA5A8"])
+    ch5 = _stack([m[0] for m in mm], [[m[1], m[2]] for m in mm], ["Đã có vốn", "Chưa ghi nhận vốn"], colors=["#1F4E8C", "#9A9A97"])
     us = DR["us_stack"]
     stack_rows = "".join(f'<tr><td>{e(r[0])}</td><td>{r[1]+r[2]}</td><td>{r[1]} / {r[2]}</td><td>{_f(r[5])} nghìn tỷ</td></tr>' for r in us)
     ch7 = _stack([n[0] for n in DR["nvidia_rounds"]], [[n[1]] for n in DR["nvidia_rounds"]], ["Số vòng gọi vốn NVIDIA tham gia"], colors=["#5FA544"])
@@ -2253,16 +2276,10 @@ write("ban-do-ai/index.html", page("Bản đồ thị trường AI Việt Nam", 
 # ---------- khối giới thiệu Bản đồ thị trường AI trên trang Lĩnh vực ----------
 _lv = os.path.join(OUT, "linh-vuc", "index.html")
 if os.path.exists(_lv):
-    _logos = [a for k in ("agents", "genai", "infra", "physical", "v-fintech", "v-health", "v-commerce", "data") for a in sorted(ai_companies.get(k, []), key=lambda a: -richness(a)) if a.get("logo")][:12]
-    _mos = "".join(f'<span class="aip-l"><img src="{SITE_ROOT}{a["logo"]}" alt="" loading="lazy"></span>' for a in _logos)
     _layers = sum(1 for k, *_ in AI_LAYERS if ai_companies.get(k))
-    promo = f"""<a class="ai-promo" href="{SITE_ROOT}ban-do-ai/">
-<div class="aip-text"><span class="aip-badge" data-vi="Mới" data-en="New">Mới</span>
-<h2 data-vi="Bản đồ thị trường AI Việt Nam" data-en="Vietnam AI market map">Bản đồ thị trường AI Việt Nam</h2>
-<p data-vi="Ai đang làm AI ở Việt Nam, ở tầng nào, và thế giới đang đổ tiền vào đâu." data-en="Who builds AI in Vietnam, at which layer, and where the world is investing.">Ai đang làm AI ở Việt Nam, ở tầng nào, và thế giới đang đổ tiền vào đâu.</p>
-<div class="aip-stats"><span><b>{n_ai}</b><i data-vi="doanh nghiệp AI" data-en="AI companies">doanh nghiệp AI</i></span><span><b>{_layers}</b><i data-vi="tầng công nghệ, ngành" data-en="layers and industries">tầng công nghệ, ngành</i></span><span><b>{len(MMI)}</b><i data-vi="bản đồ AI toàn cầu" data-en="global AI maps">bản đồ AI toàn cầu</i></span></div>
-<span class="aip-cta" data-vi="Khám phá bản đồ →" data-en="Explore the map →">Khám phá bản đồ →</span></div>
-<div class="aip-mosaic" aria-hidden="true">{_mos}</div></a>"""
+    promo = (f'<a class="mm-promo" href="{SITE_ROOT}ban-do-ai/"><b data-vi="Bản đồ thị trường AI Việt Nam" data-en="Vietnam AI market map">Bản đồ thị trường AI Việt Nam</b>'
+             f'<span data-vi="{n_ai} doanh nghiệp AI xếp theo {_layers} tầng công nghệ và ngành, đối chiếu với {len(MMI)} bản đồ AI trên thế giới." data-en="{n_ai} AI companies across {_layers} layers and industries, set against {len(MMI)} global AI maps.">'
+             f'{n_ai} doanh nghiệp AI xếp theo {_layers} tầng công nghệ và ngành, đối chiếu với {len(MMI)} bản đồ AI trên thế giới.</span></a>')
     _h = open(_lv, encoding="utf-8").read()
     open(_lv, "w", encoding="utf-8").write(_h.replace("<!--AI_PROMO-->", promo))
 
@@ -2281,7 +2298,7 @@ if os.path.exists(_vcp):
     ins = "".join(f'<li><span>{e(x["text"])}</span> {_src(x["src"])}</li>' for x in VC["insights"])
     steps = "".join(f'<li class="up-step"><span class="up-n">{k}</span><h3>{e(x["step"])}</h3><p>{e(x["text"])}</p>{_src(x["src"])}</li>' for k, x in enumerate(VC["unicorn_path"], 1))
     # ---- biểu đồ vẽ lại từ báo cáo ----
-    C1, C2 = "var(--sea)", "#E9A800"
+    C1, C2 = "var(--sea)", "var(--sun)"
     def _fmt(v, unit=""):
         if unit == "ty" and v >= 1000: return (f"{v/1000:.2f}".rstrip("0").rstrip(".") + " tỷ").replace(".", ",")
         if v >= 1000: return f"{v:,.0f}".replace(",", ".")
@@ -2297,7 +2314,7 @@ if os.path.exists(_vcp):
         g = ""
         for i, (lab, v) in enumerate(zip(L, B)):
             x = pl + slot * i + (slot - bw) / 2
-            g += f'<rect x="{x:.1f}" y="{y(v, mb):.1f}" width="{bw:.1f}" height="{(H - pb) - y(v, mb):.1f}" rx="3" fill="{C1}" opacity=".9"/>'
+            g += f'<rect x="{x:.1f}" y="{y(v, mb):.1f}" width="{bw:.1f}" height="{(H - pb) - y(v, mb):.1f}" fill="{C1}" opacity=".9"/>'
             g += f'<text x="{x + bw/2:.1f}" y="{H - pb + 16}" class="ax" text-anchor="middle">{e(lab)}</text>'
             if n <= 14: g += f'<text x="{x + bw/2:.1f}" y="{y(v, mb) - 5:.1f}" class="ax vb" text-anchor="middle">{e(_fmt(v, c.get("unit","")))}</text>'
         if Ln:
@@ -2312,7 +2329,7 @@ if os.path.exists(_vcp):
         g = ""
         for k, (lab, v) in enumerate(items):
             wv = (W - lw - 60) * v / m
-            g += f'<text x="0" y="{k*rh + 19}" class="ax">{e(lab if len(lab) < 40 else lab[:38] + "…")}</text><rect x="{lw}" y="{k*rh + 6}" width="{max(2, wv):.1f}" height="17" rx="3" fill="{C1}"/>'
+            g += f'<text x="0" y="{k*rh + 19}" class="ax">{e(lab if len(lab) < 40 else lab[:38] + "…")}</text><rect x="{lw}" y="{k*rh + 6}" width="{max(2, wv):.1f}" height="17" fill="{C1}"/>'
             g += f'<text x="{lw + wv + 6:.1f}" y="{k*rh + 19}" class="ax vb">{e(_fmt(v))}{"%" if c.get("pct") else ""}</text>'
         return f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(c["title"])}">{g}</svg>'
     def svg_pair(c):
@@ -2367,7 +2384,7 @@ if os.path.exists(_vcp):
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
 <p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
 <div class="wrap" style="padding-bottom:72px">
-<a class="mm-promo" style="margin-bottom:18px" href="{SITE_ROOT}ban-do-ai/#dau-tu-ai"><b>Bức tranh đầu tư AI toàn cầu 2026</b><span>519 tỷ USD vốn mạo hiểm vào AI, 76% vào Mỹ: định giá, doanh thu các phòng thí nghiệm, mua bán sáp nhập (Dealroom × Air Street) →</span></a>
+<a class="mm-promo" style="margin-bottom:18px" href="{SITE_ROOT}ban-do-ai/#dau-tu-ai"><b>Bức tranh đầu tư AI toàn cầu 2026</b><span>519 tỷ USD vốn mạo hiểm vào AI, 76% vào Mỹ: định giá, doanh thu các phòng thí nghiệm, mua bán sáp nhập (Dealroom × Air Street)</span></a>
 <nav class="onpage small"><a href="#viet-nam">Việt Nam</a><a href="#quoc-gia">Hệ sinh thái quốc gia</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
 <section id="viet-nam" class="sec"><h2>Việt Nam 2025</h2>{_grid(VC["vietnam"])}<h3 style="margin-top:26px">Chuỗi vốn VC → PE → IPO</h3>{pipe_html}{charts_for("viet-nam")}</section>
 {nat_html}
@@ -2613,7 +2630,7 @@ def helix_svg(pool, title, sub, absolute=False):
     for k_, nm in (("GU", "Nghiên cứu công"), ("GI", "Quỹ, vốn nhà nước"), ("UI", "Vườn ươm đại học"), ("GUI", "Trung tâm ĐMST, hỗ trợ")):
         colz = TH_COL["C"] if k_ == "GUI" else {"GU": "#6D28D9", "GI": "#C2410C", "UI": "#0E7490"}[k_]
         txt = f"{nm} · {counts_g.get(k_, 0)}"
-        out.append(f'<rect x="{lx}" y="972" width="14" height="14" rx="3" fill="{colz}"/><text x="{lx + 20}" y="984" font-size="13" font-weight="700" fill="{colz}">{e(txt)}</text>')
+        out.append(f'<rect x="{lx}" y="972" width="14" height="14" fill="{colz}"/><text x="{lx + 20}" y="984" font-size="13" font-weight="700" fill="{colz}">{e(txt)}</text>')
         lx += 40 + len(txt) * 7.6
     out.append(f'<text x="500" y="{H + 40}" text-anchor="middle" font-size="24" font-weight="800" fill="#102A2C">{e(title)}</text><text x="500" y="{H + 62}" text-anchor="middle" font-size="14" fill="#4A5F61">{e(sub)}</text></svg>')
     return "\n".join(out)
@@ -2670,7 +2687,7 @@ for _f in glob.glob(os.path.join(OUT, "thanh-pho", "*", "index.html")):
                 + (f'<h3 class="ev-sub">Sắp tới</h3>{ev_timeline(_up)}' if _up else "")
                 + (f'<h3 class="ev-sub">Gần đây</h3>{ev_timeline(_past, newest_first=True)}' if _past else "")
                 + f'<p class="small muted">{len(_all)} sự kiện của địa phương trên bản đồ.</p>'
-                f'<p class="small" style="margin-top:6px"><a class="btn ghost" href="{SITE_ROOT}su-kien/" data-vi="Xem tất cả sự kiện →" data-en="All events →">Xem tất cả sự kiện →</a></p></div>'
+                f'<p class="small" style="margin-top:6px"><a class="btn ghost" href="{SITE_ROOT}su-kien/" data-vi="Xem tất cả sự kiện" data-en="All events">Xem tất cả sự kiện</a></p></div>'
                 f'<aside class="ev-aside"><div class="evcal" id="evcal"></div><p class="small muted" style="margin-top:10px" data-vi="Chọn ngày có chấm để xem sự kiện." data-en="Pick a dotted day.">Chọn ngày có chấm để xem sự kiện.</p></aside></div>'
                 f'<script>document.addEventListener("DOMContentLoaded",function(){{EVCAL(document.getElementById("evcal"),{_days_for(_all)},"{TODAY}");}});</script>')
     open(_f, "w", encoding="utf-8").write(_h.replace(_m.group(0), _rep))
@@ -2829,7 +2846,7 @@ _rss = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="
         + "</channel></rss>\n")
 open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write(_rss)
 # manifest
-json.dump({"name": BRAND, "short_name": "Hệ sinh thái ĐMST", "start_url": "/", "display": "standalone", "background_color": "#F3F1EC", "theme_color": "#0B6E69", "lang": "vi",
+json.dump({"name": BRAND, "short_name": "Hệ sinh thái ĐMST", "start_url": "/", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#FFFFFF", "lang": "vi",
            "icons": [{"src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]},
           open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
 # agent discovery
