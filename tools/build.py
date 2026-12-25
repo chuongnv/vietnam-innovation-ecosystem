@@ -1531,7 +1531,7 @@ write("du-lieu/index.html", page("Dữ liệu", f"""
 
 # ---- giới thiệu ----
 def info_page(path, title, title_en, html_body, desc):
-    write(path, page(title, f'<div class="wrap page-head"><h1 data-vi="{e(title)}" data-en="{e(title_en)}">{e(title)}</h1></div><div class="wrap prose" style="padding-bottom:72px;max-width:820px">{html_body}</div>', "", desc=desc))
+    write(path, page(title, f'<div class="wrap page-head"><h1 data-vi="{e(title)}" data-en="{e(title_en)}">{e(title)}</h1></div><div class="wrap prose" style="padding-bottom:72px">{html_body}</div>', "", desc=desc))
 src_counts = collections.Counter(s.split(" (")[0] for a in actors for s in a["sources"])
 src_list = "".join(f"<li>{e(s)} <span class='muted small'>({n} hồ sơ)</span></li>" for s, n in src_counts.most_common(12))
 info_page("gioi-thieu/index.html", "Giới thiệu", "About", f"""
@@ -2085,7 +2085,7 @@ if os.path.exists(SOAI_PATH):
             rows.append((f"{lab} · {l1}", a, "a")); rows.append((f"{lab} · {l2}", b, "c"))
         return _hbar(rows, unit)
     def _share(items):
-        cols = ["#C98A04", "#2F6FB0", "#9AA5A8"]; x = 0; segs = []; leg = []
+        cols = ["#A66A00", "#1F4E8C", "#9A9A97"]; x = 0; segs = []; leg = []
         for k, (lab, v) in enumerate(items):
             segs.append(f'<rect x="{x:.1f}" y="0" width="{v*6.4:.1f}" height="34" fill="{cols[k%3]}"/>')
             if v > 8: segs.append(f'<text x="{x+8:.1f}" y="22" class="soai-in">{e(lab)} {_num(v)}%</text>')
@@ -2169,7 +2169,7 @@ if os.path.exists(DR_PATH):
             out.append(f'<line x1="{pad_l}" x2="{w-8}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="var(--line)"/><text x="{pad_l-6}" y="{Y(v)+4:.1f}" text-anchor="end" class="dr-ax">{lab}</text>')
         for yr in range(2021, 2027):
             out.append(f'<text x="{X(yr):.1f}" y="{h-8}" text-anchor="middle" class="dr-ax">{yr}</text>')
-        cols = {"OpenAI": "#2F6FB0", "Anthropic": "#C98A04"}
+        cols = {"OpenAI": "#1F4E8C", "Anthropic": "#A66A00"}
         for name, pts in hist.items():
             d = " ".join(f"{'M' if i == 0 else 'L'}{X(t):.1f},{Y(v):.1f}" for i, (t, v) in enumerate(pts))
             out.append(f'<path d="{d}" fill="none" stroke="{cols[name]}" stroke-width="3"/>')
@@ -2186,16 +2186,16 @@ if os.path.exists(DR_PATH):
     ch2 = _hbar([(f'{r[0]}{" (" + r[3] + ")" if r[3] else ""}', r[1], "b" if r[2] == "gen" else "a") for r in tr], "tỷ USD")
     ch3 = _logline(DR["valuations"]["history"])
     rv = DR["revenue"]
-    ch4 = _stack([r[0] for r in rv], [[r[1], r[3]] for r in rv], ["OpenAI", "Anthropic"], "tỷ USD", colors=["#2F6FB0", "#C98A04"], total_label=False)
+    ch4 = _stack([r[0] for r in rv], [[r[1], r[3]] for r in rv], ["OpenAI", "Anthropic"], "tỷ USD", colors=["#1F4E8C", "#A66A00"], total_label=False)
     mult = "".join(f'<tr><td>{e(r[0])}</td><td>{_f(r[1])} tỷ · {_f(r[2]/r[1],0)}×</td><td>{_f(r[3])} tỷ · {_f(r[4]/r[3],0)}×</td></tr>' for r in rv)
     mm = DR["model_makers"]
     ch5 = _stack([m[0] for m in mm], [[m[1], m[2]] for m in mm], ["Đã có vốn", "Chưa ghi nhận vốn"], colors=["#1F4E8C", "#9A9A97"])
     us = DR["us_stack"]
     stack_rows = "".join(f'<tr><td>{e(r[0])}</td><td>{r[1]+r[2]}</td><td>{r[1]} / {r[2]}</td><td>{_f(r[5])} nghìn tỷ</td></tr>' for r in us)
-    ch7 = _stack([n[0] for n in DR["nvidia_rounds"]], [[n[1]] for n in DR["nvidia_rounds"]], ["Số vòng gọi vốn NVIDIA tham gia"], colors=["#5FA544"])
+    ch7 = _stack([n[0] for n in DR["nvidia_rounds"]], [[n[1]] for n in DR["nvidia_rounds"]], ["Số vòng gọi vốn NVIDIA tham gia"], colors=["#1F4E8C"])
     acq = "".join(f'<li>{_ailogo_img(a[0], 18)}<b>{e(a[0])}</b> ({a[1]}): {_f(a[2]/1000) + " tỷ USD" if a[2] >= 1000 else _f(a[2]) + " triệu USD"}</li>' for a in DR["nvidia_acquisitions"])
     mn = DR["mna"]
-    ch8 = _stack([m[0] for m in mn], [[m[1]] for m in mn], ["Số thương vụ mua lại công ty AI có vốn mạo hiểm"], colors=["#6B4FA0"])
+    ch8 = _stack([m[0] for m in mn], [[m[1]] for m in mn], ["Số thương vụ mua lại công ty AI có vốn mạo hiểm"], colors=["#1F4E8C"])
     ch8b = _hbar([(m[0], m[2], "c") for m in mn], "tỷ USD")
     dr_html = f"""<section id="dau-tu-ai" class="sec"><h2 data-vi="Bức tranh đầu tư AI toàn cầu 2026" data-en="Global AI investment landscape 2026">Bức tranh đầu tư AI toàn cầu 2026</h2>
 <p>Số liệu vốn, định giá, mua bán của Dealroom.co cung cấp cho State of AI Report 2026 (Air Street Capital), tính đến {e(fmt_date(DR['data_through']))}. Biểu đồ do bản đồ này vẽ lại.</p>
@@ -2339,10 +2339,10 @@ if os.path.exists(_vcp):
         for k, (lab, a, b) in enumerate(items):
             y0 = k * rh + 4
             g += f'<text x="0" y="{y0 + 20}" class="ax">{e(lab)}</text>'
-            for j, (v, col) in enumerate(((a, "#9FB7B5"), (b, C1))):
+            for j, (v, col) in enumerate(((a, "#B5B5B2"), (b, C1))):
                 wv = (W - lw - 60) * v / m
                 g += f'<rect x="{lw}" y="{y0 + j*15}" width="{max(2, wv):.1f}" height="13" rx="2" fill="{col}"/><text x="{lw + wv + 5:.1f}" y="{y0 + j*15 + 11}" class="ax vb">{e(_fmt(v))}</text>'
-        leg = f'<span class="lg-i"><i style="background:#9FB7B5"></i>{e(c["names"][0])}</span><span class="lg-i"><i style="background:{C1}"></i>{e(c["names"][1])}</span>'
+        leg = f'<span class="lg-i"><i style="background:#B5B5B2"></i>{e(c["names"][0])}</span><span class="lg-i"><i style="background:{C1}"></i>{e(c["names"][1])}</span>'
         return f'<div class="legend">{leg}</div><svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(c["title"])}">{g}</svg>'
     def chart_fig(c, src=True):
         t = c["type"]
