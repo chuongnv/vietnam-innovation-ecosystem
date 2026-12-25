@@ -1,4 +1,4 @@
-/* Danh bạ: tìm kiếm tức thì, lọc bằng biểu tượng theo loại và lĩnh vực, bộ lọc phụ, thẻ có logo.
+/* Danh bạ: tìm kiếm tức thì, lọc theo loại và lĩnh vực, bộ lọc phụ, danh sách có logo và mô tả.
    Trạng thái lưu trên đường dẫn để chia sẻ. */
 (function () {
   var PER = 36, all = [], SECT = [], st, CUR = [];
@@ -26,21 +26,21 @@
   var $ = function (id) { return document.getElementById(id); };
   var norm = function (s) { return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase(); };
   var L = function (vi, en) { return VIE.lang() === "en" ? en : vi; };
-  function fresh() { return { q: "", type: [], sector: [], region: [], ver: [], status: [], has: [], sort: "rich", view: "cards", page: 1 }; }
+  function fresh() { return { q: "", type: [], sector: [], region: [], ver: [], status: [], has: [], sort: "rich", view: "list", page: 1 }; }
   st = fresh();
 
   function readURL() {
     var p = new URLSearchParams(location.search); st = fresh();
     st.q = p.get("q") || "";
     KEYS.forEach(function (k) { st[k] = (p.get(k) || "").split(",").filter(Boolean); });
-    st.sort = p.get("sort") || "rich"; st.view = p.get("view") || "cards"; st.page = +p.get("page") || 1;
+    st.sort = p.get("sort") || "rich"; st.view = p.get("view") || "list"; st.page = +p.get("page") || 1;
   }
   function writeURL() {
     var p = new URLSearchParams();
     if (st.q) p.set("q", st.q);
     KEYS.forEach(function (k) { if (st[k].length) p.set(k, st[k].join(",")); });
     if (st.sort !== "rich") p.set("sort", st.sort);
-    if (st.view !== "cards") p.set("view", st.view);
+    if (st.view !== "list") p.set("view", st.view);
     if (st.page > 1) p.set("page", st.page);
     var s = p.toString(); history.replaceState(null, "", location.pathname + (s ? "?" + s : ""));
   }
@@ -73,12 +73,12 @@
     s.setAttribute("aria-hidden", "true"); return s;
   }
   function sectLabel(k) { if (k === "other") return L("Khác", "Other"); var s = SECT.filter(function (x) { return x.id === k; })[0]; return s ? L(s.vi, s.en) : k; }
-  function chipRow(box, key, values, label, iconOf) {
+  function chipRow(box, key, values, label) {
     box.replaceChildren();
     var base = all.filter(function (a) { return matches(a, key); });
     var counts = {}; base.forEach(function (a) { val(a, key).forEach(function (v) { counts[v] = (counts[v] || 0) + 1; }); });
     var allBtn = VIE.el("button", "chip" + (st[key].length ? "" : " on")); allBtn.type = "button";
-    allBtn.innerHTML = ICON("all") + "<span>" + L("Tất cả", "All") + "</span><b>" + base.length + "</b>";
+    allBtn.innerHTML = "<span>" + L("Tất cả", "All") + "</span><b>" + base.length + "</b>";
     allBtn.setAttribute("aria-pressed", !st[key].length);
     allBtn.onclick = function () { st[key] = []; st.page = 1; render(); };
     box.append(allBtn);
@@ -86,7 +86,7 @@
       var n = counts[v] || 0; if (!n && st[key].indexOf(v) < 0) return;
       var on = st[key].indexOf(v) >= 0, b = VIE.el("button", "chip" + (on ? " on" : "")); b.type = "button";
       b.setAttribute("aria-pressed", on);
-      b.innerHTML = ICON(iconOf(v)) + "<span></span><b>" + n + "</b>"; b.querySelector("span").textContent = label(v);
+      b.innerHTML = "<span></span><b>" + n + "</b>"; b.querySelector("span").textContent = label(v);
       b.onclick = function () { st[key] = on ? st[key].filter(function (x) { return x !== v; }) : st[key].concat(v); st.page = 1; render(); };
       box.append(b);
     });
@@ -119,27 +119,28 @@
     var a = VIE.el("a", "dcard"); a.href = VIE.root + (x.url || ("to-chuc/" + x.id + "/"));
     var top = VIE.el("div", "dc-top"); top.append(logo(x, "dc-logo"));
     var tt = VIE.el("div", "dc-tt"); tt.append(VIE.el("span", "nm", VIE.name(x)));
-    var meta = VIE.el("span", "dc-meta"); meta.innerHTML = ICON(x.type, 14); meta.append(" " + VIE.typeLabel(x.type) + " · " + VIE.regionLabel(x.region));
+    var meta = VIE.el("span", "dc-meta"); meta.textContent = VIE.typeLabel(x.type) + ", " + VIE.regionLabel(x.region);
     tt.append(meta); top.append(tt); a.append(top);
     var d = x.description && (VIE.lang() === "en" && x.description.en || x.description.vi);
     if (d) a.append(VIE.el("p", "dc-desc", d.length > 140 ? d.slice(0, 137) + "…" : d));
     var foot = VIE.el("div", "dc-foot");
-    (x.sectors || []).slice(0, 2).forEach(function (s) { var t = VIE.el("span", "stag"); t.innerHTML = ICON(s, 13); t.append(" " + sectLabel(s)); foot.append(t); });
+    (x.sectors || []).slice(0, 2).forEach(function (s) { foot.append(VIE.el("span", "stag", sectLabel(s))); });
     if (x.status === "inactive") foot.append(VIE.el("span", "stag off", VIE.t("s_inactive")));
     var vb = VIE.el("span", "ver " + VIE.verClass(x.verification.level)), i = document.createElement("i"); vb.append(i, VIE.el("span", null, VIE.verLabel(x.verification.level))); foot.append(vb);
     a.append(foot); return a;
   }
   function row(x) {
     var li = document.createElement("li"), a = VIE.el("a", "drow"); a.href = VIE.root + (x.url || ("to-chuc/" + x.id + "/"));
-    a.append(logo(x, "dr-logo"), VIE.el("span", "nm", VIE.name(x)));
-    var t = VIE.el("span", "tag"); t.innerHTML = ICON(x.type, 13); t.append(" " + VIE.typeLabel(x.type)); a.append(t);
+    var nm = VIE.el("span", "nm", VIE.name(x)), d = x.description && (VIE.lang() === "en" && x.description.en || x.description.vi);
+    if (d) nm.append(VIE.el("span", "dr-d", d.length > 150 ? d.slice(0, 147) + "…" : d));
+    a.append(logo(x, "dr-logo"), nm, VIE.el("span", "tag", VIE.typeLabel(x.type)));
     a.append(VIE.el("span", "muted small dr-sec", (x.sectors || []).map(sectLabel).join(", ")), VIE.el("span", "muted small", VIE.regionLabel(x.region)));
     li.append(a); return li;
   }
   function render() {
     writeURL();
-    chipRow($("c-type"), "type", TYPES, VIE.typeLabel, function (v) { return v; });
-    chipRow($("c-sector"), "sector", SECT.map(function (s) { return s.id; }).concat("other"), sectLabel, function (v) { return v; });
+    chipRow($("c-type"), "type", TYPES, VIE.typeLabel);
+    chipRow($("c-sector"), "sector", SECT.map(function (s) { return s.id; }).concat("other"), sectLabel);
     checks("f-region", "region", REGIONS, VIE.regionLabel);
     checks("f-status", "status", STATUSES, function (x) { return VIE.t("s_" + x); });
     checks("f-ver", "ver", VERS, VIE.verLabel);

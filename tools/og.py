@@ -9,7 +9,7 @@ except Exception:  # Pillow chưa cài
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT_B = os.path.join(ROOT, "web", "fonts", "BeVietnamPro-Bold.ttf")
 FONT_R = os.path.join(ROOT, "web", "fonts", "BeVietnamPro-Regular.ttf")
-PAPER, INK, INK2, SEA, SUN = (241, 244, 242), (16, 42, 44), (74, 95, 97), (11, 110, 105), (233, 168, 0)
+PAPER, INK, INK2, RED = (255, 255, 255), (21, 21, 21), (92, 92, 90), (200, 32, 28)
 
 def _wrap(draw, text, font, width, max_lines):
     words, lines, cur = text.split(), [], ""
@@ -31,11 +31,11 @@ def make_card(img_path, name, subtitle, out_path, round_img=False, site="innovat
     W, H = 1200, 630
     im = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(im)
-    d.rectangle((0, H - 14, W, H), fill=SEA)
+    d.rectangle((0, 0, W, 14), fill=INK)
     # khung ảnh
     box = 300
     x0, y0 = 80, (H - box) // 2 - 10
-    d.rounded_rectangle((x0, y0, x0 + box, y0 + box), radius=box // 2 if round_img else 36, fill=(255, 255, 255), outline=(213, 222, 218), width=3)
+    d.rounded_rectangle((x0, y0, x0 + box, y0 + box), radius=box // 2 if round_img else 0, fill=(255, 255, 255), outline=(217, 217, 214), width=2)
     src = Image.open(img_path).convert("RGBA")
     if round_img:
         s = min(src.size); src = src.crop(((src.width - s) // 2, (src.height - s) // 2, (src.width - s) // 2 + s, (src.height - s) // 2 + s)).resize((box - 12, box - 12), Image.LANCZOS)
@@ -60,7 +60,7 @@ def make_card(img_path, name, subtitle, out_path, round_img=False, site="innovat
     for ln in lines:
         d.text((tx, y), ln, font=fb, fill=INK); y += 76
     d.text((tx, y + 12), subtitle, font=fs, fill=INK2)
-    d.text((80, 40), "Hệ sinh thái khởi nghiệp ĐMST Việt Nam", font=fm, fill=SEA)
+    d.text((80, 40), "Hệ sinh thái khởi nghiệp ĐMST Việt Nam", font=fm, fill=RED)
     d.text((W - 80 - d.textlength(site, font=fs), H - 70), site, font=fs, fill=INK2)
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     im.save(out_path, "JPEG", quality=84, optimize=True, progressive=True)
