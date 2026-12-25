@@ -1006,8 +1006,9 @@ def city_marks(c):
     def b(vi, en): return f'<span data-vi="{vi}" data-en="{en}">{vi}</span>'
     def share(k):
         if not c.get(k) or not co.get(k): return ""
-        p = round(100 * c[k] / co[k])
-        return b(f"{p}% cả nước", f"{p}% of Vietnam")
+        v = 100 * c[k] / co[k]
+        p = f"{v:.0f}" if v >= 10 else f"{v:.1f}".removesuffix(".0")
+        return b(f'{p.replace(".", ",")}% cả nước', f"{p}% of Vietnam")
     ry, fy = c.get("global_rank_by_year") or {}, c.get("funding_by_year_usd") or {}
     m = {"national": b(f'trong {co["cities_ranked"]} thành phố', f'of {co["cities_ranked"]} ranked cities'),
          "global": b(f"năm 2025: #{ry[2025]}", f"2025: #{ry[2025]}") if ry.get(2025) else "",
@@ -1017,8 +1018,14 @@ def city_marks(c):
         m["regional"] = b(f"năm 2025: #{prev}", f"2025: #{prev}")
     m["funding_2025"] = share("funding_2025_usd")
     if fy.get(2024) and fy.get(2025):
-        x = f"{fy[2025] / fy[2024]:.1f}"
-        m["funding_2025"] += ", " + b(f'bằng {x.replace(".", ",")} lần năm 2024', f"{x}x 2024")
+        q = fy[2025] / fy[2024]
+        x = f"{q:.1f}"
+        if q > 10:  # năm trước quá nhỏ, số lần gây hiểu nhầm nên ghi thẳng giá trị
+            m["funding_2025"] += ", " + b(f"năm 2024: {money(fy[2024])}", f"2024: ${fy[2024] / 1e6:.1f} million")
+        elif q < 1:
+            m["funding_2025"] += ", " + b(f"giảm {100 - 100 * q:.0f}% so với 2024", f"down {100 - 100 * q:.0f}% from 2024")
+        else:
+            m["funding_2025"] += ", " + b(f'bằng {x.replace(".", ",")} lần năm 2024', f"{x}x 2024")
     return m
 
 def sgen_section(active=None):
