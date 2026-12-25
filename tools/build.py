@@ -931,6 +931,10 @@ BENCH = {}
 _bp = os.path.join(ROOT, "data", "benchmarks", "startupblink-2026.yaml")
 if os.path.exists(_bp):
     BENCH = yaml.safe_load(open(_bp, encoding="utf-8"))
+SGEN = {}
+_sgp = os.path.join(ROOT, "data", "benchmarks", "startup-genome-2026.yaml")
+if os.path.exists(_sgp):
+    SGEN = yaml.safe_load(open(_sgp, encoding="utf-8"))
 CITY_REGIONS = {"ho-chi-minh": ["ho-chi-minh"], "ha-noi": ["ha-noi"], "da-nang": ["da-nang"], "hai-phong": ["hai-phong"]}
 
 def money(v):
@@ -986,6 +990,35 @@ def city_table(active=None):
             '<th data-vi="Hạng thế giới" data-en="Global rank">Hạng thế giới</th><th data-vi="Hạng Đông Nam Á" data-en="SEA rank">Hạng Đông Nam Á</th>'
             '<th data-vi="Điểm" data-en="Score">Điểm</th><th data-vi="Tỷ trọng QG" data-en="National share">Tỷ trọng QG</th>'
             '<th data-vi="Tác nhân trong danh bạ" data-en="Actors in this directory">Tác nhân trong danh bạ</th></tr></thead><tbody>' + rows + '</tbody></table></div>')
+
+def sgen_section(active=None):
+    """Bảng Startup Genome: các thành phố Đông Nam Á; active là mã thành phố đang xem (trang quốc gia để trống)."""
+    if not SGEN or (active and active not in SGEN["cities"]): return ""
+    fs, u = SGEN["factors"], SGEN["urls"]
+    LISTS = {"global": ("Top 40 toàn cầu", "Global Top 40"), "emerging": ("Top 100 mới nổi", "Emerging Top 100")}
+    def bi(vi, en, tag="span"): return f'<{tag} data-vi="{e(vi)}" data-en="{e(en)}">{e(vi)}</{tag}>'
+    rows = ""
+    for x in SGEN["southeast_asia"]:
+        name = f'<a href="{SITE_ROOT}thanh-pho/{x["id"]}/">{e(x["name"])}</a>' if x.get("id") else e(x["name"])
+        cur = ' class="cur"' if active and x.get("id") == active else ""
+        rows += (f'<tr{cur}><td>{name}</td><td>{bi(*LISTS[x["list"]])}</td><td>{e(x["rank"])}</td><td>{e(x["asia_rank"])}</td>'
+                 + "".join(f'<td>{(x.get("scores") or {}).get(f["id"], "–")}</td>' for f in fs) + "</tr>")
+    head = (bi("Thành phố", "City", "th") + bi("Bảng", "List", "th") + bi("Hạng", "Rank", "th") + bi("Hạng châu Á", "Asia rank", "th")
+            + "".join(bi(f["vi"], f["en"], "th") for f in fs))
+    w = "; ".join(f'{f["vi"]} {str(f["weight_emerging"]).replace(".", ",")}%' for f in fs)
+    w_en = "; ".join(f'{f["en"]} {f["weight_emerging"]}%' for f in fs)
+    nums = ""
+    for cid, c in SGEN["cities"].items():
+        if active and cid != active: continue
+        nm = next(x["name"] for x in SGEN["southeast_asia"] if x.get("id") == cid)
+        v, m = lambda k: f'{c[k] / 1e9:.0f}', lambda k: f'{c[k] / 1e6:.0f}'
+        nums += (f'<p>{bi(f"""{nm}, nửa cuối 2023 đến hết 2025: giá trị hệ sinh thái {v("ecosystem_value_usd")} tỷ USD (bình quân khu vực {v("ecosystem_value_regional_avg_usd")} tỷ, toàn cầu {v("ecosystem_value_global_avg_usd")} tỷ); vốn giai đoạn sớm {m("early_stage_funding_usd")} triệu USD (bình quân khu vực {m("early_stage_funding_regional_avg_usd")} triệu, toàn cầu {m("early_stage_funding_global_avg_usd")} triệu).""", f"""{nm}, H2 2023 to 2025: ecosystem value ${v("ecosystem_value_usd")}B (regional average ${v("ecosystem_value_regional_avg_usd")}B, global ${v("ecosystem_value_global_avg_usd")}B); early-stage funding ${m("early_stage_funding_usd")}M (regional average ${m("early_stage_funding_regional_avg_usd")}M, global ${m("early_stage_funding_global_avg_usd")}M).""")} '
+                 f'<a href="{e(c["url"])}" rel="noopener">Startup Genome</a></p>')
+    return (f'<section id="startup-genome" class="sec">{bi("Đông Nam Á theo Startup Genome 2026", "Southeast Asia in Startup Genome 2026", "h2")}{nums}'
+            f'<div class="tbl-wrap"><table class="tbl"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+            + bi(f"Điểm yếu tố từ 1 đến 10. Trọng số ở bảng mới nổi: {w}. Startup Genome công bố nhóm hạng thay cho hạng chính xác từ hạng 21. Điểm của Singapore không đưa vào vì thuộc bảng Top 40, có trọng số khác. Cách tính khác StartupBlink nên hai nguồn không so trực tiếp với nhau.",
+                 f"Factor scores run from 1 to 10. Weights in the emerging list: {w_en}. From rank 21 Startup Genome publishes bands, not exact ranks. Singapore's scores are left out because the Top 40 uses different weights. The method differs from StartupBlink's, so the two sources are not directly comparable.", "p").replace("<p ", '<p class="small muted" style="margin-top:8px" ', 1)
+            + f'<p class="small muted">{bi("Nguồn:", "Source:")} {e(SGEN["source"])} (<a href="{u["global"]}" rel="noopener">Top 40</a>, <a href="{u["emerging"]}" rel="noopener">Top 100</a>, <a href="{u["regional"]}" rel="noopener">{bi("châu Á", "Asia")}</a>, <a href="{u["methodology"]}" rel="noopener">{bi("phương pháp", "methodology")}</a>), {bi("truy cập", "accessed")} {fmt_date(SGEN["accessed"])}.</p></section>')
 
 def ind_table(inds):
     if not inds: return '<p class="muted">Chưa có dữ liệu.</p>'
@@ -1075,6 +1108,7 @@ if BENCH:
 <a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, 8 nhận định, con đường hình thành unicorn</span></a>
 {('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2025 (hạng trên 139)" data-en="GII 2025 pillars (rank of 139)">Bảy trụ cột GII 2025 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2025"]["pillars"])) if co.get("gii_2025") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
+{sgen_section()}
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
 <h3 data-vi="Hạng thế giới theo năm (càng cao càng tốt)" data-en="Global rank by year (higher is better)">Hạng thế giới theo năm (càng cao càng tốt)</h3>
 {rank_chart([("Việt Nam", co.get("global_rank_by_year") or {})], title="Hạng thế giới của Việt Nam")}
@@ -1171,7 +1205,8 @@ if BENCH:
 <section id="su-kien" class="sec"><h2 data-vi="Sự kiện" data-en="Events">Sự kiện</h2>{city_events_html(regs)}</section>
 <section id="co-hoi" class="sec"><h2 data-vi="Cơ hội" data-en="Opportunities">Cơ hội</h2><div class="opp-list">{opp_html}</div>
 <p class="small" style="margin-top:12px"><a href="{SITE_ROOT}co-hoi/" data-vi="Tất cả cơ hội" data-en="All opportunities">Tất cả cơ hội</a></p></section>
-<section id="xep-hang" class="sec"><h2 data-vi="So với các thành phố khác" data-en="Compared with other cities">So với các thành phố khác</h2>{city_table(c["id"])}
+<section id="xep-hang" class="sec"><h2 data-vi="So với các thành phố khác" data-en="Compared with other cities">So với các thành phố khác</h2>{city_table(c["id"])}</section>
+{sgen_section(c["id"])}
 </div>"""
         body += """<script>document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("citymap");VIEMAP.render(el,el.dataset.ids.split(","),document.getElementById("citymapnote"));});</script>"""
         write(f"thanh-pho/{c['id']}/index.html", page(f"Khởi nghiệp {c['name']}", body, "cities", scripts=["map.js", "evcal.js"], head=LEAF,
@@ -1563,6 +1598,7 @@ info_page("gioi-thieu/phuong-phap/index.html", "Phương pháp", "Methodology", 
 <p>Chỉ ghi các hoạt động có thể dẫn tới vốn, khách hàng hoặc hợp đồng: kêu gọi hồ sơ, cuộc thi, demo day, kết nối nhà đầu tư, kết nối khách hàng, ươm tạo, thử nghiệm. Đường dẫn đăng ký phải là trang của đơn vị tổ chức. Trạng thái (đang mở, sắp diễn ra, đã kết thúc) tính tự động theo ngày.</p>
 <h2>Số liệu xếp hạng thành phố</h2>
 <p>Lấy từ trang công khai của StartupBlink Global Startup Ecosystem Index 2026, ghi nguồn và ngày truy cập; không dùng dữ liệu thuộc gói trả phí.</p>
+<p>Bảng Đông Nam Á lấy từ trang công khai của Startup Genome, Global Startup Ecosystem Report 2026. Hai tổ chức dùng cách tính khác nhau nên trang để hai bảng riêng và không gộp hạng.</p>
 <h2>Trùng lặp</h2>
 <p>Kiểm tra tự động so tên gần đúng (kể cả viết tắt) và chặn hồ sơ trùng. Tên cũ, tên pháp lý giữ trong <code>alt_names</code> để tìm được.</p>
 """, "Phương pháp của bản đồ hệ sinh thái khởi nghiệp Việt Nam: mức xác minh, nguồn dữ liệu, thông tin cá nhân, lĩnh vực, cơ hội và kiểm tra trùng lặp.")
@@ -2784,7 +2820,7 @@ _full.append("\n## Sự kiện sắp tới\n" + "".join(f"- {fmt_date(x['start']
 # ---------- tài liệu cho trợ lý AI, công cụ, con người ----------
 _desc_pages = [
  ("Danh bạ", "danh-ba/", f"Tìm kiếm tức thì {len(actors)} hồ sơ; lọc theo loại tổ chức, 13 lĩnh vực, địa phương và mức xác minh; xem dạng thẻ, danh sách hoặc bản đồ; tải CSV đúng phần đã lọc."),
- ("Địa phương", "thanh-pho/", "Tổng quan Việt Nam và từng thành phố: xếp hạng StartupBlink, Chỉ số Đổi mới sáng tạo toàn cầu, vốn đầu tư theo năm, mục Tình hình theo chủ đề có ghi nguồn, danh bạ theo nhóm, sự kiện và cơ hội."),
+ ("Địa phương", "thanh-pho/", "Tổng quan Việt Nam và từng thành phố: xếp hạng StartupBlink và Startup Genome, Chỉ số Đổi mới sáng tạo toàn cầu, vốn đầu tư theo năm, mục Tình hình theo chủ đề có ghi nguồn, danh bạ theo nhóm, sự kiện và cơ hội."),
  ("Lĩnh vực", "linh-vuc/", "13 lĩnh vực (AI, fintech, Web3, thương mại, nông nghiệp và thực phẩm, y tế, giáo dục, du lịch, khí hậu, công nghệ sâu, di chuyển, marketing, bất động sản) với số tổ chức và hồ sơ tiêu biểu."),
  ("Bản đồ thị trường AI Việt Nam", "ban-do-ai/", "Doanh nghiệp AI xếp theo tầng công nghệ và ngành ứng dụng, đặt cạnh xu hướng từ 618 bản đồ thị trường AI toàn cầu, kèm thư viện tra cứu."),
  ("Sự kiện", "su-kien/", "Sự kiện khởi nghiệp, đổi mới sáng tạo sắp tới, đang diễn ra và thường niên tại Đà Nẵng, TP.HCM, Hà Nội; lịch tháng; tệp lịch .ics cho từng sự kiện."),

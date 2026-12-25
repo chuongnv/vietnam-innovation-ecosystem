@@ -275,7 +275,7 @@ data/
     events.yaml            # sự kiện
     opportunities.yaml     # cơ hội: kêu gọi hồ sơ, cuộc thi, demo day, kết nối đầu tư
   da-nang/policies.yaml    # văn bản chính sách và kết quả thực hiện
-  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, GII, báo cáo vốn, Sách trắng SIB)
+  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, Startup Genome, GII, báo cáo vốn, Sách trắng SIB)
   site.yaml                # nhận diện của trang: mô tả, hồ sơ của dự án trên các nền tảng
   LICENSE.md
 logos/                     # logo tổ chức (nhãn hiệu của chủ sở hữu, không thuộc CC BY)
@@ -302,7 +302,7 @@ Chi tiết từng trường: [docs/data-model.md](docs/data-model.md). Nhật k�
 - NSSC (mạng lưới đối tác), VNEI (95 thành viên), VUSTA và VIFOTEC
 - Sách trắng Doanh nghiệp tạo tác động xã hội Việt Nam 2023 (AED – UNDP), thông cáo UNDP Việt Nam, danh sách doanh nghiệp xã hội được CSIP hỗ trợ
 - indanang.vn (sự kiện, DAVAS, case study), YBA Đà Nẵng, TechFest, thuvienphapluat.vn, Báo ảnh Việt Nam/TTXVN
-- StartupBlink Global Startup Ecosystem Index 2026, WIPO GII 2025, báo cáo VPCA, TVS, DealStreetAsia, Endeavor; Awesome AI Market Maps (MIT)
+- StartupBlink Global Startup Ecosystem Index 2026, Startup Genome Global Startup Ecosystem Report 2026, WIPO GII 2025, báo cáo VPCA, TVS, DealStreetAsia, Endeavor; Awesome AI Market Maps (MIT)
 - Website chính thức của từng tổ chức; logo từ website chính thức, Wikimedia Commons, thư viện logo haitrieu.com
 
 Mỗi hồ sơ ghi nguồn riêng trong trường `sources`.
@@ -349,7 +349,7 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [GOVERNANCE.md](GOVERNANCE.md).
 
 - **Mã nguồn:** [MIT](LICENSE).
 - **Dữ liệu:** [CC BY 4.0](data/LICENSE.md). Khi dùng, ghi: *Dữ liệu: Bản đồ hệ sinh thái khởi nghiệp ĐMST Việt Nam và những người đóng góp, CC BY 4.0.*
-- **Không thuộc CC BY:** logo (`logos/`), ảnh chuyên gia (`photos/`), phần giới thiệu nguyên văn (`description_source`), số liệu trích từ StartupBlink. Phông Libre Franklin (trang) và Be Vietnam Pro (ảnh chia sẻ) theo giấy phép OFL.
+- **Không thuộc CC BY:** logo (`logos/`), ảnh chuyên gia (`photos/`), phần giới thiệu nguyên văn (`description_source`), số liệu trích từ StartupBlink và Startup Genome. Phông Libre Franklin (trang) và Be Vietnam Pro (ảnh chia sẻ) theo giấy phép OFL.
 
 ---
 
