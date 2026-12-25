@@ -1,0 +1,28 @@
+id: journal-eai-endorsed-transactions-on-industrial-networks-and-intelligent-systems
+name:
+  vi: "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems"
+alt_names:
+- "EAI INIS"
+- "eISSN 2410-0218"
+type: journal
+categories:
+- Tạp chí khoa học
+- Mạng công nghiệp, hệ thống thông minh
+- Scopus
+sectors:
+- ai
+- deeptech
+status: active
+website: https://publications.eai.eu/index.php/inis
+description:
+  vi: "Tạp chí về mạng và hệ thống, gồm hệ thống thực - ảo và mạng không dây, do European Alliance for Innovation (EAI) xuất bản; Đại học Duy Tân cùng Passage to ASEAN đồng tổ chức, quản lý. Vào Scopus từ 2022, ra 4 số mỗi năm, truy cập mở."
+  en: "Journal on networks and systems, including cyber-physical systems and wireless networks, published by the European Alliance for Innovation and co-organised and managed by Duy Tan University and Passage to ASEAN. In Scopus since 2022, quarterly, open access."
+region: da-nang
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "EAI INIS – About the Journal"
+- "Thanh Niên – Các tạp chí của ĐH Duy Tân (5/2026)"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://publications.eai.eu/index.php/inis

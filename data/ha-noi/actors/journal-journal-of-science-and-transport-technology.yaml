@@ -1,0 +1,29 @@
+id: journal-journal-of-science-and-transport-technology
+name:
+  vi: "Journal of Science and Transport Technology"
+alt_names:
+- "JSTT"
+- "Journal of Science and Technology in Transport"
+- "ISSN 2734-9950"
+type: journal
+categories:
+- Tạp chí khoa học
+- Giao thông vận tải, xây dựng
+- Scopus
+sectors:
+- mobility
+- property
+founded: 2021
+status: active
+website: https://jstt.vn/
+description:
+  vi: "Tạp chí của Trường Đại học Công nghệ Giao thông vận tải, ra mắt tháng 6/2021, về kỹ thuật xây dựng, cơ học ứng dụng, công nghệ giao thông, vật liệu và kết cấu. Vào Scopus đầu năm 2025."
+  en: "Journal of the University of Transport Technology, launched in June 2021, on construction engineering, applied mechanics, transport technology, materials and structures. In Scopus since early 2025."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "UTT – JSTT vào Scopus"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://utt.edu.vn/en/utt/news-and-events/utts-journal-of-science-and-technology-in-transport-jstt-officially-indexed-in-scopus-a16699.html
