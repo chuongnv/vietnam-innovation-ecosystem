@@ -1,0 +1,30 @@
+id: journal-journal-of-science-advanced-materials-and-devices
+name:
+  vi: "Journal of Science: Advanced Materials and Devices"
+alt_names:
+- "JSAMD"
+- "ISSN 2468-2284"
+- "eISSN 2468-2179"
+type: journal
+categories:
+- Tạp chí khoa học
+- Vật liệu tiên tiến và linh kiện
+- Scopus
+- Web of Science (SCIE)
+sectors:
+- deeptech
+founded: 2016
+status: active
+website: https://www.sciencedirect.com/journal/journal-of-science-advanced-materials-and-devices
+description:
+  vi: "Tạp chí về vật liệu tiên tiến và linh kiện của Đại học Quốc gia Hà Nội, hợp tác xuất bản với Elsevier, số đầu ra tháng 3/2016. Vào ESCI năm 2017 và được chọn vào SCIE tháng 12/2019. Truy cập mở."
+  en: "Vietnam National University, Hanoi journal on advanced materials and devices, published with Elsevier since March 2016. In ESCI from 2017 and selected for SCIE in December 2019. Open access."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "ĐHQG Hà Nội – tin về JSAMD"
+- "DOAJ"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://en.vnu.edu.vn/a-vietnamese-journal-of-science-featured-in-the-list-of-q1-journals-for-the-first-time-post35191.html

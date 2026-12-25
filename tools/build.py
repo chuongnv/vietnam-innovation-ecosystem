@@ -28,7 +28,7 @@ def fmt_date(s):
     return f"{s[8:10]}/{s[5:7]}/{s[:4]}" if len(s) >= 10 and s[4] == "-" else s
 
 TYPES = ["startup", "fund", "incubator", "accelerator", "space", "support_org", "university",
-         "government", "company", "international", "community", "media", "creator", "expert", "research"]
+         "government", "company", "international", "community", "media", "creator", "expert", "research", "journal"]
 VER_ORDER = {"partner_verified": 0, "org_confirmed": 1, "source_checked": 2, "unverified": 3}
 VER_CLASS = {"unverified": "l0", "source_checked": "l1", "org_confirmed": "l2", "partner_verified": "l3"}
 
@@ -320,7 +320,7 @@ def mail_button(aid):
             f'data-vi="Gửi email" data-en="Send email">Gửi email</button></p>')
 
 PREFIXES = ("startup-", "company-", "fund-", "incubator-", "accelerator-", "space-", "support-org-", "university-", "government-",
-            "international-", "community-", "media-", "creator-", "expert-", "research-")
+            "international-", "community-", "media-", "creator-", "expert-", "research-", "journal-")
 def _base_slug(i):
     for pfx in PREFIXES:
         if i.startswith(pfx): return i[len(pfx):]
@@ -475,7 +475,7 @@ dir_body = f"""
 write("danh-ba/index.html", page("Danh bạ", dir_body, "dir", scripts=["map.js", "directory.js"], head=LEAF, desc=f"Danh bạ {len(actors)} startup, quỹ đầu tư, vườn ươm, trường, cơ quan trong hệ sinh thái khởi nghiệp Việt Nam. Lọc theo loại, lĩnh vực, địa phương; xem bản đồ; tải CSV miễn phí."))
 
 # ---------- trang từng tác nhân ----------
-VIE_TYPE = {"research": "Viện, tổ chức KH&CN", "expert": "Chuyên gia", "startup": "Startup", "fund": "Quỹ đầu tư", "incubator": "Vườn ươm", "accelerator": "Chương trình tăng tốc", "space": "Không gian đổi mới sáng tạo", "support_org": "Tổ chức hỗ trợ khởi nghiệp", "university": "Trường, viện", "government": "Cơ quan nhà nước", "company": "Doanh nghiệp", "international": "Đối tác quốc tế", "community": "Cộng đồng", "media": "Truyền thông", "creator": "Dự án sáng tạo"}
+VIE_TYPE = {"journal": "Tạp chí khoa học", "research": "Viện, tổ chức KH&CN", "expert": "Chuyên gia", "startup": "Startup", "fund": "Quỹ đầu tư", "incubator": "Vườn ươm", "accelerator": "Chương trình tăng tốc", "space": "Không gian đổi mới sáng tạo", "support_org": "Tổ chức hỗ trợ khởi nghiệp", "university": "Trường, viện", "government": "Cơ quan nhà nước", "company": "Doanh nghiệp", "international": "Đối tác quốc tế", "community": "Cộng đồng", "media": "Truyền thông", "creator": "Dự án sáng tạo"}
 # Vùng: 4 thành phố có trang riêng, rồi các tỉnh, thành còn lại trong 34 đơn vị hành chính cấp tỉnh
 # (Nghị quyết 202/2025/QH15), sau cùng là viet-nam (chưa rõ tỉnh hoặc cấp quốc gia) và quoc-te. Thứ tự này là thứ tự bảng thống kê.
 REGION_VI = {"da-nang": "Đà Nẵng", "ho-chi-minh": "TP. Hồ Chí Minh", "ha-noi": "Hà Nội",
@@ -802,7 +802,7 @@ for a in actors:
         rv = REGION_VI.get(a["region"], a["region"])
         sim_html += (f'<div class="section"><h2 data-vi="Cùng địa phương: {e(rv)}" data-en="Same area: {e(rv)}">Cùng địa phương: {e(rv)}</h2>'
                      f'{mini_cards(xs)}<p class="small" style="margin-top:10px"><a href="{dir_link(type=a["type"], region=a["region"])}" data-vi="Xem tất cả" data-en="See all">Xem tất cả</a></p></div>')
-    ld = {"@context": "https://schema.org", "@type": "Person" if a["type"] == "expert" else "EducationalOrganization" if a["type"] == "university" else "GovernmentOrganization" if a["type"] == "government" else "Organization",
+    ld = {"@context": "https://schema.org", "@type": "Person" if a["type"] == "expert" else "Periodical" if a["type"] == "journal" else "EducationalOrganization" if a["type"] == "university" else "GovernmentOrganization" if a["type"] == "government" else "Organization",
           "name": name, "url": f"{SITE_URL}/{apath(aid)}"}
     if (a.get("description") or {}).get("vi"): ld["description"] = a["description"]["vi"]
     if a.get("logo"): ld["logo"] = f"{SITE_URL}/{a['logo']}"
@@ -1317,6 +1317,7 @@ TYPE_PAGES = [
     ("doanh-nghiep", ["company"], "Doanh nghiệp", "Companies", "Doanh nghiệp công nghệ, doanh nghiệp lớn và đối tác thương mại làm việc với startup.", "Technology firms, corporates and commercial partners working with startups."),
     ("doi-tac-quoc-te", ["international"], "Đối tác quốc tế", "International partners", "Tổ chức quốc tế, cơ quan phát triển và đối tác nước ngoài hoạt động trong hệ sinh thái Việt Nam.", "International organisations, development agencies and foreign partners active in Vietnam."),
     ("vien-to-chuc-khcn", ["research"], "Viện, tổ chức khoa học và công nghệ", "Research institutes and S&T organisations", "Viện nghiên cứu, trung tâm nghiên cứu và tổ chức khoa học và công nghệ đã đăng ký hoạt động, theo dữ liệu mở của các thành phố.", "Research institutes, research centres and registered S&T organisations, from city open data."),
+    ("tap-chi-khoa-hoc", ["journal"], "Tạp chí khoa học", "Scientific journals", "Tạp chí khoa học của viện, trường Việt Nam được chỉ mục trong Scopus hoặc Web of Science.", "Journals run by Vietnamese institutes and universities and indexed in Scopus or Web of Science."),
     ("chuyen-gia", ["expert"], "Chuyên gia, nhà đầu tư cá nhân", "Experts and angel investors", "Chuyên gia tư vấn và nhà đầu tư cá nhân đã tự đăng ký hồ sơ trên nền tảng của chính quyền (HOIP).", "Advisers and angel investors self-registered on the city government platform (HOIP)."),
     ("du-an-sang-tao", ["creator"], "Dự án sáng tạo", "Creative projects", "Dự án sáng tạo cộng đồng, chủ yếu từ chương trình Bản lĩnh xứ Quảng.", "Community creative projects, mostly from the Ban linh xu Quang programme."),
 ]

@@ -1,0 +1,30 @@
+id: journal-vietnam-journal-of-earth-sciences
+name:
+  vi: "Vietnam Journal of Earth Sciences"
+alt_names:
+- "VJES"
+- "ISSN 0866-7187"
+- "eISSN 2815-5890"
+type: journal
+categories:
+- Tạp chí khoa học
+- Khoa học Trái Đất
+- Scopus
+- Web of Science (ESCI)
+sectors:
+- climate
+status: active
+website: https://vjs.ac.vn/jse
+address: 18 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội
+description:
+  vi: "Tạp chí khoa học Trái Đất và môi trường của Viện Hàn lâm KH&CN Việt Nam, tập trung vào châu Á – Thái Bình Dương: địa chất, địa vật lý, thủy văn, khí tượng, GIS, viễn thám. Ra 4 số mỗi năm, truy cập mở, không thu phí tác giả."
+  en: "VAST journal of earth and environmental sciences focused on Asia-Pacific: geology, geophysics, hydrology, meteorology, GIS and remote sensing. Four issues a year, open access, no author charges."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Vietnam Journal of Earth Sciences – Indexing"
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://vjst.vast.vn/jse/indexing

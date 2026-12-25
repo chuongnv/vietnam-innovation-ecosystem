@@ -9,7 +9,7 @@ Quy tắc chính xác nằm trong [`schema/actor.schema.json`](../schema/actor.s
 | `id` | có | Mã cố định, không đổi khi tổ chức đổi tên. Trùng tên tệp. |
 | `name.vi`, `name.en` | `vi` | Tên tiếng Việt, tên tiếng Anh nếu có |
 | `alt_names` | | Tên khác, tên cũ, cách viết khác; dùng để phát hiện trùng |
-| `type` | có | `startup`, `creator`, `company`, `fund`, `incubator`, `accelerator`, `space`, `university`, `government`, `support_org`, `international`, `community`, `media` |
+| `type` | có | `startup`, `creator`, `company`, `fund`, `incubator`, `accelerator`, `space`, `university`, `government`, `support_org`, `international`, `community`, `media`, `expert`, `research`, `journal` |
 | `categories` | | Lĩnh vực hoặc phân loại chi tiết |
 | `stage` | | Giai đoạn startup: `idea` … `mature` |
 | `founded` | | Năm thành lập |
@@ -86,6 +86,10 @@ Mỗi sự kiện: `id`, `title`, `start`, `end` (YYYY-MM-DD), `venue`, `categor
 ## Chuyên gia (`type: expert`)
 
 Hồ sơ cá nhân tự đăng ký công khai trên nền tảng của chính quyền (hiện là HOIP). Ghi tên, lĩnh vực, phần tự giới thiệu và đường dẫn hồ sơ gốc. Không ghi email, số điện thoại, địa chỉ cá nhân.
+
+## Tạp chí khoa học (`type: journal`)
+
+Tạp chí do viện, trường Việt Nam chủ quản hoặc đồng quản lý. Ghi cơ sở chỉ mục trong `categories` (`Scopus`, `Web of Science (ESCI)`, `Web of Science (SCIE)`), kèm nguồn. ISSN ghi trong `alt_names`. Không ghi chỉ số ảnh hưởng hay phân hạng vì thay đổi hằng năm. Nối với đơn vị chủ quản bằng quan hệ `part_of`; tạp chí chỉ đồng quản lý thì dùng `related`.
 
 ## Giới thiệu nguyên văn (`description_source`)
 

@@ -1,0 +1,27 @@
+id: journal-vietnam-journal-of-chemistry
+name:
+  vi: "Vietnam Journal of Chemistry"
+alt_names:
+- "ISSN 2525-2321"
+- "eISSN 2572-8288"
+type: journal
+categories:
+- Tạp chí khoa học
+- Hóa học
+- Scopus
+- Web of Science (ESCI)
+founded: 1962
+status: active
+website: https://onlinelibrary.wiley.com/journal/25728288
+description:
+  vi: "Tạp chí hóa học bằng tiếng Anh do Viện Hàn lâm KH&CN Việt Nam và Wiley-VCH cùng xuất bản, đăng nghiên cứu lý thuyết và thực nghiệm ở mọi chuyên ngành hóa học. Ra 6 số mỗi năm."
+  en: "English-language chemistry journal co-published by VAST and Wiley-VCH, covering theoretical and experimental work in all areas of chemistry. Six issues a year."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "Vietnam Journal of Chemistry – trang VAST"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://isdi.vast.vn/bantin/InfoGraphic_VAST_2026.pdf
