@@ -953,7 +953,7 @@ def kpi(label_vi, label_en, value, note=""):
     return (f'<div class="kpi"><p class="kv">{value}</p><p class="kl" data-vi="{label_vi}" data-en="{label_en}">{label_vi}</p>'
             + (f'<p class="kn small muted">{note}</p>' if note else "") + "</div>")
 
-def insights_html(xs):
+def insights_html(xs, fold=False):
     """Gom các dòng theo nguồn: mỗi nguồn ghi một lần ở đầu nhóm."""
     if not xs: return ""
     if all(x.get("theme") for x in xs):
@@ -961,9 +961,10 @@ def insights_html(xs):
         for x in xs: th.setdefault(x["theme"], []).append(x)
         out = '<div class="ins-themes">'
         for t, items in th.items():
-            out += (f'<div class="ins-th"><h4>{e(t)}</h4><ul class="insights">'
+            o, h, z = ('<details class="ins-th fold" open>', f"<summary><h4>{e(t)}</h4></summary>", "</details>") if fold else ('<div class="ins-th">', f"<h4>{e(t)}</h4>", "</div>")
+            out += (f'{o}{h}<ul class="insights">'
                     + "".join(f'<li>{e(x["text"])} ' + "".join(f'<span class="ins-tag">{e(s)}</span>' for s in (x.get("sources") or [x["source"]])) + "</li>" for x in items)
-                    + "</ul></div>")
+                    + "</ul>" + z)
         return out + "</div>"
     groups = collections.OrderedDict()
     for x in xs:
@@ -991,19 +992,53 @@ def city_table(active=None):
             '<th data-vi="Điểm" data-en="Score">Điểm</th><th data-vi="Tỷ trọng QG" data-en="National share">Tỷ trọng QG</th>'
             '<th data-vi="Tác nhân trong danh bạ" data-en="Actors in this directory">Tác nhân trong danh bạ</th></tr></thead><tbody>' + rows + '</tbody></table></div>')
 
+def cmp_bars(nm, c, vi, en, key, unit, uvi, uen):
+    """Ba thanh ngang cùng thang: thành phố, bình quân khu vực, bình quân toàn cầu."""
+    vals = [(nm, nm, c[f"{key}_usd"]), ("Bình quân khu vực", "Regional average", c[f"{key}_regional_avg_usd"]), ("Bình quân toàn cầu", "Global average", c[f"{key}_global_avg_usd"])]
+    mx = max(v for _, _, v in vals)
+    return (f'<div><h3 data-vi="{vi}" data-en="{en}">{vi}</h3>' + "".join(
+        f'<div class="cmp-r"><span data-vi="{a}" data-en="{b}">{a}</span><i style="width:{100 * v / mx:.0f}%"></i>'
+        f'<b data-vi="{v / unit:.0f} {uvi} USD" data-en="${v / unit:.0f}{uen}">{v / unit:.0f} {uvi} USD</b></div>' for a, b, v in vals) + "</div>")
+
+def city_marks(c):
+    """Mốc so sánh cho từng chỉ số của thành phố: năm trước, tỷ trọng cả nước. Tính từ cùng nguồn StartupBlink."""
+    co = BENCH["country"]
+    def b(vi, en): return f'<span data-vi="{vi}" data-en="{en}">{vi}</span>'
+    def share(k):
+        if not c.get(k) or not co.get(k): return ""
+        p = round(100 * c[k] / co[k])
+        return b(f"{p}% cả nước", f"{p}% of Vietnam")
+    ry, fy = c.get("global_rank_by_year") or {}, c.get("funding_by_year_usd") or {}
+    m = {"national": b(f'trong {co["cities_ranked"]} thành phố', f'of {co["cities_ranked"]} ranked cities'),
+         "global": b(f"năm 2025: #{ry[2025]}", f"2025: #{ry[2025]}") if ry.get(2025) else "",
+         "startups": share("startups"), "value": share("ecosystem_value_usd"), "funding": share("funding_2017_2025_usd")}
+    if c.get("regional_change") is not None:
+        prev = c["regional_rank"] + c["regional_change"]
+        m["regional"] = b(f"năm 2025: #{prev}", f"2025: #{prev}")
+    m["funding_2025"] = share("funding_2025_usd")
+    if fy.get(2024) and fy.get(2025):
+        x = f"{fy[2025] / fy[2024]:.1f}"
+        m["funding_2025"] += ", " + b(f'bằng {x.replace(".", ",")} lần năm 2024', f"{x}x 2024")
+    return m
+
 def sgen_section(active=None):
     """Bảng Startup Genome: các thành phố Đông Nam Á; active là mã thành phố đang xem (trang quốc gia để trống)."""
     if not SGEN or (active and active not in SGEN["cities"]): return ""
     fs, u = SGEN["factors"], SGEN["urls"]
     LISTS = {"global": ("Top 40 toàn cầu", "Global Top 40"), "emerging": ("Top 100 mới nổi", "Emerging Top 100")}
     def bi(vi, en, tag="span"): return f'<{tag} data-vi="{e(vi)}" data-en="{e(en)}">{e(vi)}</{tag}>'
+    def score(x, f):
+        v = (x.get("scores") or {}).get(f["id"])
+        if v is None: return "<td>–</td>"
+        return f'<td class="fsc"><i style="height:{v * 3}px"></i>{v}</td>' if active else f"<td>{v}</td>"
     rows = ""
     for x in SGEN["southeast_asia"]:
         name = f'<a href="{SITE_ROOT}thanh-pho/{x["id"]}/">{e(x["name"])}</a>' if x.get("id") else e(x["name"])
         cur = ' class="cur"' if active and x.get("id") == active else ""
-        rows += (f'<tr{cur}><td>{name}</td><td>{bi(*LISTS[x["list"]])}</td><td>{e(x["rank"])}</td><td>{e(x["asia_rank"])}</td>'
-                 + "".join(f'<td>{(x.get("scores") or {}).get(f["id"], "–")}</td>' for f in fs) + "</tr>")
-    head = (bi("Thành phố", "City", "th") + bi("Bảng", "List", "th") + bi("Hạng", "Rank", "th") + bi("Hạng châu Á", "Asia rank", "th")
+        lst = bi(*LISTS[x["list"]])
+        rows += (f'<tr{cur}><td>{name}' + (f"<small>{lst}</small></td>" if active else f"</td><td>{lst}</td>")
+                 + f'<td>{e(x["rank"])}</td><td>{e(x["asia_rank"])}</td>' + "".join(score(x, f) for f in fs) + "</tr>")
+    head = (bi("Thành phố", "City", "th") + ("" if active else bi("Bảng", "List", "th")) + bi("Hạng", "Rank", "th") + bi("Hạng châu Á", "Asia rank", "th")
             + "".join(bi(f["vi"], f["en"], "th") for f in fs))
     w = "; ".join(f'{f["vi"]} {str(f["weight_emerging"]).replace(".", ",")}%' for f in fs)
     w_en = "; ".join(f'{f["en"]} {f["weight_emerging"]}%' for f in fs)
@@ -1012,10 +1047,17 @@ def sgen_section(active=None):
         if active and cid != active: continue
         nm = next(x["name"] for x in SGEN["southeast_asia"] if x.get("id") == cid)
         v, m = lambda k: f'{c[k] / 1e9:.0f}', lambda k: f'{c[k] / 1e6:.0f}'
+        if active:
+            nums += '<div class="cmp">' + "".join(cmp_bars(nm, c, *a) for a in (
+                ("Giá trị hệ sinh thái", "Ecosystem value", "ecosystem_value", 1e9, "tỷ", "B"),
+                ("Vốn giai đoạn sớm", "Early-stage funding", "early_stage_funding", 1e6, "triệu", "M"))) + "</div>"
+            nums += f'<p class="small muted" style="margin-bottom:20px">{bi("Nửa cuối 2023 đến hết 2025.", "H2 2023 to 2025.")} <a href="{e(c["url"])}" rel="noopener">Startup Genome</a></p>'
+            continue
         nums += (f'<p>{bi(f"""{nm}, nửa cuối 2023 đến hết 2025: giá trị hệ sinh thái {v("ecosystem_value_usd")} tỷ USD (bình quân khu vực {v("ecosystem_value_regional_avg_usd")} tỷ, toàn cầu {v("ecosystem_value_global_avg_usd")} tỷ); vốn giai đoạn sớm {m("early_stage_funding_usd")} triệu USD (bình quân khu vực {m("early_stage_funding_regional_avg_usd")} triệu, toàn cầu {m("early_stage_funding_global_avg_usd")} triệu).""", f"""{nm}, H2 2023 to 2025: ecosystem value ${v("ecosystem_value_usd")}B (regional average ${v("ecosystem_value_regional_avg_usd")}B, global ${v("ecosystem_value_global_avg_usd")}B); early-stage funding ${m("early_stage_funding_usd")}M (regional average ${m("early_stage_funding_regional_avg_usd")}M, global ${m("early_stage_funding_global_avg_usd")}M).""")} '
                  f'<a href="{e(c["url"])}" rel="noopener">Startup Genome</a></p>')
-    return (f'<section id="startup-genome" class="sec">{bi("Đông Nam Á theo Startup Genome 2026", "Southeast Asia in Startup Genome 2026", "h2")}{nums}'
-            f'<div class="tbl-wrap"><table class="tbl"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+    title = (("So với khu vực", "Regional comparison") if active else ("Đông Nam Á theo Startup Genome 2026", "Southeast Asia in Startup Genome 2026"))
+    return (f'<section id="startup-genome" class="sec">{bi(*title, "h2")}{nums}'
+            f'<div class="tbl-wrap"><table class="tbl{" sg" if active else ""}"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
             + bi(f"Điểm yếu tố từ 1 đến 10. Trọng số ở bảng mới nổi: {w}. Startup Genome công bố nhóm hạng thay cho hạng chính xác từ hạng 21. Điểm của Singapore không đưa vào vì thuộc bảng Top 40, có trọng số khác. Cách tính khác StartupBlink nên hai nguồn không so trực tiếp với nhau.",
                  f"Factor scores run from 1 to 10. Weights in the emerging list: {w_en}. From rank 21 Startup Genome publishes bands, not exact ranks. Singapore's scores are left out because the Top 40 uses different weights. The method differs from StartupBlink's, so the two sources are not directly comparable.", "p").replace("<p ", '<p class="small muted" style="margin-top:8px" ', 1)
             + f'<p class="small muted">{bi("Nguồn:", "Source:")} {e(SGEN["source"])} (<a href="{u["global"]}" rel="noopener">Top 40</a>, <a href="{u["emerging"]}" rel="noopener">Top 100</a>, <a href="{u["regional"]}" rel="noopener">{bi("châu Á", "Asia")}</a>, <a href="{u["methodology"]}" rel="noopener">{bi("phương pháp", "methodology")}</a>), {bi("truy cập", "accessed")} {fmt_date(SGEN["accessed"])}.</p></section>')
@@ -1126,14 +1168,16 @@ if BENCH:
         regs = CITY_REGIONS.get(c["id"], [c["id"]])
         acts = [a for a in actors if a["region"] in regs]
         tc = collections.Counter(a["type"] for a in acts)
-        kp = [kpi("Hạng trong nước", "National rank", f'#{c["national_rank"]}'),
-              kpi("Hạng thế giới", "Global rank", f'#{c["global_rank"]} {chg(c.get("rank_change"))}'),
-              kpi("Hạng Đông Nam Á", "SEA rank", f'#{c.get("regional_rank","–")} {chg(c.get("regional_change")) if "regional_change" in c else ""}'),
-              kpi("Startup (StartupBlink)", "Startups (StartupBlink)", f'{c["startups"]}'),
-              kpi("Giá trị hệ sinh thái", "Ecosystem value", money(c["ecosystem_value_usd"])),
-              kpi("Vốn đầu tư 2017–2025", "Funding 2017–2025", money(c.get("funding_2017_2025_usd")))]
+        v2 = c.get("verdict")
+        mk = collections.defaultdict(str, city_marks(c) if v2 else {})
+        kp = [kpi("Hạng trong nước", "National rank", f'#{c["national_rank"]}', mk["national"]),
+              kpi("Hạng thế giới", "Global rank", f'#{c["global_rank"]} {chg(c.get("rank_change"))}', mk["global"]),
+              kpi("Hạng Đông Nam Á", "SEA rank", f'#{c.get("regional_rank","–")} {chg(c.get("regional_change")) if "regional_change" in c else ""}', mk["regional"]),
+              kpi("Startup (StartupBlink)", "Startups (StartupBlink)", f'{c["startups"]}', mk["startups"]),
+              kpi("Giá trị hệ sinh thái", "Ecosystem value", money(c["ecosystem_value_usd"]), mk["value"]),
+              kpi("Vốn đầu tư 2017–2025", "Funding 2017–2025", money(c.get("funding_2017_2025_usd")), mk["funding"])]
         if c.get("funding_2025_usd") is not None:
-            kp.append(kpi("Vốn năm 2025", "Funding 2025", money(c["funding_2025_usd"]), f'{c.get("deals_2025", 0)} thương vụ'))
+            kp.append(kpi("Vốn năm 2025", "Funding 2025", money(c["funding_2025_usd"]), (mk["funding_2025"] + "<br>" if mk["funding_2025"] else "") + f'{c.get("deals_2025", 0)} thương vụ'))
         if c.get("official_network"):
             on = c["official_network"]
             kp.append(kpi("Vườn ươm / không gian làm việc chung", "Incubators / coworking", f'{on["incubators"]} / {on["coworking"]}', on.get("source", "")))
@@ -1181,15 +1225,20 @@ if BENCH:
         copps = sorted([o for o in opps if o["_region"] in regs], key=lambda o: opp_key_date(o), reverse=True)
         opp_html = "".join(opp_card(o, compact=True) for o in copps[:6]) or '<p class="muted small" data-vi="Chưa có cơ hội nào." data-en="No opportunities yet.">Chưa có cơ hội nào.</p>'
         corp = ", ".join(e(x) for x in c.get("corporations") or []) or "–"
+        sg = sgen_section(c["id"])
+        nav_sg = '<a href="#startup-genome" data-vi="So với khu vực" data-en="Regional comparison">So với khu vực</a>' if sg else ""
+        lead = (f'<p class="lead" data-vi="{e(v2["vi"])}" data-en="{e(v2["en"])}">{e(v2["vi"])}</p>' if v2 else
+                f'<p class="lead" data-vi="Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội." data-en="The {e(c["name"])} startup ecosystem: ranking, industries, funding, actors and opportunities.">Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội.</p>')
         body = f"""
 <div class="wrap page-head"><p class="crumb small"><a href="{SITE_ROOT}thanh-pho/" data-vi="Việt Nam" data-en="Vietnam">Việt Nam</a> / {e(c["name"])}</p>
 <h1>{e(c["name"])}</h1>
-<p class="lead" data-vi="Hệ sinh thái khởi nghiệp {e(c['name'])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội." data-en="The {e(c['name'])} startup ecosystem: ranking, industries, funding, actors and opportunities.">Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội.</p></div>
-<div class="wrap" style="padding-bottom:72px">
-<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a><a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a></nav>
+{lead}</div>
+<div class="wrap{" city-v2" if v2 else ""}" style="padding-bottom:72px">
+<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a>{nav_sg if v2 else ""}<a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a>{"" if v2 else nav_sg}</nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{"".join(kp)}</div>
-<h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(c.get("insights"))}
+<h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(c.get("insights"), fold=bool(v2))}
 <h3 style="margin-top:28px" data-vi="Trong danh bạ mở này" data-en="In this open directory">Trong danh bạ mở này</h3><div class="kpis">{"".join(ours2)}</div></section>
+{sg if v2 else ""}
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
 <h3 data-vi="Hạng thế giới theo năm (càng cao càng tốt)" data-en="Global rank by year (higher is better)">Hạng thế giới theo năm (càng cao càng tốt)</h3>
 {rank_chart([(c["name"], c.get("global_rank_by_year") or {})], title="Hạng thế giới theo năm")}
@@ -1206,8 +1255,9 @@ if BENCH:
 <section id="co-hoi" class="sec"><h2 data-vi="Cơ hội" data-en="Opportunities">Cơ hội</h2><div class="opp-list">{opp_html}</div>
 <p class="small" style="margin-top:12px"><a href="{SITE_ROOT}co-hoi/" data-vi="Tất cả cơ hội" data-en="All opportunities">Tất cả cơ hội</a></p></section>
 <section id="xep-hang" class="sec"><h2 data-vi="So với các thành phố khác" data-en="Compared with other cities">So với các thành phố khác</h2>{city_table(c["id"])}</section>
-{sgen_section(c["id"])}
-</div>"""
+{"" if v2 else sg}</div>"""
+        if v2:  # trên điện thoại: gập các mục phụ, chủ đề đầu tiên để mở
+            body += """<script>if(matchMedia("(max-width:700px)").matches)document.querySelectorAll(".city-v2 details.fold").forEach(function(d,i){if(i)d.open=false});</script>"""
         body += """<script>document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("citymap");VIEMAP.render(el,el.dataset.ids.split(","),document.getElementById("citymapnote"));});</script>"""
         write(f"thanh-pho/{c['id']}/index.html", page(f"Khởi nghiệp {c['name']}", body, "cities", scripts=["map.js", "evcal.js"], head=LEAF,
             desc=f"Hệ sinh thái khởi nghiệp {c['name']}: hạng #{c['global_rank']} thế giới, {len(acts)} tác nhân, {tc['startup']} startup, {tc['fund']} quỹ, bản đồ và cơ hội."))
@@ -2721,7 +2771,8 @@ for _f in glob.glob(os.path.join(OUT, "thanh-pho", "*", "index.html")):
     else:
         _rep = (f'<div class="ev-layout city-ev"><div class="ev-main">'
                 + (f'<h3 class="ev-sub">Sắp tới</h3>{ev_timeline(_up)}' if _up else "")
-                + (f'<h3 class="ev-sub">Gần đây</h3>{ev_timeline(_past, newest_first=True)}' if _past else "")
+                + (('<details class="fold" open><summary><h3 class="ev-sub">Gần đây</h3></summary>' if "city-v2" in _h else '<h3 class="ev-sub">Gần đây</h3>')
+                   + ev_timeline(_past, newest_first=True) + ("</details>" if "city-v2" in _h else "") if _past else "")
                 + f'<p class="small muted">{len(_all)} sự kiện của địa phương trên bản đồ.</p>'
                 f'<p class="small" style="margin-top:6px"><a class="btn ghost" href="{SITE_ROOT}su-kien/" data-vi="Xem tất cả sự kiện" data-en="All events">Xem tất cả sự kiện</a></p></div>'
                 f'<aside class="ev-aside"><div class="evcal" id="evcal"></div><p class="small muted" style="margin-top:10px" data-vi="Chọn ngày có chấm để xem sự kiện." data-en="Pick a dotted day.">Chọn ngày có chấm để xem sự kiện.</p></aside></div>'
