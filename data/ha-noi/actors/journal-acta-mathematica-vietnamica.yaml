@@ -1,0 +1,27 @@
+id: journal-acta-mathematica-vietnamica
+name:
+  vi: "Acta Mathematica Vietnamica"
+alt_names:
+- "ISSN 0251-4184"
+- "eISSN 2315-4144"
+type: journal
+categories:
+- Tạp chí khoa học
+- Toán học
+- Scopus
+- Web of Science (ESCI)
+founded: 1964
+status: active
+website: https://link.springer.com/journal/40306
+description:
+  vi: "Tạp chí của Viện Toán học, Viện Hàn lâm KH&CN Việt Nam, do Springer phát hành. Mạnh về hình học đại số, đại số giao hoán, tô pô, giải tích phức, hệ động lực, tối ưu và phương trình đạo hàm riêng."
+  en: "Journal of the Institute of Mathematics, VAST, published with Springer. Strong in algebraic geometry, commutative algebra, topology, complex analysis, dynamical systems, optimisation and PDEs."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Springer – Acta Mathematica Vietnamica"
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://link.springer.com/journal/40306

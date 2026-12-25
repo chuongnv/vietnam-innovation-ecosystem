@@ -1,0 +1,30 @@
+id: journal-advances-in-natural-sciences-nanoscience-and-nanotechnology
+name:
+  vi: "Advances in Natural Sciences: Nanoscience and Nanotechnology"
+alt_names:
+- "ANSN"
+- "ISSN 2043-6254"
+- "eISSN 2043-6262"
+type: journal
+categories:
+- Tạp chí khoa học
+- Khoa học và công nghệ nano
+- Scopus
+- Web of Science (ESCI)
+sectors:
+- deeptech
+founded: 2010
+status: active
+website: https://iopscience.iop.org/journal/2043-6262
+description:
+  vi: "Tạp chí về khoa học và công nghệ nano của Viện Hàn lâm KH&CN Việt Nam, phát hành trên IOPscience của IOP Publishing từ năm 2010. Không thu phí đăng bài."
+  en: "VAST journal on nanoscience and nanotechnology, hosted on IOP Publishing's IOPscience since 2010. No publication charges."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Trang tạp chí ANSN – VAST"
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://ans.vast.vn/index.php/oms/about

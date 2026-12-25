@@ -1,0 +1,27 @@
+id: journal-biomedical-research-and-therapy
+name:
+  vi: "Biomedical Research and Therapy"
+alt_names:
+- "BMRAT"
+- "ISSN 2198-4093"
+type: journal
+categories:
+- Tạp chí khoa học
+- Y sinh
+- Scopus
+- Web of Science (ESCI)
+sectors:
+- health
+status: active
+website: https://bmrat.org/
+description:
+  vi: "Tạp chí y sinh truy cập mở của Viện Tế bào gốc, Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM, do Biomedpress xuất bản hằng tháng. Trọng tâm là trị liệu phân tử, liệu pháp tế bào, nghiên cứu cơ bản, chuyển dịch và lâm sàng."
+  en: "Open-access biomedical journal of the Stem Cell Institute, University of Science, VNU-HCM, published monthly by Biomedpress. Focus on molecular therapeutics, cell therapy, and basic, translational and clinical research."
+region: ho-chi-minh
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Biomedical Research and Therapy – About"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://bmrat.org/index.php/BMRAT/about

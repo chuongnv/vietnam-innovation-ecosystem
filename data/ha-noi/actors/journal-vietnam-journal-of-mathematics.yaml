@@ -1,0 +1,26 @@
+id: journal-vietnam-journal-of-mathematics
+name:
+  vi: "Vietnam Journal of Mathematics"
+alt_names:
+- "ISSN 2305-221X"
+- "eISSN 2305-2228"
+type: journal
+categories:
+- Tạp chí khoa học
+- Toán học
+- Scopus
+- Web of Science (ESCI)
+status: active
+website: https://link.springer.com/journal/10013
+description:
+  vi: "Tạp chí toán học bằng tiếng Anh của Viện Hàn lâm KH&CN Việt Nam và Hội Toán học Việt Nam, do Springer phát hành từ năm 2013."
+  en: "English-language mathematics journal of the Vietnam Academy of Science and Technology and the Vietnam Mathematical Society, published with Springer since 2013."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "EurekAlert – Springer hợp tác với các tổ chức toán học Việt Nam"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://isdi.vast.vn/bantin/InfoGraphic_VAST_2026.pdf

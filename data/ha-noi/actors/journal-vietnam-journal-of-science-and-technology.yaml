@@ -1,0 +1,31 @@
+id: journal-vietnam-journal-of-science-and-technology
+name:
+  vi: "Vietnam Journal of Science and Technology"
+alt_names:
+- "VJST"
+- "ISSN 2525-2518"
+- "eISSN 2815-5874"
+type: journal
+categories:
+- Tạp chí khoa học
+- Khoa học và công nghệ đa ngành
+- Scopus
+sectors:
+- deeptech
+- climate
+founded: 1962
+status: active
+website: https://vjs.ac.vn/jst
+address: 18 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội
+description:
+  vi: "Tạp chí đa ngành của Viện Hàn lâm KH&CN Việt Nam: hợp chất thiên nhiên, vật liệu, môi trường, điện tử viễn thông, cơ khí và cơ điện tử. Xuất bản bằng tiếng Anh từ 2017, vào Scopus từ tháng 11/2022, ra 6 số mỗi năm."
+  en: "VAST multidisciplinary journal: natural products, materials, environment, electronics and telecoms, mechanical engineering and mechatronics. In English since 2017, in Scopus since November 2022, six issues a year."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Vietnam Journal of Science and Technology – thông báo Scopus"
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+- "Danh mục tạp chí khoa học 2026, Quyết định 2244/QĐ-BKHCN ngày 28/4/2026 (theo VOJS)"
+source_url: https://vjst.vast.vn/jst/announcement/view/181

@@ -1,0 +1,28 @@
+id: research-vien-han-lam-khoa-hoc-va-cong-nghe-viet-nam
+name:
+  vi: "Viện Hàn lâm Khoa học và Công nghệ Việt Nam"
+  en: "Vietnam Academy of Science and Technology (VAST)"
+alt_names:
+- "VAST"
+- "Viện Hàn lâm KH&CN Việt Nam"
+- "Viện Khoa học Việt Nam"
+type: research
+categories:
+- Viện nghiên cứu quốc gia
+- Khoa học tự nhiên, công nghệ
+sectors:
+- deeptech
+founded: 1975
+status: active
+website: https://vast.gov.vn/
+address: 18 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội
+description:
+  vi: "Cơ quan nghiên cứu khoa học tự nhiên và phát triển công nghệ cấp quốc gia, lập ngày 20/5/1975, có 12 viện nghiên cứu từ toán, vật lý, hóa học đến công nghệ thông tin, vật liệu. Xuất bản 12 tạp chí khoa học, 6 trong số đó thuộc Scopus hoặc Web of Science."
+  en: "National natural-science and technology research body, founded on 20 May 1975, with 12 research institutes from mathematics, physics and chemistry to IT and materials. It publishes 12 journals, six of them indexed in Scopus or Web of Science."
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-25'
+sources:
+- "Viện Hàn lâm KH&CN Việt Nam – Infographic VAST 2026"
+source_url: https://isdi.vast.vn/bantin/InfoGraphic_VAST_2026.pdf
