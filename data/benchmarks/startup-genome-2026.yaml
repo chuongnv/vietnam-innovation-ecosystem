@@ -1,0 +1,35 @@
+# Số liệu công khai của Startup Genome, Global Startup Ecosystem Report (GSER) 2026.
+# Truy cập 25/12/2026. Số liệu thuộc Startup Genome; chỉ trích phần liên quan tới Việt Nam và Đông Nam Á, kèm nguồn.
+# Bảng Top 40, Top 100 mới nổi và bảng châu Á đọc từ bảng nhúng trên các trang báo cáo; ba chỉ số TP.HCM đọc từ trang hệ sinh thái.
+# Từ hạng 21 (bảng mới nổi) và hạng 21 châu Á, Startup Genome chỉ công bố theo nhóm hạng, không công bố hạng chính xác.
+# Điểm yếu tố thang 1–10. Hai bảng dùng trọng số khác nhau, nên điểm của Singapore (Top 40) không đặt cạnh các thành phố ở bảng mới nổi.
+source: Startup Genome, Global Startup Ecosystem Report 2026
+accessed: '2026-12-25'
+urls:
+  global: https://startupgenome.com/report/the-global-startup-ecosystem-report-2026/global-startup-ecosystem-ranking-2026-top-40
+  emerging: https://startupgenome.com/report/the-global-startup-ecosystem-report-2026/emerging-ecosystems-ranking-2026-top-100
+  regional: https://startupgenome.com/report/the-global-startup-ecosystem-report-2026/regional-rankings-2026
+  methodology: https://startupgenome.com/report/the-global-startup-ecosystem-report-2026/methodology
+factors:
+- {id: performance, vi: Kết quả, en: Performance, weight_emerging: 27.5}
+- {id: funding, vi: Vốn, en: Funding, weight_emerging: 30}
+- {id: talent, vi: Nhân lực, en: Talent, weight_emerging: 17.5}
+- {id: market, vi: Thị trường, en: Market reach, weight_emerging: 15}
+- {id: ai, vi: Cụm AI, en: AI-native, weight_emerging: 5}
+- {id: rd, vi: R&D, en: 'R&D', weight_emerging: 5}
+southeast_asia:
+- {name: Singapore, list: global, rank: '8', asia_rank: '2'}
+- {name: Jakarta, list: emerging, rank: '16', asia_rank: '16', scores: {performance: 10, funding: 9, talent: 10, market: 8, ai: 1, rd: 1}}
+- {name: Kuala Lumpur, list: emerging, rank: 31–40, asia_rank: '19', scores: {performance: 7, funding: 7, talent: 8, market: 7, ai: 1, rd: 1}}
+- {name: Bangkok, list: emerging, rank: 61–70, asia_rank: 21–25, scores: {performance: 3, funding: 1, talent: 5, market: 2, ai: 1, rd: 1}}
+- {id: ho-chi-minh, name: TP. Hồ Chí Minh, list: emerging, rank: 91–100, asia_rank: 26–30, scores: {performance: 1, funding: 3, talent: 1, market: 1, ai: 7, rd: 1}}
+cities:
+  ho-chi-minh:
+    url: https://startupgenome.com/ecosystems/ho-chi-minh-city
+    # Giá trị hệ sinh thái, vốn giai đoạn sớm: nửa cuối 2023 đến hết 2025. Giá trị thoái vốn 2021–2025: nguồn ghi NA.
+    ecosystem_value_usd: 11000000000
+    ecosystem_value_regional_avg_usd: 24000000000
+    ecosystem_value_global_avg_usd: 25000000000
+    early_stage_funding_usd: 118000000
+    early_stage_funding_regional_avg_usd: 490000000
+    early_stage_funding_global_avg_usd: 554000000

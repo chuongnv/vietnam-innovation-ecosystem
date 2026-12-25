@@ -88,6 +88,11 @@ country:
     sources:
     - WIPO GII 2025
     source: WIPO GII 2025
+  - theme: Xếp hạng
+    text: TP.HCM là đại diện duy nhất của Việt Nam trong hai bảng xếp hạng toàn cầu của Startup Genome 2026 (Top 40 và Top 100 mới nổi), thuộc nhóm 91–100 của bảng mới nổi.
+    sources:
+    - Startup Genome GSER 2026
+    source: Startup Genome GSER 2026
   - theme: Thế mạnh, điểm yếu
     text: 'Đầu ra đổi mới sáng tạo (hạng 37) tốt hơn đầu vào (hạng 50): mạnh ở sản phẩm sáng tạo, tri thức và công nghệ, xuất khẩu công nghệ cao; yếu ở nguồn nhân lực và nghiên cứu (70), thể chế (59), hạ tầng (56). Môi trường kinh doanh hạng 52/125.'
     sources:
@@ -220,6 +225,16 @@ cities:
     sources:
     - StartupBlink 2026
     source: StartupBlink 2026
+  - theme: Xếp hạng
+    text: Nhóm 91–100 trong Top 100 hệ sinh thái mới nổi và nhóm 26–30 châu Á theo Startup Genome 2026. Bảng này tách riêng 40 hệ sinh thái dẫn đầu nên không so trực tiếp với hạng của StartupBlink.
+    sources:
+    - Startup Genome GSER 2026
+    source: Startup Genome GSER 2026
+  - theme: Thế mạnh, điểm yếu
+    text: Startup Genome chấm cụm AI 7/10, vốn 3/10; kết quả, nhân lực, thị trường và R&D cùng 1/10. Vốn giai đoạn sớm từ nửa cuối 2023 đến hết 2025 là 118 triệu USD, bằng khoảng 24% mức bình quân khu vực (490 triệu USD).
+    sources:
+    - Startup Genome GSER 2026
+    source: Startup Genome GSER 2026
   - theme: Vị thế
     text: Chiếm khoảng 50% số startup, 40% cơ sở ươm tạo và hỗ trợ, 44% vốn đầu tư và 60% số thương vụ của cả nước; nơi có MoMo, Sky Mavis, Tiki.
     sources:

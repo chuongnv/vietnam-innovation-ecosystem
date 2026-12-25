@@ -362,3 +362,10 @@ Cổng có 3.523 bộ dữ liệu, phần lớn là dữ liệu hành chính c�
 - Không dùng: CMC (website ghi là cmcai.vn, trang sản phẩm C-OpenAI, không phải logo CMC), I do Stem, Punkga.me, CĐ Bách Khoa Đà Nẵng, Firewatcher (chỉ có biểu tượng trang quá nhỏ hoặc bị cắt).
 - Tên miền không còn hoạt động: natif.vn (NATIF), avocaapp.com, bestaff.io, goldenphoenix.vn, teemazing.com (TMZ), deliveryheroventures.com, 1matrix.org, scex.vn, viettel.digital. Bizverse: bizverse.io đang là trang đỗ tên miền của GoDaddy. Các hồ sơ này cần kiểm tra lại website.
 - Trang chặn truy cập tự động hoặc quá thời gian (megatrip.vn, hsc.com.vn, antech.app, cyreneai.com, qsee.ai, autowork.vn, ybahcm.com.vn, …): chưa lấy, cần làm qua trình duyệt.
+
+## Startup Genome, GSER 2026 (25/12/2026)
+
+- Đọc qua trình duyệt các trang công khai của Global Startup Ecosystem Report 2026: Top 40, Top 100 mới nổi, bảng khu vực, phương pháp và trang TP.HCM. Lưu phần liên quan tới Đông Nam Á ở `data/benchmarks/startup-genome-2026.yaml`; không chép toàn bộ bảng xếp hạng.
+- TP.HCM là đại diện duy nhất của Việt Nam: nhóm 91–100 bảng mới nổi, nhóm 26–30 châu Á. Hà Nội, Đà Nẵng, Hải Phòng không có trong các bảng được công bố.
+- Trang Địa phương và trang TP.HCM thêm bảng "Đông Nam Á theo Startup Genome 2026"; mục "Tình hình" thêm 1 dòng cho Việt Nam, 2 dòng cho TP.HCM.
+- Chưa so được với năm 2025: đường dẫn bảng 2025 trên trang nguồn chuyển về trang chủ.
