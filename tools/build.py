@@ -935,6 +935,34 @@ SGEN = {}
 _sgp = os.path.join(ROOT, "data", "benchmarks", "startup-genome-2026.yaml")
 if os.path.exists(_sgp):
     SGEN = yaml.safe_load(open(_sgp, encoding="utf-8"))
+THEMES = {}
+_thp = os.path.join(ROOT, "data", "city-themes.yaml")
+if os.path.exists(_thp):
+    THEMES = yaml.safe_load(open(_thp, encoding="utf-8"))
+
+
+def city_theme_css(cid):
+    """Màu nhấn riêng của trang thành phố, đủ ba trường hợp: sáng, tối do người đọc chọn, tối theo máy."""
+    t = THEMES.get(cid)
+    if not t:
+        return ""
+    dark = f'{{--sea:{t["ink_dark"]};--sea-ink:#141414}}'
+    return (f'<style>html:root{{--sea:{t["ink"]};--sea-ink:#FFFFFF}}html:root[data-theme="dark"]{dark}'
+            f'@media (prefers-color-scheme:dark){{html:root:not([data-theme="light"]){dark}}}</style>')
+
+
+def city_photo(cid):
+    """Ảnh biểu tượng của thành phố kèm tên cảnh, tác giả và giấy phép."""
+    ph = (THEMES.get(cid) or {}).get("photo")
+    if not ph or not os.path.exists(os.path.join(ROOT, "photos", "thanh-pho", f"{cid}.jpg")):
+        return ""
+    return (f'<figure class="city-ph"><img src="{SITE_ROOT}photos/thanh-pho/{cid}.jpg" width="1400" height="788" alt="{e(ph["vi"])}">'
+            f'<figcaption><span data-vi="{e(ph["vi"])}" data-en="{e(ph["en"])}">{e(ph["vi"])}</span>. '
+            f'<span data-vi="Ảnh:" data-en="Photo:">Ảnh:</span> <a href="{e(ph["source"])}" rel="noopener">{e(ph["author"])}</a>, '
+            f'<a href="{e(ph["license_url"])}" rel="license noopener">{e(ph["license"])}</a>, '
+            f'<span data-vi="cắt khung và in một màu" data-en="cropped and printed in one colour">cắt khung và in một màu</span></figcaption></figure>')
+
+
 CITY_REGIONS = {"ho-chi-minh": ["ho-chi-minh"], "ha-noi": ["ha-noi"], "da-nang": ["da-nang"], "hai-phong": ["hai-phong"]}
 
 def money(v):
@@ -1006,8 +1034,9 @@ def city_marks(c):
     def b(vi, en): return f'<span data-vi="{vi}" data-en="{en}">{vi}</span>'
     def share(k):
         if not c.get(k) or not co.get(k): return ""
-        p = round(100 * c[k] / co[k])
-        return b(f"{p}% cả nước", f"{p}% of Vietnam")
+        v = 100 * c[k] / co[k]
+        p = f"{v:.0f}" if v >= 10 else f"{v:.1f}".removesuffix(".0")
+        return b(f'{p.replace(".", ",")}% cả nước', f"{p}% of Vietnam")
     ry, fy = c.get("global_rank_by_year") or {}, c.get("funding_by_year_usd") or {}
     m = {"national": b(f'trong {co["cities_ranked"]} thành phố', f'of {co["cities_ranked"]} ranked cities'),
          "global": b(f"năm 2025: #{ry[2025]}", f"2025: #{ry[2025]}") if ry.get(2025) else "",
@@ -1017,8 +1046,14 @@ def city_marks(c):
         m["regional"] = b(f"năm 2025: #{prev}", f"2025: #{prev}")
     m["funding_2025"] = share("funding_2025_usd")
     if fy.get(2024) and fy.get(2025):
-        x = f"{fy[2025] / fy[2024]:.1f}"
-        m["funding_2025"] += ", " + b(f'bằng {x.replace(".", ",")} lần năm 2024', f"{x}x 2024")
+        q = fy[2025] / fy[2024]
+        x = f"{q:.1f}"
+        if q > 10:  # năm trước quá nhỏ, số lần gây hiểu nhầm nên ghi thẳng giá trị
+            m["funding_2025"] += ", " + b(f"năm 2024: {money(fy[2024])}", f"2024: ${fy[2024] / 1e6:.1f} million")
+        elif q < 1:
+            m["funding_2025"] += ", " + b(f"giảm {100 - 100 * q:.0f}% so với 2024", f"down {100 - 100 * q:.0f}% from 2024")
+        else:
+            m["funding_2025"] += ", " + b(f'bằng {x.replace(".", ",")} lần năm 2024', f"{x}x 2024")
     return m
 
 def sgen_section(active=None):
@@ -1229,10 +1264,11 @@ if BENCH:
         nav_sg = '<a href="#startup-genome" data-vi="So với khu vực" data-en="Regional comparison">So với khu vực</a>' if sg else ""
         lead = (f'<p class="lead" data-vi="{e(v2["vi"])}" data-en="{e(v2["en"])}">{e(v2["vi"])}</p>' if v2 else
                 f'<p class="lead" data-vi="Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội." data-en="The {e(c["name"])} startup ecosystem: ranking, industries, funding, actors and opportunities.">Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội.</p>')
+        ph = city_photo(c["id"])
         body = f"""
-<div class="wrap page-head"><p class="crumb small"><a href="{SITE_ROOT}thanh-pho/" data-vi="Việt Nam" data-en="Vietnam">Việt Nam</a> / {e(c["name"])}</p>
+<div class="wrap page-head{" city-head" if ph else ""}"><div><p class="crumb small"><a href="{SITE_ROOT}thanh-pho/" data-vi="Việt Nam" data-en="Vietnam">Việt Nam</a> / {e(c["name"])}</p>
 <h1>{e(c["name"])}</h1>
-{lead}</div>
+{lead}</div>{ph}</div>
 <div class="wrap{" city-v2" if v2 else ""}" style="padding-bottom:72px">
 <nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a>{nav_sg if v2 else ""}<a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a>{"" if v2 else nav_sg}</nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{"".join(kp)}</div>
@@ -1259,7 +1295,7 @@ if BENCH:
         if v2:  # trên điện thoại: gập các mục phụ, chủ đề đầu tiên để mở
             body += """<script>if(matchMedia("(max-width:700px)").matches)document.querySelectorAll(".city-v2 details.fold").forEach(function(d,i){if(i)d.open=false});</script>"""
         body += """<script>document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("citymap");VIEMAP.render(el,el.dataset.ids.split(","),document.getElementById("citymapnote"));});</script>"""
-        write(f"thanh-pho/{c['id']}/index.html", page(f"Khởi nghiệp {c['name']}", body, "cities", scripts=["map.js", "evcal.js"], head=LEAF,
+        write(f"thanh-pho/{c['id']}/index.html", page(f"Khởi nghiệp {c['name']}", body, "cities", scripts=["map.js", "evcal.js"], head=LEAF + city_theme_css(c["id"]),
             desc=f"Hệ sinh thái khởi nghiệp {c['name']}: hạng #{c['global_rank']} thế giới, {len(acts)} tác nhân, {tc['startup']} startup, {tc['fund']} quỹ, bản đồ và cơ hội."))
 
 

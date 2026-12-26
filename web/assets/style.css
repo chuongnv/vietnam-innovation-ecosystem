@@ -582,3 +582,11 @@ img.person{border-radius:50%!important;object-fit:cover!important;padding:0!impo
   .city-v2 .fold.ins-th{padding:0}.city-v2 .ins-themes{gap:0}.city-v2 .fold :is(h3,h4){margin:0}
   .city-v2 .ev-aside,.city-v2 .ev-tags,.city-v2 .ev-loc,.city-v2 .ev-main>.ev-day:nth-of-type(n+4){display:none}
 }
+
+/* Trang thành phố: ảnh biểu tượng in một màu mực. Màu nhấn riêng lấy từ data/city-themes.yaml */
+.city-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;align-items:start}
+.city-ph{margin:0}
+.city-head .crumb{margin-top:0}
+.city-ph img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-top:6px solid var(--sea)}
+.city-ph figcaption{margin-top:8px;font-size:.82rem;line-height:1.45;color:var(--ink-2)}
+@media (max-width:860px){.city-head{grid-template-columns:minmax(0,1fr)}}
