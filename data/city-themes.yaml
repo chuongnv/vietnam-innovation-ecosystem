@@ -1,0 +1,52 @@
+# Màu chủ đề và ảnh biểu tượng của trang từng thành phố.
+# ink: màu nhấn ở nền sáng; ink_dark: màu nhấn ở nền tối.
+# Ảnh nằm ở photos/thanh-pho/<id>.jpg, tạo bằng tools/city_photo.py (cắt khung, in một màu mực theo ink).
+# crop: [trái, trên, phải, dưới] theo tỷ lệ của ảnh gốc. Ảnh giữ giấy phép gốc, không thuộc CC BY 4.0 của dữ liệu.
+ho-chi-minh:
+  ink: '#8A5700'
+  ink_dark: '#E3AC4A'
+  ink_name: vàng Bưu điện Thành phố
+  photo:
+    vi: Sông Sài Gòn và tòa nhà Landmark 81
+    en: Saigon River and Landmark 81
+    author: Radek Kucharski
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg
+    crop: [0, 0.05, 1, 1]
+ha-noi:
+  ink: '#1F6B4A'
+  ink_dark: '#7FC7A0'
+  ink_name: xanh Hồ Gươm
+  photo:
+    vi: Tháp Rùa, hồ Hoàn Kiếm
+    en: Turtle Tower, Hoan Kiem Lake
+    author: Richard Mortel
+    license: CC BY 2.0
+    license_url: https://creativecommons.org/licenses/by/2.0/
+    source: https://commons.wikimedia.org/wiki/File:Thap_Rua_(Tottoise)_Tower,_Hoan_Kiem_Lake,_Hanoi_(2)_(38465802112).jpg
+    crop: [0, 0.1, 1, 0.95]
+da-nang:
+  ink: '#0B5C8C'
+  ink_dark: '#74BCE6'
+  ink_name: xanh biển Đà Nẵng
+  photo:
+    vi: Cầu Rồng và sông Hàn, phía sau là núi Sơn Trà
+    en: Dragon Bridge and the Han River, with Son Tra mountain behind
+    author: Thangphan
+    license: CC0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    source: https://commons.wikimedia.org/wiki/File:Da_nang_dragon_bridge.jpg
+    crop: [0, 0.2, 1, 0.95]
+hai-phong:
+  ink: '#C8201C'
+  ink_dark: '#FF6A5E'
+  ink_name: đỏ hoa phượng
+  photo:
+    vi: Sông Cấm và cầu Hoàng Văn Thụ
+    en: Cam River and Hoang Van Thu Bridge
+    author: HP1992
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    source: https://commons.wikimedia.org/wiki/File:%C4%90%C6%B0%E1%BB%9Dng_ch%C3%A2n_tr%E1%BB%9Di_H%E1%BA%A3i_Ph%C3%B2ng_nh%C3%ACn_t%E1%BB%AB_B%E1%BA%AFc_s%C3%B4ng_C%E1%BA%A5m.jpg
+    crop: [0, 0.1, 1, 1]

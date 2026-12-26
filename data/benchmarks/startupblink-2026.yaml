@@ -273,6 +273,9 @@ cities:
     source: Sách trắng SIB Việt Nam 2023 (AED – UNDP)
 - id: ha-noi
   name: Hà Nội
+  verdict:
+    vi: Trung tâm khởi nghiệp thứ hai cả nước, tăng 30 bậc lên hạng 118 thế giới theo StartupBlink. Thành phố có 35% số startup cả nước và là nơi đặt NIC, NSSC. Điểm yếu là vốn, năm 2025 giảm gần một nửa, còn 14,9 triệu USD.
+    en: Vietnam's second-largest startup hub, up 30 places to 118th worldwide according to StartupBlink. It has 35% of the country's startups and hosts NIC and NSSC. Funding is the weak point, falling by almost half to $14.9 million in 2025.
   url: https://www.startupblink.com/startup-ecosystem/hanoi-vn
   national_rank: 2
   global_rank: 118
@@ -365,6 +368,9 @@ cities:
     source: Sách trắng SIB Việt Nam 2023 (AED – UNDP)
 - id: da-nang
   name: Đà Nẵng
+  verdict:
+    vi: Hệ sinh thái tăng hạng nhanh nhất cả nước, thêm 212 bậc lên hạng 554 thế giới theo StartupBlink. Vốn năm 2025 đạt 22 triệu USD, cao nhất kể từ 2017. Quy mô còn nhỏ, với 39 startup được StartupBlink ghi nhận, bằng 4% cả nước.
+    en: Vietnam's fastest climber, up 212 places to 554th worldwide according to StartupBlink. Funding reached $22 million in 2025, the highest since 2017. It is still small, with 39 startups tracked by StartupBlink, or 4% of the country.
   url: https://www.startupblink.com/startup-ecosystem/da-nang-vn
   national_rank: 3
   global_rank: 554
@@ -464,6 +470,9 @@ cities:
     source: Sở KH&CN, 8/2025
 - id: hai-phong
   name: Hải Phòng
+  verdict:
+    vi: Lần đầu vào top 1.000 thế giới, ở hạng 765 theo StartupBlink. Giá trị hệ sinh thái 23 tỷ USD đi cùng một thương vụ lớn là VinFast. Hoạt động khởi nghiệp còn mỏng, với 7 startup và chưa ghi nhận khoản đầu tư nào giai đoạn 2017–2025.
+    en: In the global top 1,000 for the first time, at 765th according to StartupBlink. Its $23 billion ecosystem value comes with one very large exit, VinFast. Startup activity is still thin, with 7 startups and no recorded funding from 2017 to 2025.
   url: https://www.startupblink.com/startup-ecosystem/hai-phong-vn
   national_rank: 4
   global_rank: 765
