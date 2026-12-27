@@ -5,6 +5,10 @@ type: company
 categories:
 - Tổ chức khoa học và công nghệ
 address: 1, Huỳnh Văn Nghệ, Phường Phú Lợi, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67630
+- 10.98398
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

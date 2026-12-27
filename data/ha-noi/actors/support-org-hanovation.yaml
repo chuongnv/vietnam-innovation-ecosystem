@@ -14,6 +14,10 @@ categories:
 founded: 2026
 website: https://hanovation.vn
 address: 46 Trần Hưng Đạo, phường Cửa Nam, Hà Nội
+coordinates:
+- 105.85283
+- 21.02092
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Công ty cổ phần có vốn nhà nước chi phối do UBND TP Hà Nội và cổ đông góp vốn; được công nhận Trung tâm ĐMST thành phố từ 01/12/2026. Hạt nhân điều phối hệ sinh thái ĐMST Thủ đô; tập trung bán dẫn, AI, an ninh mạng, UAV, công nghệ lượng tử.
   en: State-majority joint-stock company set up by Hanoi People's Committee and shareholders, recognised as the city innovation centre from 1 Dec 2026; coordinates the capital's innovation ecosystem, focusing on semiconductors, AI, cybersecurity, UAV and quantum.

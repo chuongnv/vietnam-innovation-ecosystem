@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 132, Nguyễn Văn Lương, Phường Gò Vấp, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67772
+- 10.83860
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về kinh doanh, quản trị, khoa học giáo dục và nghệ thuật phát thanh - truyền hình; tổ chức hội thảo, tư vấn, chuyển giao thành quả nghiên cứu và tập huấn chuyên môn.'
   en: 'Centre researching business and management, educational science and radio and television arts; it organises seminars and provides consulting, transfer of research results and professional training.'

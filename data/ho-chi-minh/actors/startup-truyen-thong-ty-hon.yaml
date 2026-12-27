@@ -9,6 +9,10 @@ sectors:
 founded: 2017
 website: https://tyhon.vn
 address: Số 555 Nguyễn An Ninh, phường Nguyễn An Ninh, TP.Vũng Tàu
+coordinates:
+- 107.08204
+- 10.36937
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2017; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2017; stage: startup.'

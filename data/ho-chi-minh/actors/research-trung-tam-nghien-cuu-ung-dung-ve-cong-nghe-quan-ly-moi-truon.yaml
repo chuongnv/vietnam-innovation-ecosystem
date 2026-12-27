@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 45, Nguyễn Khắc Nhu, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.69306
+- 10.76350
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng về công nghệ, quản lý môi trường và cấp thoát nước; cung cấp dịch vụ đánh giá tác động môi trường, thiết kế, lắp đặt, vận hành hệ thống xử lý ô nhiễm, phân tích chất lượng nước, khí, chất thải và tư vấn môi trường.'
   en: 'An applied research centre in environmental technology and management, water supply and drainage; it provides environmental impact assessment, design, installation and operation of pollution treatment systems, analysis of water, air and waste, and environmental consulting.'

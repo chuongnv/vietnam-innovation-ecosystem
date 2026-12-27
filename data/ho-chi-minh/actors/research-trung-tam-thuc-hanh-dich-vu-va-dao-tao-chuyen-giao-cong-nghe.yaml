@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 98, Ngô Tất Tố, TP. Hồ Chí Minh
+coordinates:
+- 106.71125
+- 10.79246
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng trong công nghệ thông tin, xây dựng và điện tử – viễn thông; sản xuất thử từ kết quả nghiên cứu, thực hành, tư vấn, chuyển giao công nghệ và bồi dưỡng chuyên môn.'
   en: 'A centre doing applied research in IT, construction and electronics and telecommunications; it pilots research outputs and provides practical training, consulting, technology transfer and professional courses.'

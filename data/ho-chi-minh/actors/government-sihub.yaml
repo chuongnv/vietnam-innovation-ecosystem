@@ -15,6 +15,10 @@ founded: 2016
 website: https://sihub.gov.vn/
 contact_email: sihub@tphcm.gov.vn
 address: 123 Trương Định, phường Xuân Hòa, TP.HCM
+coordinates:
+- 106.68608
+- 10.78075
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Đơn vị thuộc Sở KH&CN TP.HCM, kết nối nguồn lực hệ sinh thái khởi nghiệp đổi mới sáng tạo của thành phố; cung cấp đào tạo, tư vấn, kết nối đầu tư, truyền thông, không gian làm việc; vận hành nền tảng HOIP.
   en: A unit under the Ho Chi Minh City Department of Science and Technology connecting resources for the city's innovative startup ecosystem; provides training, consulting, investment connection, media and workspace; operates the HOIP platform.

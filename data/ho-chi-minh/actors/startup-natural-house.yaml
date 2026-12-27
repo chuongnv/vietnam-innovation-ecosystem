@@ -8,6 +8,10 @@ sectors:
 - health
 founded: 2019
 address: 60 Nguyễn Thông, phường Nhiêu Lộc, TP. Hồ Chí Minh
+coordinates:
+- 106.68124
+- 10.78012
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực hóa, dược phẩm; thành lập năm 2019; giai đoạn Đầu tư Hạt nhân.'
   en: 'Profile on HOIP – sectors: chemicals, pharmaceuticals; founded in 2019; stage: seed investment.'

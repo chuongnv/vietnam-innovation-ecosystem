@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 479/27, Quốc lộ 13, Phường Hiệp Bình Phước, Thành phố Thủ Đức
+coordinates:
+- 106.71729
+- 10.84552
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về quản trị kinh doanh; cung cấp dịch vụ tư vấn, phổ biến thông tin khoa học – công nghệ và đào tạo nâng cao nghiệp vụ chuyên môn.'
   en: 'Institute doing applied research in business administration; offers consulting, science and technology information and professional upskilling.'

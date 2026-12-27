@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: Số 3, Công Trường Quốc Tế, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69523
+- 10.78259
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Trường Đại học Quản lý và Công nghệ TP.HCM, nghiên cứu ứng dụng công nghệ thông tin, tự động hóa cho đô thị thông minh như nền tảng thử nghiệm mở, dữ liệu mở, IoT, trí tuệ nhân tạo và an ninh mạng; tư vấn, chuyển giao và bồi dưỡng chuyên môn.'
   en: 'An institute under the University of Management and Technology Ho Chi Minh City applying IT and automation to smart cities, including open testbeds, open data, IoT, artificial intelligence and cybersecurity; it provides consulting, transfer and training.'

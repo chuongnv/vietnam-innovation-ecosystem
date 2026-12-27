@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 185, Lý Chính Thắng, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68332
+- 10.78192
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu ứng dụng về kỹ thuật điện – điện tử, tự động hóa, hệ thống điều khiển, giám sát và phần mềm; sản xuất thử, kinh doanh sản phẩm nghiên cứu, tư vấn và chuyển giao kết quả.'
   en: 'An institute conducting applied research in electrical and electronic engineering, automation, control and monitoring systems, and software; it pilots and sells research products and provides consulting and transfer of results.'

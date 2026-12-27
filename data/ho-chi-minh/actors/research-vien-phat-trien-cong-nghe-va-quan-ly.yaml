@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện phát triển
 address: 61-63, Hồ Hảo Hớn, Phường Cầu Ông Lãnh, TP. Hồ Chí Minh
+coordinates:
+- 106.69176
+- 10.76178
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học trong công nghệ sinh học (xử lý, xúc tác sinh học, lên men), công nghệ phần mềm, kỹ thuật cơ khí và quản trị kinh doanh; cung cấp tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và bồi dưỡng chuyên môn.'
   en: 'Institute doing applied research in bioprocessing, biocatalysis and fermentation, software engineering, mechanical engineering and business administration; offers consulting, transfer of research results, scientific information and professional training.'

@@ -5,6 +5,10 @@ type: company
 categories:
 - Doanh nghiệp khoa học và công nghệ
 address: 52/1 Đường 265, Phường Tăng Nhơn Phú, TP. Hồ Chí Minh
+coordinates:
+- 106.78501
+- 10.84644
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

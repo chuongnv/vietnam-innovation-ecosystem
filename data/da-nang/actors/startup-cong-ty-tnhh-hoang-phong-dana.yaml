@@ -9,6 +9,10 @@ type: startup
 status: active
 website: https://medoan.vn/
 address: 365 29th March Street, Đà Nẵng
+coordinates:
+- 108.22584
+- 16.01318
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Mệ Đoan: sản phẩm nguyên chất bán trực tuyến.'
   en: 'Me Doan: pure products sold online.'

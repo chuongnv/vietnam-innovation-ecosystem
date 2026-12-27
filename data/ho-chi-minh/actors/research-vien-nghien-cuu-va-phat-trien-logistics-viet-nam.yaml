@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: 3, Nguyễn Tất Thành, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70645
+- 10.76735
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu và phát triển công nghệ, kỹ thuật ứng dụng trong logistics, sản xuất thử nghiệm sản phẩm từ nghiên cứu và cung cấp dịch vụ tư vấn, thông tin khoa học, bồi dưỡng nghiệp vụ logistics.'
   en: 'An institute researching and developing applied technologies and techniques for logistics, producing pilot products from its research and offering consulting, scientific information and professional logistics training.'

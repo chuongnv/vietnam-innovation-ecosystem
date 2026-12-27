@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 2, Trần Quý Khoách, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68956
+- 10.79349
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về thiết kế và mỹ thuật ứng dụng, gồm thiết kế sản phẩm, đồ họa, nội ngoại thất, thời trang và truyền thông; tổ chức hội thảo, tư vấn, bồi dưỡng chuyên môn và phát triển tư liệu học tập in ấn, điện tử.'
   en: 'An institute researching design and applied arts, including product, graphic, interior, fashion and communication design; it organises workshops, provides consulting and professional training, and develops printed and digital learning materials.'

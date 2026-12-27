@@ -10,6 +10,10 @@ sectors:
 - commerce
 founded: 2025
 address: 69/2 đường 59 - Phường An Hội Tây - TPHCM, Vietnam
+coordinates:
+- 106.65160
+- 10.85364
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Dự án phát triển nền tảng thương mại điện tử ứng dụng Web3/blockchain, cho phép truy xuất nguồn gốc thực phẩm và mua bán thực phẩm trực tuyến.'
   en: 'A project developing a Web3/blockchain e-commerce platform that enables food traceability and online food purchasing.'

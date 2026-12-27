@@ -11,6 +11,10 @@ sectors:
 - commerce
 founded: 2024
 address: 66 Nguyễn Bá Tuyển, Phường Bảy Hiền, Tp. HCM
+coordinates:
+- 106.64800
+- 10.79864
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Nền tảng đặt lịch trực tuyến kết nối khách hàng với doanh nghiệp dịch vụ, hỗ trợ doanh nghiệp quản lý lịch hẹn và dịch vụ.'
   en: 'An online booking platform connecting customers with service businesses and helping those businesses manage appointments and services.'

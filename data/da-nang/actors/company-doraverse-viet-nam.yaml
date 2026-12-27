@@ -11,6 +11,10 @@ description:
 tax_code: '0402278478'
 contact_email: "support@doraverse.com"
 address: "433 Nguyễn Hữu Thọ, phường Cẩm Lệ, Đà Nẵng"
+coordinates:
+- 108.20960
+- 16.03478
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 products:
 - name: "AI Cowork"
   summary:

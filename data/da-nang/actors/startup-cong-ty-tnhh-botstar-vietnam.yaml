@@ -10,6 +10,10 @@ sectors:
 status: inactive
 website: https://botstar.com/
 address: 219 Han Thuyen, Đà Nẵng
+coordinates:
+- 108.21378
+- 16.03891
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Nền tảng chatbot đa kênh với trình thiết kế luồng hội thoại trực quan.
   en: A multichannel chatbot platform with a visual conversation flow designer.

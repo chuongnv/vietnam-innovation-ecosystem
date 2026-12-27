@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 35, Nguyễn Thông, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68466
+- 10.77798
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Vườn ươm trực thuộc Ban Quản lý Khu Công nghệ cao TP.HCM, cung cấp dịch vụ ươm tạo và đào tạo khởi nghiệp cho doanh nghiệp công nghệ cao, hỗ trợ thương mại hóa sản phẩm, chuyển giao công nghệ và kết nối với quỹ đầu tư, ngân hàng, trường, viện.'
   en: 'An incubator under the Management Board of Saigon Hi-Tech Park, providing incubation and startup training for high-tech companies, supporting product commercialisation and technology transfer, and connecting them with investment funds, banks, universities and institutes.'

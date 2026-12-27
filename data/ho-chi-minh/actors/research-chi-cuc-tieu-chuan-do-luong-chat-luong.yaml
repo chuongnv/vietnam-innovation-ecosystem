@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 263, Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68850
+- 10.78101
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Cơ quan quản lý nhà nước về tiêu chuẩn, đo lường, chất lượng tại TP.HCM, trực thuộc Sở Khoa học và Công nghệ; thực hiện kiểm định, hiệu chuẩn phương tiện đo, thử nghiệm và chứng nhận sản phẩm, hàng hóa, đồng thời tư vấn về tiêu chuẩn, năng suất và rào cản kỹ thuật (TBT).'
   en: 'HCMC''s standards, metrology and quality agency under the Department of Science and Technology; it verifies and calibrates measuring instruments, tests and certifies products and goods, and advises on standards, productivity and technical barriers to trade (TBT).'

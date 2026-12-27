@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 143/4D/19, Ung Văn Khiêm, Phường Bình Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.71335
+- 10.80924
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng về xử lý chất thải, quan trắc ô nhiễm, địa kỹ thuật, tài nguyên rừng, nước, hải dương học, đa dạng sinh học và quy hoạch đô thị, nông thôn; cung cấp tư vấn, chuyển giao công nghệ và bồi dưỡng.'
   en: 'Centre researching and applying waste treatment, pollution monitoring, geotechnics, forest and water resources, oceanography, biodiversity and urban and rural planning; it provides consulting, technology transfer and training.'

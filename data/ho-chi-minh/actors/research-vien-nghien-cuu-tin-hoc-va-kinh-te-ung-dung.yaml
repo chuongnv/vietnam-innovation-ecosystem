@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: 1, Công trường quốc tế, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69599
+- 10.78230
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học trong hai mảng quản trị kinh doanh và công nghệ phần mềm; cung cấp tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và bồi dưỡng chuyên môn.'
   en: 'Institute doing applied research in business administration and software engineering; offers consulting, transfer of research results, scientific information and professional training.'

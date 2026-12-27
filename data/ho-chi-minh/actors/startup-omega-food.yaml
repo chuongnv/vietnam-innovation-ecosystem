@@ -9,6 +9,10 @@ sectors:
 - agrifood
 founded: 2021
 address: Tầng 4, Tòa Nhà Plaza, 207 Lê Hồng Phong, phường 8, Tp.Vũng Tàu
+coordinates:
+- 107.08914
+- 10.35206
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực F&B, chế biến, chế tạo; thành lập năm 2021; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: F&B, processing, manufacturing; founded in 2021; stage: startup.'

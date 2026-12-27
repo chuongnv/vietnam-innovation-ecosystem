@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 24, Đường 40, Phường An Khánh, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.72655
+- 10.81383
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện trực thuộc Trường Đại học Kinh tế TP.HCM, nghiên cứu về kiến trúc, xây dựng, hạ tầng đô thị, giao thông, tự động hóa và hệ thống thông tin – viễn thông phục vụ đô thị thông minh; cung cấp tư vấn, chuyển giao công nghệ và xây dựng cơ sở dữ liệu.'
   en: 'An institute under the University of Economics Ho Chi Minh City (UEH) researching architecture, construction, urban infrastructure, transport, automation and ICT for smart cities; it provides consulting, technology transfer and database development.'

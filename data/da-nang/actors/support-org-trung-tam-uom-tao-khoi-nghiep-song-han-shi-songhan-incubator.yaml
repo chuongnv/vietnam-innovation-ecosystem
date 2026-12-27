@@ -11,6 +11,10 @@ status: active
 website: https://songhan.vn/
 contact_email: info@songhan.vn
 address: 179 Trần Hưng Đạo, Đà Nẵng
+coordinates:
+- 108.22911
+- 16.07841
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 legal_name: "Công ty Cổ phần Trung tâm Ươm tạo Khởi nghiệp Sông Hàn"
 description:
   vi: "Vườn ươm hỗ trợ startup hoàn thiện mô hình kinh doanh, chuẩn hóa tài chính và gọi vốn; tư vấn cho doanh nghiệp vừa và nhỏ. Có chương trình Her Mentor 2026 cho phụ nữ khởi nghiệp."

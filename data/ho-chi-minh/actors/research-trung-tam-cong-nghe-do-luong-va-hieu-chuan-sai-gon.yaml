@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 151, Nguyễn Hữu Tiến, Phường Tây Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.62351
+- 10.81230
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Công ty CP Công nghệ Đo lường Sài Gòn, nghiên cứu về đo lường, hiệu chuẩn; cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm và bảo trì, sửa chữa phương tiện đo, thiết bị thử nghiệm.'
   en: 'Centre under Saigon Measurement Technology JSC, researching metrology and calibration; it provides verification, calibration and testing of measuring instruments, plus maintenance and repair of measuring and testing equipment.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 287B, Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68550
+- 10.77841
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu ứng dụng về toán học, khoa học máy tính, hệ thống thông tin, viễn thông, phần cứng và phần mềm; đồng thời nhận tư vấn, chuyển giao thành quả, cung cấp thông tin khoa học và tập huấn chuyên môn.'
   en: 'Institute doing applied research in mathematics, computer science, information systems, telecommunications, hardware and software; it also offers consulting, transfer of results, scientific information and professional training.'

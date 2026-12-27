@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 93, Tân Kỳ Tân Quý, Phường Tây Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.63356
+- 10.80352
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về thực phẩm, hóa học, sinh học và vật liệu, cung cấp dịch vụ phân tích, kiểm nghiệm hóa lý và vi sinh cho thực phẩm, môi trường và vật liệu, đồng thời tư vấn, chuyển giao công nghệ và tổ chức hội thảo, tập huấn.'
   en: 'A research centre in food, chemistry, biology and materials that provides physico-chemical and microbiological testing of food, environmental and material samples, as well as consulting, technology transfer, seminars and training.'

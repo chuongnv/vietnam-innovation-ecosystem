@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 17, Nguyễn Hữu Cảnh, Phường Bình An, TP. Hồ Chí Minh
+coordinates:
+- 106.94685
+- 10.79444
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Viện nghiên cứu và phát triển công nghệ trong xã hội học và kỹ thuật cơ khí, chế tạo máy; sản xuất thử nghiệm sản phẩm từ nghiên cứu, tổ chức hội thảo, tư vấn, chuyển giao và tập huấn chuyên môn.'
   en: 'An institute doing research and technology development in sociology and mechanical and machine engineering; it produces pilot products from its research and provides conferences, consulting, technology transfer and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 360C, Bến Vân Đồn, TP. Hồ Chí Minh
+coordinates:
+- 106.69047
+- 10.75477
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về kinh tế, thương mại, sở hữu trí tuệ và mô hình quản trị doanh nghiệp; hỗ trợ thương mại hóa kết quả nghiên cứu thông qua xúc tiến thương mại, đánh giá, môi giới, chuyển giao công nghệ và đại diện, tư vấn sở hữu trí tuệ.'
   en: 'A centre researching economics, trade, intellectual property and business governance models; it supports commercialisation of research results through trade promotion, technology assessment, brokerage and transfer, and IP representation and consulting.'

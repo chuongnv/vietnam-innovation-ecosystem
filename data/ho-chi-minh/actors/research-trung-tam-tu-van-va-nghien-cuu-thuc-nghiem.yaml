@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 2, Trường Sa, Phường Gia Định, TP. Hồ Chí Minh
+coordinates:
+- 106.70603
+- 10.79265
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu thực nghiệm về thủy lợi, thủy điện, kỹ thuật sông – biển, cấp thoát nước, phòng chống thiên tai và hạ tầng giao thông; tư vấn thiết kế, thẩm định, giám sát thi công, kiểm tra chất lượng công trình và tổ chức hội thảo, đào tạo.'
   en: 'Centre doing experimental research on irrigation, hydropower, water supply and drainage, river and coastal engineering, disaster prevention and transport infrastructure; it offers design, appraisal, construction supervision, quality inspection, seminars and training.'

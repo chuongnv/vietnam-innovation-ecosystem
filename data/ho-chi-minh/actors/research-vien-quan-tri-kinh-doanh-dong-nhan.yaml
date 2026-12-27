@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 198, Nguyễn Đình Chính, TP. Hồ Chí Minh
+coordinates:
+- 106.67356
+- 10.79356
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

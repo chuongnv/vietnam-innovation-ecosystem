@@ -8,6 +8,10 @@ sectors:
 - climate
 founded: 2025
 address: 24/15/8 Miếu Gò Xoài, phường Bình Hưng Hòa, Thành phố HCM
+coordinates:
+- 106.61041
+- 10.78008
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực môi trường; thành lập năm 2025; giai đoạn Ý tưởng.'
   en: 'Profile on HOIP – sector: environment; founded in 2025; stage: idea.'

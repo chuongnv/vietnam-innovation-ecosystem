@@ -9,6 +9,10 @@ sectors:
 founded: 2024
 website: https://saty.vn
 address: Tầng 12 - Tháp A2, Tòa nhà Viettel, 285 Cách Mạng Tháng Tám, Phường 12, Quận 10, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.67982
+- 10.77854
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2024; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2024; stage: startup.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 124, Huỳnh Tấn Phát, Phường Tân Thuận, TP. Hồ Chí Minh
+coordinates:
+- 106.72621
+- 10.75468
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về kinh tế số, chuyển đổi số và số hóa tài sản; tư vấn cho tổ chức, doanh nghiệp về ứng dụng công nghệ số, dữ liệu, số hóa và quản lý tài sản số, đồng thời ươm tạo doanh nghiệp số và tập huấn nhân lực.'
   en: 'Centre researching digital transformation, the digital economy and asset digitisation; it advises organisations and businesses on digital technology, data, digitisation and digital asset management, incubates digital firms and trains staff.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 41-43, Võ Văn Tần, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69185
+- 10.77813
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về kinh doanh, quản trị kinh doanh và quan hệ sản xuất kinh doanh; tổ chức hội thảo, tư vấn, đánh giá nhiệm vụ KH&CN và mở các khóa bồi dưỡng ngắn hạn cho tổ chức, cá nhân.'
   en: 'An institute researching business, business management and production relations; it organises workshops, provides consulting and evaluation of S&T projects, and runs short professional courses for organisations and individuals.'

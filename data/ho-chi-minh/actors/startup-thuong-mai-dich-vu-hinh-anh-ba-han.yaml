@@ -9,6 +9,10 @@ sectors:
 - marketing
 founded: 2009
 address: 100 Trần Lựu, Phường An Phú, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.74064
+- 10.79388
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực truyền thông, giải trí, khác; thành lập năm 2009; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: media, entertainment, other; founded in 2009; stage: startup.'

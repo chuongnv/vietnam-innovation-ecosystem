@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: Số 01 Lý Thường Kiệt, Phường Tân Sơn Nhất, TP. Hồ Chí Minh
+coordinates:
+- 106.65324
+- 10.79164
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Bệnh viện Thống Nhất, nghiên cứu khoa học trong lĩnh vực y, dược và sức khỏe; tổ chức đào tạo, tập huấn chuyên môn và hội nghị, hội thảo y khoa.'
   en: 'Centre of Thong Nhat Hospital conducting research in medicine, pharmacy and health; it organises professional training, workshops and medical conferences.'

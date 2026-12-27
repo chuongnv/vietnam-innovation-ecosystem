@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 58/17, Trần Văn Dư, Phường Tân Bình, Thành phố Hồ Chí Minh
+coordinates:
+- 106.64461
+- 10.80728
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng công nghệ năng lượng và các loại nhiên liệu ngoài dầu khí; bên cạnh đó nhận tư vấn, chuyển giao công nghệ, phổ biến thông tin và tập huấn chuyên môn cho lĩnh vực này.'
   en: 'Centre researching and applying energy technologies and non-petroleum fuels; it also provides consulting, technology transfer, information and professional training in this field.'

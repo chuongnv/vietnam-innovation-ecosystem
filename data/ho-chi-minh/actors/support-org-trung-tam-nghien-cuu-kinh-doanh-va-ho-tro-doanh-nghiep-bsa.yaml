@@ -10,6 +10,10 @@ categories:
 - Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)
 founded: 2007
 address: 163, Pasteur, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69284
+- 10.78328
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 region: ho-chi-minh
 verification:
   level: unverified

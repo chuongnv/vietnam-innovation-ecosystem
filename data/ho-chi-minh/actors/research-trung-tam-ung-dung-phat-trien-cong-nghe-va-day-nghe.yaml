@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 30, Đường số 03, Phường An Khánh, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.73439
+- 10.79521
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về bất động sản, đất đai, tài nguyên nước và khoáng sản, môi trường, địa chất, khí tượng thủy văn, đo đạc bản đồ và biển đảo; khảo sát, thiết kế, giám sát công trình đo đạc và xây dựng cơ sở dữ liệu GIS, tài nguyên môi trường.'
   en: 'Centre researching land, real estate, water and mineral resources, geology, environment, hydro-meteorology, surveying and mapping, and seas and islands; it surveys, designs and supervises surveying works and builds GIS and environmental databases.'

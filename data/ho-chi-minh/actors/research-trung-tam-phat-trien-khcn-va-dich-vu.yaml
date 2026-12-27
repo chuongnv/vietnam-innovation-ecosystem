@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 12, Nam Kỳ Khởi Nghĩa, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70224
+- 10.76856
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng công nghệ trong vật lý, điện – điện tử, viễn thông, môi trường và năng lượng; sản xuất thử, chuyển giao công nghệ và cung cấp tư vấn, thông tin, đào tạo chuyên môn.'
   en: 'A centre doing applied research in physics, electrical engineering and electronics, telecoms, environment and energy; it pilots and transfers technology and provides consulting, information and training.'

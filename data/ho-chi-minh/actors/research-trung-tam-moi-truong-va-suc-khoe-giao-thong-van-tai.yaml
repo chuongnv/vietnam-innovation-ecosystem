@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 518/11, Võ Văn Kiệt, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.70015
+- 10.76553
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Trung tâm trực thuộc Hội Môi trường Giao thông vận tải Việt Nam, nghiên cứu y học lao động, vệ sinh môi trường, sức khỏe nghề nghiệp và HIV/AIDS trong ngành giao thông vận tải; tư vấn, tổ chức hội thảo và tham gia đào tạo.'
   en: 'Centre under the Vietnam Transport Environment Association researching occupational medicine, environmental hygiene, occupational health and HIV/AIDS in the transport sector; it provides consulting, holds conferences and contributes to training.'

@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: Số 18, Đường Số 10, Phường Bình Phú, TP. Hồ Chí Minh
+coordinates:
+- 106.63193
+- 10.74427
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

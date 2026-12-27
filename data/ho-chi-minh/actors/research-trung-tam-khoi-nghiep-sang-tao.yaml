@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 123 Trương Định, Phường Xuân Hòa, Phường Vũng Tàu, TP. Hồ Chí Minh
+coordinates:
+- 106.68608
+- 10.78075
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Sở Khoa học và Công nghệ TP.HCM, hỗ trợ khởi nghiệp sáng tạo qua tư vấn kế hoạch kinh doanh, đào tạo ngắn hạn, tổ chức hội thảo, triển lãm, chợ công nghệ; nghiên cứu quản trị kinh doanh, tự động hóa, phần mềm và xây dựng cơ sở dữ liệu.'
   en: 'Centre under the HCMC Department of Science and Technology supporting innovative startups through business-plan advice, short courses, seminars, exhibitions and technology fairs; it also researches business management, automation and software and builds databases.'

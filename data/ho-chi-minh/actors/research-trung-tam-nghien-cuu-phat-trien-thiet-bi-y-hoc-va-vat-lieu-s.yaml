@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 55 Hồng Hà, Phường Tân Sơn Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.66992
+- 10.81398
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng thiết bị y học, vật liệu sinh học cấy ghép, cảm biến y học và polyme; sản xuất thử từ kết quả nghiên cứu, tư vấn, chuyển giao công nghệ và bồi dưỡng chuyên môn.'
   en: 'Centre researching and applying medical devices, implantable biomaterials, medical sensors and polymers; it pilot-produces research outputs and provides consulting, technology transfer and professional training.'

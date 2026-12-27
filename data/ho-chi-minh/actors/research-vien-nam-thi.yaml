@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 129B, Võ Văn Tần, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68941
+- 10.77533
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu ứng dụng về ngôn ngữ, văn học, nghệ thuật, lịch sử, khảo cổ, xã hội học và giáo dục; tổ chức sự kiện, hội thảo, trưng bày, triển lãm và bảo tồn các giá trị văn hóa vật thể, phi vật thể.'
   en: 'An institute conducting applied research in linguistics, literature, arts, history, archaeology, sociology and education; it organises events, conferences and exhibitions and works on conserving tangible and intangible cultural heritage.'

@@ -10,6 +10,10 @@ sectors:
 founded: 2025
 website: https://vi-law-legis-ai-1.vercel.app/
 address: 65 Đường Phạm Ngũ Lão phường Bến Thành, TP.HCM
+coordinates:
+- 106.69295
+- 10.76853
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, dịch vụ; thành lập năm 2025; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sectors: software, IT, services; founded in 2025; stage: minimum viable product (MVP).'

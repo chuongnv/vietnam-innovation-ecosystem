@@ -9,6 +9,10 @@ sectors:
 - fintech
 founded: 2025
 address: 267 Lý Thường Kiệt, Phường 15, Quận 11, TP.HCM
+coordinates:
+- 106.65698
+- 10.77334
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực dịch vụ; thành lập năm 2025; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sector: services; founded in 2025; stage: minimum viable product (MVP).'

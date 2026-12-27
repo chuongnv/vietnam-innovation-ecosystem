@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 314, Trường Chinh, Phường Tân Bình, Thành phố Hồ Chí Minh
+coordinates:
+- 106.64353
+- 10.79828
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng công nghệ xử lý chất thải, quan trắc, kiểm soát ô nhiễm, sản xuất sạch, tái chế và năng lượng, nhiên liệu ngoài dầu khí; cung cấp tư vấn, chuyển giao kết quả nghiên cứu và bồi dưỡng.'
   en: 'Centre researching and applying waste treatment, pollution monitoring and control, cleaner production, recycling, and energy and non-petroleum fuel technologies; it provides consulting, transfer of research results and training.'

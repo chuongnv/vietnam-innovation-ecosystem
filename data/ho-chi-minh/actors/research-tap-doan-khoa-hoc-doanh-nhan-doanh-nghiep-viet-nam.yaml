@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 207/3, Hồ Học Lãm, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.61313
+- 10.71664
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Tổ chức KH&CN trực thuộc Liên hiệp Khoa học Kinh tế - Đô thị Nam bộ, nghiên cứu về doanh nhân, doanh nghiệp và khởi nghiệp; tư vấn chính sách, đánh giá tín nhiệm doanh nghiệp, ươm tạo doanh nghiệp KH&CN và đào tạo doanh nhân.'
   en: 'S&T organisation under the Southern Economic-Urban Science Union, researching entrepreneurs, businesses and startups; it provides policy advice, business credit rating, incubation of S&T enterprises and entrepreneur training.'

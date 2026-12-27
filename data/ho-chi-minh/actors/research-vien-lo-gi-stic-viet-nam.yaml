@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 561A, Điện Biên Phủ, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh
+coordinates:
+- 106.71849
+- 10.79989
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu khoa học, công nghệ về logistics; cung cấp các dịch vụ như tư vấn, chuyển giao kết quả, phổ biến thông tin và nâng cao nghiệp vụ cho người làm chuyên môn.'
   en: 'Institute conducting science and technology research on logistics; offers consulting, transfer of research results, information dissemination and professional upskilling.'

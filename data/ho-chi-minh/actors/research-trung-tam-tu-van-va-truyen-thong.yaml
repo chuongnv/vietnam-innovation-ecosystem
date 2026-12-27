@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 32E, Cao Bá Nhạ, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.68989
+- 10.76283
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm cung cấp dịch vụ tư vấn, tập huấn nghiệp vụ và truyền thông, thông tin, thư viện trong lĩnh vực khoa học công nghệ và quản lý.'
   en: 'A centre providing consulting, professional training and communication, information and library services in science, technology and management.'

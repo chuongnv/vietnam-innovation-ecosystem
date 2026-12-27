@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 97, Đặng Dung, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68878
+- 10.79228
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về kinh doanh, quản trị, hệ thống thông tin – truyền thông, kỹ thuật xây dựng và hạ tầng đô thị; sản xuất thử, kinh doanh sản phẩm nghiên cứu, tổ chức hội thảo và tư vấn chuyển giao công nghệ.'
   en: 'An institute researching business and management, ICT systems, civil engineering and urban infrastructure; it pilots and sells research products, organises workshops and provides technology-transfer consulting.'

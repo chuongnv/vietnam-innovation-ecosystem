@@ -10,6 +10,10 @@ sectors:
 - marketing
 founded: 2025
 address: 37 Bế Văn Cấm, Tân Hưng, TP.HCM
+coordinates:
+- 106.71003
+- 10.74954
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, truyền thông, giải trí; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT, media, entertainment; founded in 2025; stage: startup.'

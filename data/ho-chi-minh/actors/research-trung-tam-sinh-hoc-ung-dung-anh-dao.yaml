@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 224, Nguyễn Hữu Thọ, Xã Hiệp Phước, Huyện Nhà Bè, Thành phố Hồ Chí Minh
+coordinates:
+- 106.73389
+- 10.65296
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng công nghệ gen, nhân giống cây trồng, công nghệ tế bào, enzym – protein và vi sinh phục vụ nông nghiệp; sản xuất thử sản phẩm nghiên cứu và cung cấp tư vấn, chuyển giao, bồi dưỡng chuyên môn.'
   en: 'A centre doing applied research in gene technology, plant propagation, cell, enzyme and protein technology and agricultural microbiology; it pilots research products and provides consulting, technology transfer and training.'

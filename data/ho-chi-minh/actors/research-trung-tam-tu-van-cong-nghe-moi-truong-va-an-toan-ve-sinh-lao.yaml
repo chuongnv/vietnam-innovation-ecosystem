@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 286/8A, Tô Hiến Thành, Phường Hòa Hưng, TP. Hồ Chí Minh
+coordinates:
+- 106.66465
+- 10.77772
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng về xử lý môi trường, tiết kiệm năng lượng và trang bị bảo hộ lao động; cung cấp thiết kế, giám sát công trình, đánh giá tác động môi trường, quan trắc, phân tích thí nghiệm và đào tạo về môi trường, an toàn lao động.'
   en: 'Centre doing applied research on environmental treatment, personal protective equipment and energy saving; it offers design consulting, construction supervision, monitoring, environmental impact assessment, lab analysis and training in environment and occupational safety.'

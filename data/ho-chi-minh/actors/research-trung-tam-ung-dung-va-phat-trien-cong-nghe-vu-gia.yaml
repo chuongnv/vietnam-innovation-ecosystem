@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 14, Đường B3, Phường Tây Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.62205
+- 10.81080
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, phát triển công nghệ xử lý chất thải, sản xuất sạch, tái chế, xử lý môi trường bằng phương pháp sinh học và năng lượng ngoài dầu khí; sản xuất thử, kinh doanh sản phẩm nghiên cứu và tư vấn, chuyển giao công nghệ.'
   en: 'A centre doing R&D on waste treatment, cleaner production, recycling, biological environmental treatment and non-petroleum energy; it pilots and sells research products and provides consulting and technology transfer.'

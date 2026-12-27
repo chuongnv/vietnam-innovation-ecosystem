@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 62A, Phạm Ngọc Thạch, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.69232
+- 10.78622
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu kỹ thuật điện, điện tử, tự động hóa và cơ khí; cung cấp dịch vụ thử nghiệm, kiểm định, hiệu chuẩn phương tiện đo, giám định hàng hóa, chứng nhận hệ thống quản lý và sản phẩm, mã số mã vạch.'
   en: 'Centre researching electrical, electronic, automation and mechanical engineering; it provides testing, verification and calibration of measuring instruments, goods inspection, management-system and product certification, and barcode services.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 207/3, Hồ Học Lãm, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.61313
+- 10.71664
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Liên hiệp các tổ chức KH&CN, quản lý nhiều đơn vị nghiên cứu trực thuộc trong nhiều lĩnh vực từ kỹ thuật, kinh tế đến xã hội; cung cấp dịch vụ khảo sát, đo đạc, tư vấn đầu tư, thiết kế, giám sát công trình và đánh giá tác động môi trường.'
   en: 'Umbrella S&T union managing numerous affiliated research units across engineering, economics and social sciences; it provides surveying, mapping, investment consulting, construction design and supervision, and environmental impact assessment.'

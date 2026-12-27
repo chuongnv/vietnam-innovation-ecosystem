@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 207/3, Hồ Học Lãm, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.61313
+- 10.71664
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện trực thuộc Học viện Kinh tế – Năng lượng, nghiên cứu về doanh nhân và doanh nghiệp du lịch, khảo sát thị trường cho doanh nghiệp du lịch khởi nghiệp; cung cấp thông tin khoa học, đánh giá tín nhiệm và giám sát đề tài, dự án du lịch.'
   en: 'An institute under the Academy of Economics and Energy researching tourism entrepreneurs and enterprises and conducting market studies for tourism start-ups; it provides S&T information, credit-rating assessments and independent monitoring of tourism projects.'

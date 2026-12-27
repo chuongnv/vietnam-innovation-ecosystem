@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: Số 7, Đường C22, Phường Bảy Hiền, Thành phố Hồ Chí Minh
+coordinates:
+- 106.65026
+- 10.79866
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện trực thuộc Công ty TNHH Y sinh dược Pasteur, nghiên cứu đa lĩnh vực y sinh và dược như di truyền, sinh học phân tử, vi sinh, công nghệ tế bào, dược lý và thực phẩm chức năng; sản xuất thử sản phẩm và cung cấp chứng nhận, tư vấn, đào tạo.'
   en: 'An institute under Pasteur Biomedical Pharmaceutical Co., Ltd. researching biomedicine and pharmacy, including genetics, molecular biology, microbiology, cell technology, pharmacology and functional foods; it pilots products and offers certification, consulting and training.'

@@ -11,6 +11,10 @@ categories:
 website: https://199mih.vn
 linkedin: https://www.linkedin.com/company/199mih
 address: 216 Nguyễn Công Trứ, Đà Nẵng
+coordinates:
+- 108.23603
+- 16.06594
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Y tế số, dược, khởi nghiệp y khoa.
   en: Digital health, pharmaceuticals, medical startups.

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 35, Ung Văn Khiêm, Phường Bình Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.71388
+- 10.80900
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, triển khai hệ thống quản lý chất lượng; cung cấp dịch vụ chứng nhận hệ thống chất lượng và chứng nhận sản phẩm đạt tiêu chuẩn, phổ biến thông tin khoa học và bồi dưỡng nâng cao nghiệp vụ.'
   en: 'Institute researching and implementing quality management systems; offers quality system certification, product conformity certification, scientific information and professional upskilling.'

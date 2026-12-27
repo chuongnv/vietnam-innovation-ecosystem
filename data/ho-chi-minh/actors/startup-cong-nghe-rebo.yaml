@@ -8,6 +8,10 @@ sectors:
 - edu
 founded: 2024
 address: Tầng 6, Tòa nhà dầu khí, Số 2 đường 30-4, Phường Hoà Cường Bắc, Quận Hải Châu, Thành phố Đà Nẵng, Việt Nam
+coordinates:
+- 108.22068
+- 16.04084
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực giáo dục; thành lập năm 2024; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: education; founded in 2024; stage: startup.'

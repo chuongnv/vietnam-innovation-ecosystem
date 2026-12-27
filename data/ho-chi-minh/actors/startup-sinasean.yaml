@@ -8,6 +8,10 @@ sectors:
 - commerce
 founded: 2015
 address: Số 34, Đường Số 10, Khu Dân Cư Him Lam, Phường Tân Hưng, Quận 7, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.69691
+- 10.74233
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực dịch vụ; thành lập năm 2015; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: services; founded in 2015; stage: startup.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 67, Phan Sào Nam, TP. Hồ Chí Minh
+coordinates:
+- 106.64538
+- 10.78827
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, phát triển công nghệ quản lý và xử lý chất thải, sản xuất sạch, tái chế, phục hồi môi trường và quan trắc ô nhiễm; chuyển giao công nghệ, tư vấn, phân tích thí nghiệm và đào tạo.'
   en: 'Centre researching and developing technologies for waste management and treatment, cleaner production, recycling, environmental remediation and pollution monitoring; it provides technology transfer, consulting, laboratory analysis and training.'

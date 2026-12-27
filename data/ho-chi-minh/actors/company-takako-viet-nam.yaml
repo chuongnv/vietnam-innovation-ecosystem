@@ -7,6 +7,10 @@ categories:
 sectors:
 - deeptech
 address: 27, Đại lộ Độc Lập, VSIP, Phường Bình Hòa, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.73906
+- 10.88683
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

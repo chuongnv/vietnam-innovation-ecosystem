@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 156, Nam Kỳ Khởi Nghĩa, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69520
+- 10.77955
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Sở Công Thương TP.HCM, nghiên cứu về khuôn mẫu cùng công nghệ và vật liệu ngành nhựa, cao su; hỗ trợ doanh nghiệp, cung cấp thử nghiệm, kiểm định, chứng nhận chất lượng sản phẩm, thiết kế khuôn và đào tạo quản lý năng lượng.'
   en: 'Centre under the Ho Chi Minh City Department of Industry and Trade, researching plastics, rubber and mould technology; it supports businesses and offers testing, inspection, product quality certification, mould design and energy-management training.'

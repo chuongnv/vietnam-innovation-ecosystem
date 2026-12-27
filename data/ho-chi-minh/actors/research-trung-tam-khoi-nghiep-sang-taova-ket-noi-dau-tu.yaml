@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: Số 10, Đường D4, Phường Phú Thuận, TP. Hồ Chí Minh
+coordinates:
+- 106.73817
+- 10.73588
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Tổ chức KH&CN do cá nhân thành lập, đăng ký nghiên cứu hóa học, hóa dược, vật liệu sinh học, công nghệ thực phẩm, chế biến nông sản và quản trị kinh doanh; tư vấn sở hữu trí tuệ, chuyển giao công nghệ và tập huấn.'
   en: 'Privately founded S&T organisation registered for research in chemistry, pharmaceutical chemistry, biomaterials, food technology, agricultural processing and business management; it offers IP consulting, technology transfer and training.'

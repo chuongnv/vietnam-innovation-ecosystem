@@ -8,6 +8,10 @@ sectors:
 - health
 founded: 2024
 address: 85C Nguyễn Cư Trinh, P. Cầu Ông Lãnh, TP. HCM
+coordinates:
+- 106.69002
+- 10.76368
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Đơn vị chăm sóc sức khỏe đặt tại Công viên Phần mềm Quang Trung, phát triển nền tảng theo dõi sức khỏe kết hợp AI và đội ngũ y bác sĩ để hỗ trợ người dân quản lý sức khỏe trước, sau điều trị và cảnh báo sớm nguy cơ bệnh.'
   en: 'A healthcare provider based at Quang Trung Software City that develops a health-monitoring platform combining AI with medical staff to help people manage their health before and after treatment and flag disease risks early.'

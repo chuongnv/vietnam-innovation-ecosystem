@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 79, Trương Định, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.69456
+- 10.77342
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về hóa phân tích và quan trắc, kiểm soát ô nhiễm; cung cấp dịch vụ thử nghiệm chất lượng sản phẩm, kiểm định, hiệu chuẩn phương tiện đo, tư vấn xây dựng phòng thử nghiệm và đào tạo chuyên môn.'
   en: 'Centre researching analytical chemistry and pollution monitoring and control; it provides product quality testing, verification and calibration of measuring instruments, laboratory set-up consulting and professional training.'

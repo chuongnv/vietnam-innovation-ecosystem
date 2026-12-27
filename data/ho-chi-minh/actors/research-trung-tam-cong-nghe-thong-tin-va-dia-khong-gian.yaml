@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 244, Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68729
+- 10.78027
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Sở Khoa học và Công nghệ TP.HCM, phát triển cơ sở dữ liệu và phần mềm dựa trên GIS, viễn thám, định vị toàn cầu; lưu trữ, tích hợp, chia sẻ thông tin địa lý, tư vấn dịch vụ địa không gian và đào tạo.'
   en: 'Centre under the HCMC Department of Science and Technology developing databases and software based on GIS, remote sensing and GNSS; it stores, integrates and shares geographic information and provides geospatial consulting and training.'

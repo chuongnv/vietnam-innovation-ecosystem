@@ -5,6 +5,10 @@ type: startup
 sectors:
 - ai
 address: 179 Tran Hung Dao, Đà Nẵng
+coordinates:
+- 108.22911
+- 16.07841
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Giải pháp chuyển đổi số cho doanh nghiệp tại Việt Nam và châu Á.
   en: Digital transformation solutions for businesses in Vietnam and Asia.

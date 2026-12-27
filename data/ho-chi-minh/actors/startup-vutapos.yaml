@@ -9,6 +9,10 @@ sectors:
 - ai
 founded: 2020
 address: Tầng 3 Tòa nhà Giao Châu, Số 102A Lê Hồng Phong, phường 4, TP.Vũng Tàu
+coordinates:
+- 107.07879
+- 10.35921
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, dịch vụ; thành lập năm 2020; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT, services; founded in 2020; stage: startup.'

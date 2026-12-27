@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 57-59, Hồ Tùng Mậu, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70396
+- 10.77163
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Công ty Cổ phần Beta Edtech, nghiên cứu về kinh doanh, quản trị, kinh tế và tài chính ngân hàng; tư vấn xây dựng chiến lược, kế hoạch kinh doanh, tổ chức hội thảo và đào tạo chuyên môn về tài chính, kế toán, quản trị.'
   en: 'An institute under Beta Edtech JSC researching business, management, economics, and banking and finance; it advises on business strategy and planning, organises workshops and runs professional training in finance, accounting and management.'

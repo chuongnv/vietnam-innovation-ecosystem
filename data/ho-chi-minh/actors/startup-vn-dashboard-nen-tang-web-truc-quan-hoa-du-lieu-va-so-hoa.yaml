@@ -9,6 +9,10 @@ sectors:
 founded: 2025
 website: http://www.vndashboard.com
 address: 106 Nguyễn Văn Trỗi, F10, Q.Phú Nhuận, TPHCM
+coordinates:
+- 106.67334
+- 10.79723
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực khác; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: other; founded in 2025; stage: startup.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 39, Bến Vân Đồn, TP. Hồ Chí Minh
+coordinates:
+- 106.70333
+- 10.76666
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu các vấn đề kinh doanh, quản trị và giáo dục liên quan đến sở hữu trí tuệ; dịch vụ gồm tư vấn sở hữu trí tuệ (không gồm thủ tục xác lập, bảo hộ quyền), hỗ trợ chuyển giao công nghệ, định giá tài sản trí tuệ và công nghệ, tập huấn chuyên môn.'
   en: 'Institute researching business, management and education issues related to intellectual property; services include IP consulting (excluding registration and enforcement procedures), technology transfer support, valuation of IP assets and technology, and professional training.'

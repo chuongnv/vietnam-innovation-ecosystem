@@ -9,6 +9,10 @@ sectors:
 founded: 2024
 website: https://wiintek.com/
 address: 183c Nguyễn Văn Đậu, Phường Bình Lợi Trung, TP.HCM
+coordinates:
+- 106.69164
+- 10.81168
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Doanh nghiệp phần mềm phát triển Aquanets, hệ thống quản lý sản xuất nuôi trồng thủy sản trên nền tảng đám mây, dùng IoT, dữ liệu lớn và AI để theo dõi chất lượng nước, sức khỏe vật nuôi, thức ăn và chi phí.'
   en: 'A software company developing Aquanets, a cloud-based aquaculture production management system that uses IoT, big data and AI to track water quality, stock health, feed and costs.'

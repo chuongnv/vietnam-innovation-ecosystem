@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 224A, Hồ Văn Huê, Phường Đức Nhuận, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67799
+- 10.80516
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu tâm lý học và giáo dục học, cung cấp dịch vụ tư vấn tâm lý, giáo dục, hôn nhân – gia đình và bồi dưỡng chuyên môn.'
   en: 'A centre researching psychology and pedagogy, offering counselling on psychology, education, marriage and family, and professional training.'

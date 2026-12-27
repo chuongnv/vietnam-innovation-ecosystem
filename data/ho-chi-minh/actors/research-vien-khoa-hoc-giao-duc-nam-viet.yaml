@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 212/21, Nguyễn Văn Nguyễn, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68714
+- 10.79333
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học trong giáo dục và công nghệ phần mềm; cung cấp các dịch vụ khoa học – công nghệ như tư vấn, chuyển giao kết quả, phổ biến thông tin và tập huấn chuyên môn.'
   en: 'Institute doing applied research in education science and software engineering; provides S&T services such as consulting, transfer of research results, information dissemination and professional training.'

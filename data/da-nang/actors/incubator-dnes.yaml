@@ -16,6 +16,10 @@ status: active
 website: https://dnes.vn/
 contact_email: info@dnes.vn
 address: 179 Trần Hưng Đạo, Đà Nẵng
+coordinates:
+- 108.22911
+- 16.07841
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Vườn ươm đối tác công tư; AI Builder Hackathon cùng Ecomdy (5/2026).
   en: Public-private partnership incubator; AI Builder Hackathon with Ecomdy (May 2026).

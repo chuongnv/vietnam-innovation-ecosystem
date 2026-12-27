@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 236B, Lê Văn Sỹ, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66669
+- 10.79578
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về tài nguyên và môi trường; cung cấp tư vấn dự án, chuyển giao công nghệ, phân tích mẫu, điều tra, kiểm kê, quy hoạch, đo đạc, định giá trong các mảng đất đai, địa chất, môi trường, khí tượng thủy văn, trắc địa bản đồ.'
   en: 'Centre researching natural resources and environment; it provides project consulting, technology transfer, laboratory analysis, surveys, inventories, planning, measurement and valuation in land, environment, geology, surveying and mapping, and hydro-meteorology.'

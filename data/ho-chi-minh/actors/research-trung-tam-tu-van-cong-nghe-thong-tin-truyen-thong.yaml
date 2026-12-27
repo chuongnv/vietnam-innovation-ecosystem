@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 23A, Ký Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.66094
+- 10.75450
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng trong điện, điện tử, thông tin và truyền thông; sản xuất thử, chuyển giao công nghệ và tư vấn thẩm định, đánh giá chất lượng, khảo sát thiết kế, giám sát, quản lý dự án công trình viễn thông, điện tử.'
   en: 'A centre doing applied research in electrical engineering, electronics and ICT; it pilots and transfers technology and advises on appraisal, quality assessment, survey and design, supervision and management of telecom and electronics projects.'

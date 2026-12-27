@@ -8,6 +8,10 @@ sectors:
 - deeptech
 - ai
 address: 16, Bình Lợi, Phường Bình Lợi Trung, Thành phố Hồ Chí Minh
+coordinates:
+- 106.70661
+- 10.82608
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

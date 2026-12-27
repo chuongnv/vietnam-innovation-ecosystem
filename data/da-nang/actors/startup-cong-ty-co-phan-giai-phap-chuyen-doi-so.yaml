@@ -12,6 +12,10 @@ status: active
 website: https://vr360.com.vn/
 linkedin: https://www.linkedin.com/company/dts-group-vr360
 address: 123 Pham Huy Thong, Đà Nẵng
+coordinates:
+- 108.22580
+- 16.09378
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'VR360: giải pháp thực tế ảo, AR, 3D, 360 độ và bản đồ 3D cho cơ quan, doanh nghiệp.'
   en: 'VR360: virtual reality, AR, 3D, 360-degree and 3D mapping solutions for agencies and businesses.'

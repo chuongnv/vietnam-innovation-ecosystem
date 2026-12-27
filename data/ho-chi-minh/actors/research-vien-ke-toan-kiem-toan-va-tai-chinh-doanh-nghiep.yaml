@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 137E, Nguyễn Chí Thanh, Phường Vườn Lài, TP. Hồ Chí Minh
+coordinates:
+- 106.66756
+- 10.75955
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về quản trị kinh doanh với trọng tâm là kế toán, kiểm toán và tài chính doanh nghiệp; hoạt động dịch vụ gồm tư vấn, chuyển giao kết quả, phổ biến thông tin và bồi dưỡng chuyên môn.'
   en: 'Institute doing applied research in business administration focused on accounting, auditing and corporate finance; services include consulting, transfer of research results, information dissemination and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 83, Đường Số 79, Phường Tân Hưng, TP. Hồ Chí Minh
+coordinates:
+- 106.70995
+- 10.74005
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu và phát triển công nghệ môi trường như xử lý chất thải, sản xuất sạch, tái chế, quan trắc và xử lý ô nhiễm bằng phương pháp sinh học; cung cấp tư vấn, đánh giá, chuyển giao và đào tạo chuyên môn trong lĩnh vực này.'
   en: 'An institute researching and developing environmental technologies such as waste treatment, cleaner production, recycling, pollution monitoring and biological remediation; it also offers consulting, assessment, technology transfer and training in the field.'

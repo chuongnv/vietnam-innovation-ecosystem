@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 5, Đường số 449, Phường Tăng Nhơn Phú A, Thành phố Thủ Đức, TP. Hồ Chí Minh
+coordinates:
+- 106.79344
+- 10.84573
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, phát triển công nghệ trong kỹ thuật xây dựng, hạ tầng đô thị, giao thông, thủy lợi và địa kỹ thuật; chuyển giao công nghệ, tổ chức hội thảo và bồi dưỡng chuyên môn.'
   en: 'Centre researching and developing technology in construction engineering, urban infrastructure, transport, irrigation works and geotechnics; it provides technology transfer, seminars and professional training.'

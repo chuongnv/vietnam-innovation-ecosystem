@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: Số 148 Đường Số 16, Khu Phố Phước Lai, Phường Long Phước, TP. Hồ Chí Minh
+coordinates:
+- 106.81968
+- 10.80831
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

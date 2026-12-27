@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 18M, Lý Văn Phức, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.69408
+- 10.79107
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu và phát triển công nghệ về kinh doanh và quản trị trong hoạt động logistics, thử nghiệm sản phẩm từ nghiên cứu và cung cấp tư vấn, chuyển giao công nghệ, tập huấn chuyên môn logistics.'
   en: 'An institute doing research and technology development on business and management in logistics, piloting products from its research and offering consulting, technology transfer and professional logistics training.'

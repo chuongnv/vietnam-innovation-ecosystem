@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2025
 address: Phòng 5.09, Lầu 5, Toà nhà ST Moritz, Số 1014 Phạm Văn Đồng, Phường Hiệp Bình, Tp. Hồ Chí Minh, Việt Nam.
+coordinates:
+- 106.73476
+- 10.83797
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2025; giai đoạn Ý tưởng.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2025; stage: idea.'

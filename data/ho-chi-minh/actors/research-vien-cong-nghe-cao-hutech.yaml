@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 475, Điện Biên Phủ, Phường Gia Định, TP. Hồ Chí Minh
+coordinates:
+- 106.71282
+- 10.80106
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện trực thuộc Trường Đại học Công nghệ TP.HCM (HUTECH), nghiên cứu và ứng dụng công nghệ cao trong công nghệ thông tin, công nghệ sinh học và tự động hóa; sản xuất thử sản phẩm nghiên cứu, tư vấn và chuyển giao kết quả.'
   en: 'An institute under Ho Chi Minh City University of Technology (HUTECH) researching and applying high technology in IT, biotechnology and automation, piloting research products, and providing consulting and transfer of results.'

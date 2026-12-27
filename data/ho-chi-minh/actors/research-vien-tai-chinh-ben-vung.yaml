@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 279, Nguyễn Tri Phương, Phường Vườn Lài, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66831
+- 10.76099
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về kinh tế, tài chính và quản trị gắn với các mục tiêu phát triển bền vững; tổ chức hội thảo, tư vấn, đánh giá nhiệm vụ khoa học và xây dựng chương trình đào tạo về kinh tế tuần hoàn, kinh doanh bền vững.'
   en: 'An institute researching economics, finance and management in relation to sustainable development goals; it holds workshops, provides consulting and evaluation of S&T projects, and develops training programmes on the circular economy and sustainable business.'

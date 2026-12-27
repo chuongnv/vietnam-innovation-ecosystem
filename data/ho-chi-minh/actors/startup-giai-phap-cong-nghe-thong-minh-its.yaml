@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2019
 address: 292/42/6 Bà Hạt , Phường 09, Quận 10, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.66891
+- 10.76635
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2019; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2019; stage: startup.'

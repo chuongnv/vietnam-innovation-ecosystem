@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2025
 address: 179 Trần Xuân Soạn, Phường Tân Thuận, Thành phố Hồ Chí Minh
+coordinates:
+- 106.71896
+- 10.75267
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2025; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2025; stage: minimum viable product (MVP).'

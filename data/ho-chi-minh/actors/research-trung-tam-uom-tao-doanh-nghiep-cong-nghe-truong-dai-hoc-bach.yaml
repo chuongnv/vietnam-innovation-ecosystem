@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 268, Lý Thường Kiệt, Phường Tân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.65573
+- 10.77941
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm ươm tạo doanh nghiệp công nghệ thuộc Trường Đại học Bách khoa TP.HCM, nghiên cứu ứng dụng trong hóa học, vật liệu, thực phẩm, điện – điện tử, môi trường, CNTT và quản lý doanh nghiệp; sản xuất thử, tư vấn và chuyển giao công nghệ.'
   en: 'A technology business incubator of Ho Chi Minh City University of Technology, doing applied research in chemistry, materials, food, electrical engineering, environment, IT and business management; it pilots products and provides consulting and technology transfer.'

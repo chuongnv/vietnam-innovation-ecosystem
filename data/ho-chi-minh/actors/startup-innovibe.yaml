@@ -11,6 +11,10 @@ sectors:
 founded: 2025
 website: https://skillverse.vn/
 address: 70/5 Huỳnh Khương An ,Phường An Nhơn,Quận Gò Vấp, TP.HCM
+coordinates:
+- 106.68935
+- 10.82341
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, giáo dục; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT, education; founded in 2025; stage: startup.'

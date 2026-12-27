@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2023
 address: 68 Nguyễn Huệ, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.70328
+- 10.77468
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, cntt; thành lập năm 2023; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2023; stage: startup.'

@@ -9,6 +9,10 @@ sectors:
 founded: 2020
 website: https://saketoancau.com
 address: 58/3A Hải Thượng Lãn Ông, phường Rạch Dừa, TP.Vũng Tàu
+coordinates:
+- 107.10832
+- 10.39484
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực chế biến, chế tạo; thành lập năm 2020; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: processing, manufacturing; founded in 2020; stage: startup.'

@@ -8,6 +8,10 @@ sectors:
 - commerce
 founded: 2023
 address: 27A, Hoàng Việt, Phường Tân Sơn Nhất, TP.HCM
+coordinates:
+- 106.65925
+- 10.79533
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực thương mại điện tử; thành lập năm 2023; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: e-commerce; founded in 2023; stage: startup.'

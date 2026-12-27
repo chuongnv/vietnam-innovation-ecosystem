@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: Số 10, 3 Tháng 2, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68121
+- 10.77776
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu các vấn đề pháp lý và kinh tế; cung cấp dịch vụ tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và bồi dưỡng chuyên môn trong hai lĩnh vực này.'
   en: 'Institute researching legal and economic issues; offers consulting, transfer of research results, scientific information and professional training in these two fields.'

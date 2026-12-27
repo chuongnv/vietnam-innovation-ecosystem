@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: 4, Bà Huyện Thanh Quan, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68966
+- 10.77586
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu ứng dụng trong lĩnh vực khoa học giáo dục; cung cấp tư vấn, thông tin khoa học và huấn luyện, bồi dưỡng nghiệp vụ chuyên môn.'
   en: 'An institute conducting applied research in educational science; it provides consulting, S&T information and professional training.'

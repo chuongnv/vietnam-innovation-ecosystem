@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 224, Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68916
+- 10.78204
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Liên hiệp các Hội Khoa học và Kỹ thuật TP.HCM, nghiên cứu công nghệ kỹ thuật môi trường trong công nghiệp và nông nghiệp; tư vấn đo lường, thử nghiệm chất lượng, quản lý chất lượng và chuyển giao công nghệ.'
   en: 'An institute under the Ho Chi Minh City Union of Science and Technology Associations researching environmental engineering for industry and agriculture; it advises on measurement, quality testing and quality management and transfers technology.'

@@ -17,6 +17,10 @@ legal_name: "Công ty TNHH Đổi mới Sáng tạo & AI - NuverxAI"
 tax_code: '0402270246'
 contact_email: "info@nuverxai.com"
 address: "36A Thanh Hải, phường Hải Châu, Đà Nẵng"
+coordinates:
+- 108.21288
+- 16.08156
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 products:
 - name: "Robot đồng hành NuverxAI"
   summary:

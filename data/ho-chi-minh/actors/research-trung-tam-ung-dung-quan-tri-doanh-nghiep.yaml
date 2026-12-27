@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 17-19-21, Nguyễn Văn Trỗi, TP. Hồ Chí Minh
+coordinates:
+- 106.68087
+- 10.79212
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về kinh doanh và quản trị; cung cấp dịch vụ giám định, cấp chứng nhận cho hệ thống quản lý chất lượng, tư vấn áp dụng công cụ quản lý chất lượng và xây dựng tiêu chuẩn.'
   en: 'Centre researching business and management; it provides quality-management-system certification, inspection, and consulting on applying quality-management tools and developing standards.'

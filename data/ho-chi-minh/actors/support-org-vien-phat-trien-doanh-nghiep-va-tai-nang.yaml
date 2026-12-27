@@ -8,6 +8,10 @@ sectors:
 - edu
 founded: 2023
 address: Số 106, ĐƯờng số 77, Phường Tân Hưng, TP Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.70503
+- 10.74142
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực giáo dục; thành lập năm 2023; giai đoạn Ý tưởng.'
   en: 'Profile on HOIP – sector: education; founded in 2023; stage: idea.'

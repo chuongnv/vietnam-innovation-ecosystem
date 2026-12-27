@@ -8,6 +8,10 @@ sectors:
 - agrifood
 founded: 2025
 address: 477/43/14 Thống Nhất, phường 16, quận Gò Vấp, Tp Hồ Chí Minh
+coordinates:
+- 106.66359
+- 10.84612
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Dự án sản xuất trà thảo mộc từ vỏ trái ca cao, một phụ phẩm thường bị bỏ đi, phối hợp với thảo dược tự nhiên, nhằm tái sử dụng phụ phẩm nông nghiệp.'
   en: 'A project making herbal tea from cocoa pod husks, a usually discarded by-product, blended with natural herbs to make use of agricultural waste.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 101, Nguyễn Công Trứ, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70261
+- 10.76968
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Công ty Phát triển Công viên Phần mềm Quang Trung, nghiên cứu tự động hóa, hệ thống thông tin và phần mềm; tư vấn chuyển đổi số, môi giới, xúc tiến chuyển giao công nghệ, tổ chức chợ công nghệ và cung cấp không gian làm việc chung cho khởi nghiệp.'
   en: 'Centre under Quang Trung Software City Development Co. researching automation, information systems and software; it advises on digital transformation, brokers and promotes technology transfer, runs technology fairs and offers co-working space for startups.'

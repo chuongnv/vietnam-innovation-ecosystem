@@ -15,6 +15,10 @@ founded: 2024
 website: https://brainlife.ai/
 linkedin: https://www.linkedin.com/company/brain-life
 address: 1/22 Đường Cầu xéo, Phường Tân Sơn Nhì, Quận Tân Phú, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.62467
+- 10.80034
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Công nghệ thần kinh (neurotech) ứng dụng AI. Sản phẩm Focus+ là băng đô đo điện não (EEG) kèm ứng dụng, theo dõi và cải thiện khả năng tập trung theo thời gian thực.
   en: AI neurotechnology (neurotech). Its Focus+ headband measures brain activity (EEG) with a companion app to monitor and improve focus in real time.

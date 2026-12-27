@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 284-286, Hoàng Văn Thụ, Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh
+coordinates:
+- 106.65895
+- 10.79872
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học trong lĩnh vực quản lý; cung cấp các dịch vụ khoa học – công nghệ như tư vấn, chuyển giao kết quả, phổ biến thông tin và tập huấn chuyên môn.'
   en: 'Institute doing applied research in management; provides S&T services such as consulting, transfer of research results, information dissemination and professional training.'

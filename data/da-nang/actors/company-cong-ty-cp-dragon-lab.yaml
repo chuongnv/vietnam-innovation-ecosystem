@@ -24,6 +24,10 @@ history:
   source: https://vneconomy.vn/da-nang-bat-dau-thu-nghiem-cho-phep-chuyen-doi-tai-san-so-usdt-sang-tien-phap-dinh-vnd.htm
 legal_name: "Công ty Cổ phần Dragon Lab"
 address: "31 Nại Hiên Đông 9, phường Sơn Trà, Đà Nẵng"
+coordinates:
+- 108.23094
+- 16.09225
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 products:
 - name: "MIMO"
   summary:

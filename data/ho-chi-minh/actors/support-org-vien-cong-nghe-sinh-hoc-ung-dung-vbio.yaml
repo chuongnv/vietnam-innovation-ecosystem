@@ -9,6 +9,10 @@ categories:
 - Viện/Trung tâm nghiên cứu
 founded: 1990
 address: 25/27/9 Sơn Kỳ, Phường Tây Thạnh, TP. Hồ Chí Minh
+coordinates:
+- 106.62734
+- 10.80470
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 region: ho-chi-minh
 verification:
   level: unverified

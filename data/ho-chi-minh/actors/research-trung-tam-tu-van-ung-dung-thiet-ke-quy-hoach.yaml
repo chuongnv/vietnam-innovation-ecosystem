@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 65, Mạc Đĩnh Chi, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.69587
+- 10.78792
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về quy hoạch, kiến trúc và xây dựng; tư vấn lập dự án đầu tư xây dựng, thiết kế đô thị, kiến trúc, cảnh quan, hạ tầng, tổ chức thi tuyển kiến trúc – quy hoạch, làm mô hình, sa bàn và tập huấn chuyên môn.'
   en: 'A centre researching planning, architecture and construction; it advises on construction investment projects, urban, architectural, landscape and infrastructure design, organises design competitions, builds scale models and runs professional training.'

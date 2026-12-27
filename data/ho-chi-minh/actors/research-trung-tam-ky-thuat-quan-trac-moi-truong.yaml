@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 224, Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68916
+- 10.78204
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Hội Nước và Môi trường TP.HCM, nghiên cứu mạng lưới, công nghệ và thiết bị quan trắc môi trường, dự báo chất lượng môi trường; thiết kế, lắp đặt, bảo trì trạm quan trắc tự động và đào tạo kỹ năng quan trắc.'
   en: 'Centre under the HCMC Water and Environment Association researching environmental monitoring networks, technologies and equipment and environmental quality forecasting; it designs, installs and maintains automatic monitoring stations and trains monitoring staff.'

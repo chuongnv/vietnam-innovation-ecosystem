@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 179, Trần Quốc Thảo, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68205
+- 10.78539
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu kỹ thuật xây dựng, hạ tầng đô thị, công trình giao thông và thủy lợi; tư vấn, lập dự án cho các công trình xây dựng, hạ tầng kỹ thuật, giao thông và thủy lợi.'
   en: 'Centre researching construction engineering, urban infrastructure, transport and irrigation works; it provides consulting and project preparation for construction, technical infrastructure, transport and irrigation works.'

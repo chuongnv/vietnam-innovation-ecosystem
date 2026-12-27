@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 135, Hai Bà Trưng, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.69833
+- 10.78250
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Công ty CP Xúc tiến Đầu tư và Hỗ trợ Doanh nghiệp IBP, thiết kế và vận hành chương trình ươm tạo, tăng tốc khởi nghiệp; tư vấn pháp lý, tài chính, thương mại hóa công nghệ và xúc tiến đầu tư cho startup.'
   en: 'Centre under IBP Investment Promotion and Business Support JSC that designs and runs incubation and acceleration programmes; it advises startups on legal, financial and technology-commercialisation matters and promotes investment in them.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 2/17, Huỳnh Văn Nghệ, Phường An Hội Tây, Thành phố Hồ Chí Minh
+coordinates:
+- 106.63805
+- 10.83000
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Viện nghiên cứu về vật liệu và cấu kiện xây dựng mới, giải pháp nền móng, thiết kế kiến trúc nhà ở, quy hoạch và công trình giao thông, thủy lợi; sản xuất thử, kinh doanh sản phẩm nghiên cứu và tổ chức hội thảo chuyên ngành.'
   en: 'An institute researching new building materials and components, foundation solutions, residential architecture, planning, and transport and irrigation works; it pilots and sells research products and organises specialist workshops.'

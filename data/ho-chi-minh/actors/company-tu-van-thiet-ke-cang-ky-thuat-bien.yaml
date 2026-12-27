@@ -8,6 +8,10 @@ sectors:
 - mobility
 - property
 address: 92 Nam Kỳ Khởi Nghĩa, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70072
+- 10.77249
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

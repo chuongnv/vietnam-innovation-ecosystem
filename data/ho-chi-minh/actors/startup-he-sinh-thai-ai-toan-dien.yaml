@@ -9,6 +9,10 @@ sectors:
 founded: 2025
 website: https://www.aiecos.ai/
 address: 505/16 Trường Chinh, phường Tân Bình, TP.HCM
+coordinates:
+- 106.63822
+- 10.80081
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2025; stage: startup.'

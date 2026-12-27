@@ -10,6 +10,10 @@ categories:
 sectors:
 - climate
 address: 138 Le Dinh Ly, Đà Nẵng
+coordinates:
+- 108.21102
+- 16.05342
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học công nghệ về môi trường.
   en: A science and technology enterprise in the environmental field.

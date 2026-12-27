@@ -12,6 +12,10 @@ alt_names:
 type: government
 website: https://sati.gov.vn/
 address: 113 Trần Duy Hưng, Hà Nội, Việt Nam
+coordinates:
+- 105.79941
+- 21.00993
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Cơ quan thuộc Bộ Khoa học và Công nghệ giúp Bộ trưởng quản lý nhà nước về ứng dụng, phát triển công nghệ và đổi mới sáng tạo; đơn vị tổ chức Ngày Đổi mới sáng tạo Việt Nam. Hình thành từ việc hợp nhất Cục Phát triển công nghệ và Đổi mới sáng tạo (SATI) với Vụ Ứng dụng công nghệ và Tiến bộ kỹ thuật.
   en: Agency under the Ministry of Science and Technology that assists the Minister in state management of technology application, technology development and innovation, and organises Vietnam Innovation Day. Formed by merging the State Agency for Technology Innovation (SATI) with the Department of Technology Application and Technical Progress.
