@@ -1,4 +1,4 @@
-# Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á, cập nhật 11/2026.
+# Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á, cập nhật 12/2026.
 # Số liệu biểu đồ đọc từ báo cáo gốc (ghi nguồn); biểu đồ do bản đồ vẽ lại.
 sources:
   vpca:
@@ -33,6 +33,79 @@ sources:
     title: 'Dự thảo Báo cáo thường niên hệ sinh thái khởi nghiệp sáng tạo Việt Nam 2026 (công bố 13/12/2026 tại Hà Nội, Ngày hội Khởi nghiệp sáng tạo quốc gia; tổng hợp báo cáo của 28/34 địa phương nhận được đến 10/12/2026). Số liệu theo tin MST, VietnamPlus, Sức khỏe & Đời sống và bản tóm tắt của ban tổ chức; một số số liệu chỉ có trong bản tóm tắt, ghi rõ ở từng chỉ số.'
     by: Cục Khởi nghiệp và Doanh nghiệp công nghệ, dự thảo Báo cáo thường niên 2026
     date: 12/2026
+  vinv:
+    title: 'Vietnam Tech & Venture Capital Outlook 2026: Where the Money Went, and What Comes Next (thương vụ công bố từ 01/01 đến 25/12/2026)'
+    by: VinVentures
+    date: 12/2026
+    url: https://www.vinventures.net/vietnam-tech-vc-outlook-2026
+vietnam_2026:
+- label: Vốn VC và nợ mạo hiểm 2026
+  value: 163,8 triệu USD
+  note: '41 thương vụ, đến 25/12; bằng 70% năm 2025 (234,2 triệu USD, 42 thương vụ) theo cùng cách tính'
+  src: vinv
+- label: Thương vụ lớn
+  value: 140,9 triệu USD
+  note: '6 thương vụ tăng trưởng, chiến lược, tính riêng với VC; ba thương vụ không công bố số tiền, VinVentures ước tính'
+  src: vinv
+- label: Tổng vốn vào công ty công nghệ
+  value: 304,7 triệu USD
+  note: '47 thương vụ; 17 thương vụ không công bố số tiền, phần ước tính chiếm khoảng 15% giá trị'
+  src: vinv
+- label: Thương vụ dưới 5 triệu USD
+  value: 33 thương vụ
+  note: '5 thương vụ lớn nhất chiếm 54% giá trị VC và nợ mạo hiểm (45% năm 2025)'
+  src: vinv
+vietnam_2026_note: 'Báo cáo có hai bộ tổng: 304,7 triệu USD, 47 thương vụ (trang tóm tắt) và 335,7 triệu USD, 49 thương vụ (trang theo lĩnh vực, dữ liệu đến 17/12). Chênh lệch đúng 31 triệu USD, bằng vòng Series B của Rize, công ty có trụ sở ở Singapore; đây là suy luận của bản đồ, báo cáo không giải thích. Trang này dùng 304,7 triệu USD làm tổng. Trung vị thương vụ 2026 cũng được ghi hai mức (1,5 và 2,0 triệu USD) nên không đưa vào.'
+deals_2026:
+- company: Pharmacity
+  sector: Y tế
+  round: Vốn tăng trưởng
+  value: '50'
+  investors: LeapFrog Investments
+  check: 'Hai bên không công bố số tiền; 50 triệu USD là số báo chí và báo cáo đưa'
+  url: https://www.dealstreetasia.com/stories/vietnam-pharmacity-leapfrog-investments-483653
+- company: Gene Solutions
+  sector: Y tế
+  round: Vốn tăng trưởng
+  value: '40'
+  investors: Vertex Ventures
+  check: 'Theo nguồn tin của DealStreetAsia, công ty chưa xác nhận'
+  url: https://www.dealstreetasia.com/stories/vertex-ventures-gene-solutions-495921
+- company: Modern Village Lifestyle (M Village)
+  sector: Tiêu dùng, lưu trú
+  round: Vốn tăng trưởng
+  value: '26'
+  investors: Mizuho Asia Partners (18 triệu USD), Trip.com (8 triệu USD)
+  check: Khớp với báo chí
+  url: https://vir.com.vn/m-village-founder-raises-26-million-159404.html
+- company: Entobel
+  sector: Nông nghiệp, công nghệ xanh
+  round: Đầu tư chiến lược
+  value: '25'
+  investors: Minderoo Foundation
+  check: Khớp với Dealroom
+  url: https://dealroom.co/news/178767-insect-protein-maker-entobel-raises-25m-from-minderoo-for-global-push/
+- company: Fulian Precision Technology
+  sector: Sản xuất, robot
+  round: Tăng vốn nội bộ
+  value: '22,9'
+  investors: Ingrasys (Singapore), tập đoàn Foxconn
+  check: 'Số tiền khớp với tin 28/4; Foxconn rót vào công ty con, không phải vốn mạo hiểm'
+  url: https://aeo.idaeo.ai/ai/cna/en/news/2026-04-28-foxconns-singapore-subsidiary-invests-us
+- company: Stride
+  sector: Điện mặt trời
+  round: Series B
+  value: '15'
+  investors: Lightrock, TRIREC, Clime Capital, UOB Venture Management
+  check: Khớp với báo chí
+  url: https://vir.com.vn/stride-secures-15-million-in-series-b-round-153162.html
+- company: Farmnet (TechCoop)
+  sector: Nông nghiệp
+  round: Khoản vay có bảo đảm
+  value: '11,75'
+  investors: Symbiotics
+  check: Khớp với báo chí
+  url: https://www.dealstreetasia.com/stories/techcoop-senior-loan-symbiotics-479331
 vietnam:
 - label: Vốn VC năm 2025
   value: 509 triệu USD
@@ -126,6 +199,9 @@ insights:
 - text: 'Nhà nước bắt đầu làm nhà đầu tư: từ Nghị định 264/2025, quỹ đầu tư mạo hiểm có vốn ngân sách được chấp nhận tổn thất tới 50% vốn điều lệ mỗi chu kỳ và đánh giá theo cả danh mục. TP.HCM (500 tỷ đồng), Hà Nội (230 tỷ), Thanh Hóa (117,47 tỷ) đã lập quỹ, Hải Phòng (80 tỷ) đã duyệt đề án; Quỹ quốc gia dự kiến ra mắt cuối 12/2026. Chưa quỹ nào có kết quả giải ngân.'
   src:
   - bcqg
+- text: 'Năm 2026 vốn mạo hiểm tiếp tục giảm về giá trị nhưng giữ số thương vụ: VinVentures ghi 163,8 triệu USD VC và nợ mạo hiểm qua 41 thương vụ, bằng 70% năm 2025. Tiền dồn vào mô hình có tài sản và doanh thu sẵn: y tế, công nghệ xanh và nông nghiệp, tiêu dùng chiếm 76% giá trị. Nửa cuối năm (105,3 triệu USD) cao hơn nửa đầu (58,5 triệu USD).'
+  src:
+  - vinv
 unicorn_path:
 - step: Nhà sáng lập
   text: '80% nhà sáng lập unicorn từng khởi nghiệp hoặc làm ở một công ty khởi nghiệp trước đó. Chỉ khoảng 1/3 học đại học top 100 thế giới và 20% từng làm ở tập đoàn công nghệ lớn, tư vấn hay ngân hàng hàng đầu: kinh nghiệm thực chiến quan trọng hơn danh tiếng nơi học, nơi làm.'
@@ -156,6 +232,47 @@ unicorn_path:
   src:
   - endeavor
 charts:
+- id: vn26-vc
+  section: nam-2026
+  type: combo
+  title: Vốn VC và nợ mạo hiểm vào Việt Nam theo VinVentures, 2016–2026
+  labels: ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']
+  bars: [105, 48, 443, 874, 451, 1442, 885, 446, 308, 234.2, 163.8]
+  line: [31, 30, 59, 126, 105, 165, 85, 77, 75, 42, 41]
+  bar_name: Vốn (triệu USD)
+  line_name: Số thương vụ
+  unit: tr
+  src: vinv
+  note: 'Năm 2026 tính đến 25/12, không gồm 6 thương vụ lớn (140,9 triệu USD). Từ 2022 số liệu khác với VPCA ở mục Việt Nam 2025 (năm 2025: 234,2 so với 509 triệu USD) vì khác phạm vi và cách tính, không nên ghép hai chuỗi.'
+- id: vn26-sector
+  section: nam-2026
+  type: hbar
+  half: true
+  title: Vốn theo lĩnh vực năm 2026 (triệu USD)
+  items:
+  - ['Y tế (6)', 117.1]
+  - ['Xanh, nông nghiệp (12)', 104.7]
+  - ['Tiêu dùng (9)', 39.4]
+  - ['Robot, AI vật lý (2)', 27.9]
+  - ['AI, học máy (5)', 15.8]
+  - ['Fintech (6)', 14.7]
+  - ['Giáo dục, nhân sự (2)', 1.4]
+  - ['Khác (7)', 14.8]
+  src: vinv
+  note: 'Trong ngoặc là số thương vụ. Dữ liệu đến 17/12, theo bộ tổng 335,7 triệu USD (gồm cả thương vụ lớn, nợ và số ước tính). Các trang riêng từng lĩnh vực trong báo cáo ghi số hơi khác, ví dụ y tế 113,5 và công nghệ xanh 66,1 triệu USD.'
+- id: vn26-quarter
+  section: nam-2026
+  type: combo
+  half: true
+  title: Vốn VC và nợ mạo hiểm theo quý, 2026
+  labels: ['Quý 1', 'Quý 2', 'Quý 3', 'Quý 4']
+  bars: [19.6, 38.9, 53.4, 51.9]
+  line: [8, 13, 12, 8]
+  bar_name: Vốn (triệu USD)
+  line_name: Số thương vụ
+  unit: tr
+  src: vinv
+  note: Quý 4 tính đến 25/12.
 - id: vn-vc
   section: viet-nam
   type: combo

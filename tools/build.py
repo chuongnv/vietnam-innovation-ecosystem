@@ -1182,7 +1182,7 @@ if BENCH:
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{kp}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(co.get("insights"))}
 {('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
-<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, 8 nhận định, con đường hình thành unicorn</span></a>
+<a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VinVentures, VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, nhận định, con đường hình thành unicorn</span></a>
 {('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2025 (hạng trên 139)" data-en="GII 2025 pillars (rank of 139)">Bảy trụ cột GII 2025 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2025"]["pillars"])) if co.get("gii_2025") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
 {sgen_section()}
@@ -2480,7 +2480,7 @@ if os.path.exists(_vcp):
                  + '</tbody></table></div><p class="vc-src">Nguồn: VPCA, NIC, Do Ventures, BCG</p>') if pipe else ""
     funds = [a for a in actors if a["type"] == "fund" and a.get("status") != "inactive"]
     vn_funds = sorted([a for a in funds if a["region"] not in ("quoc-te",)], key=lambda a: (-richness(a), a["name"]["vi"].lower()))[:12]
-    srcs = "".join(f'<li><b>{e(v["title"])}</b> · {e(v["by"])}, {e(v["date"])}</li>' for v in S.values())
+    srcs = "".join(f'<li><b>{e(v["title"])}</b> · {e(v["by"])}, {e(v["date"])}' + (f' · <a href="{e(v["url"])}" rel="noopener" target="_blank">Trang báo cáo</a>' if v.get("url") else "") + '</li>' for v in S.values())
     prov = VC.get("provinces") or []
     prov_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Vùng</th><th>Tỉnh, thành phố</th><th>Startup</th><th>Căn cứ, ghi chú</th></tr></thead><tbody>'
                  + "".join(f'<tr><td>{e(g["region"]) if k == 0 else ""}</td><td><b>{e(r[0])}</b></td><td>{e(r[1])}</td><td class="small">{e(r[2])}</td></tr>' for g in prov for k, r in enumerate(g["rows"]))
@@ -2502,12 +2502,20 @@ if os.path.exists(_vcp):
     nat_html = (f'<section id="quoc-gia" class="sec"><h2 data-vi="Hệ sinh thái quốc gia 2026" data-en="National ecosystem 2026">Hệ sinh thái quốc gia 2026</h2>'
                 f'<p class="small muted">Theo Báo cáo tổng quan hệ sinh thái khởi nghiệp sáng tạo quốc gia 2026 của Bộ KH&amp;CN (kỳ 15/10/2025–14/10/2026) và dự thảo Báo cáo thường niên 2026 công bố ngày 13/12/2026.</p>'
                 f'{_grid(VC["national"], src=False)}{charts_for("quoc-gia", src=False)}<h3 style="margin-top:26px">Startup theo địa phương</h3>{prov_html}{psup_html}{nat_src}</section>') if VC.get("national") else ""
+    deals = VC.get("deals_2026") or []
+    deals_html = ('<h3 style="margin-top:26px">Bảy thương vụ có số tiền lớn nhất</h3><div class="tbl-wrap"><table class="tbl vc-pipe vc-deals"><thead><tr><th>Doanh nghiệp</th><th>Lĩnh vực</th><th>Hình thức</th><th>Triệu USD</th><th>Nhà đầu tư</th><th>Đối chiếu</th></tr></thead><tbody>'
+                  + "".join(f'<tr><td><b>{e(d["company"])}</b></td><td>{e(d["sector"])}</td><td>{e(d["round"])}</td><td>{e(d["value"])}</td><td>{e(d["investors"])}</td><td class="small">'
+                            + (f'<a href="{e(d["url"])}" rel="noopener" target="_blank">{e(d["check"])}</a>' if d.get("url") else e(d["check"])) + '</td></tr>' for d in deals)
+                  + '</tbody></table></div><p class="vc-src">Nguồn: VinVentures; cột Đối chiếu do bản đồ kiểm tra</p>') if deals else ""
+    y26_html = (f'<section id="nam-2026" class="sec"><h2 data-vi="Việt Nam 2026" data-en="Vietnam 2026">Việt Nam 2026</h2>{_grid(VC["vietnam_2026"])}'
+                f'<p class="small muted">{e(VC.get("vietnam_2026_note", ""))}</p>{charts_for("nam-2026")}{deals_html}</section>') if VC.get("vietnam_2026") else ""
     vc_body = f"""
 <div class="wrap page-head"><h1 data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</h1>
 <p class="lead" data-vi="Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn." data-en="A synthesis of venture capital, private equity and M&amp;A reports on Vietnam and Southeast Asia, plus the pathway to unicorns.">Tổng hợp các báo cáo về vốn đầu tư mạo hiểm, PE và M&amp;A ở Việt Nam và Đông Nam Á, kèm con đường hình thành unicorn.</p></div>
 <div class="wrap" style="padding-bottom:72px">
 <a class="mm-promo" style="margin-bottom:18px" href="{SITE_ROOT}ban-do-ai/#dau-tu-ai"><b>Bức tranh đầu tư AI toàn cầu 2026</b><span>519 tỷ USD vốn mạo hiểm vào AI, 76% vào Mỹ: định giá, doanh thu các phòng thí nghiệm, mua bán sáp nhập (Dealroom × Air Street)</span></a>
-<nav class="onpage small"><a href="#viet-nam">Việt Nam</a><a href="#quoc-gia">Hệ sinh thái quốc gia</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
+<nav class="onpage small">{'<a href="#nam-2026">Việt Nam 2026</a>' if y26_html else ""}<a href="#viet-nam">Việt Nam 2025</a><a href="#quoc-gia">Hệ sinh thái quốc gia</a><a href="#bd-vn-vc">Biểu đồ</a><a href="#khu-vuc">Đông Nam Á</a><a href="#nhan-dinh">Nhận định</a><a href="#unicorn">Con đường unicorn</a><a href="#nguon">Nguồn</a></nav>
+{y26_html}
 <section id="viet-nam" class="sec"><h2>Việt Nam 2025</h2>{_grid(VC["vietnam"])}<h3 style="margin-top:26px">Chuỗi vốn VC → PE → IPO</h3>{pipe_html}{charts_for("viet-nam")}</section>
 {nat_html}
 <section id="khu-vuc" class="sec"><h2>Đông Nam Á 2025</h2>{_grid(VC["region"])}{charts_for("khu-vuc")}</section>
@@ -2529,7 +2537,7 @@ if os.path.exists(_vcp):
 <p class="small muted">Báo cáo thuộc bản quyền của đơn vị phát hành; trang này chỉ trích số liệu và tóm tắt.</p></section>
 </div>"""
     write("von-dau-tu/index.html", page("Đầu tư mạo hiểm 2026", vc_body, "cities",
-          desc="Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á 2026 (VPCA, TVS, DealStreetAsia, Endeavor, Bộ KH&CN): số liệu, nhận định, hệ sinh thái quốc gia 2026 và con đường hình thành unicorn."))
+          desc="Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á 2026 (VinVentures, VPCA, TVS, DealStreetAsia, Endeavor, Bộ KH&CN): số liệu, nhận định, hệ sinh thái quốc gia 2026 và con đường hình thành unicorn."))
 
 
 # ================= BẢN ĐỒ HỆ SINH THÁI DẠNG VÒNG =================
