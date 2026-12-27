@@ -362,6 +362,8 @@ dump("places.json", places)
 features = []
 for a in actors:
     coord, prec = a.get("coordinates"), "address"
+    if str(a.get("coordinates_source") or "").endswith(("đoạn đường", "tên đường")):
+        prec = "street"
     if not coord and a.get("place") in place_by_id and place_by_id[a["place"]].get("coordinates"):
         coord, prec = place_by_id[a["place"]]["coordinates"], "ward"
     if coord:
@@ -1630,7 +1632,7 @@ for x in policies:
 # ---- dữ liệu ----
 # Cột mới (name_en, longitude, latitude) thêm ở cuối để không đổi vị trí các cột cũ
 csv_cols = ["id", "name", "type", "sectors", "region", "status", "founded", "website", "linkedin", "description", "verification", "sources",
-            "name_en", "longitude", "latitude"]
+            "name_en", "longitude", "latitude", "coordinates_source"]
 import io
 buf = io.StringIO(); w = csv.writer(buf)
 w.writerow(csv_cols)
@@ -1638,7 +1640,7 @@ for a in actors:
     c = a.get("coordinates") or ["", ""]
     w.writerow([a["id"], a["name"]["vi"], a["type"], "; ".join(a.get("sectors") or []), a["region"], a.get("status", ""), a.get("founded", ""),
                 a.get("website", ""), a.get("linkedin", ""), (a.get("description") or {}).get("vi", ""), a["verification"]["level"], "; ".join(a["sources"]),
-                a["name"].get("en", ""), c[0], c[1]])
+                a["name"].get("en", ""), c[0], c[1], a.get("coordinates_source", "")])
 open(os.path.join(OUT, "data", "actors.csv"), "w", encoding="utf-8-sig", newline="").write(buf.getvalue())
 def pct(n, d): return f"{round(100 * n / d) if d else 0}%"
 q_rows = ""

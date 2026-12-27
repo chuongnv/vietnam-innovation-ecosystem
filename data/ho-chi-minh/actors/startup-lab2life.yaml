@@ -8,6 +8,10 @@ sectors:
 - climate
 founded: 2024
 address: 203 Linh Trung, kp1, p. Linh Xuân, TP.HCM
+coordinates:
+- 106.78342
+- 10.85794
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Hạ tầng sinh học kết hợp AI cho nông nghiệp và kinh tế sinh học tuần hoàn.
   en: Biological infrastructure combined with AI for agriculture and the circular bioeconomy.

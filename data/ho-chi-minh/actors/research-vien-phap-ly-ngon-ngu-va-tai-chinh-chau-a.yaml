@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 17, Trần Khánh Dư, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68834
+- 10.79388
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về quan hệ sản xuất kinh doanh, quản trị kinh doanh, ngôn ngữ học và ngôn ngữ học ứng dụng; cung cấp tư vấn sở hữu trí tuệ, môi giới và tư vấn chuyển giao công nghệ, tổ chức hội thảo và bồi dưỡng chuyên môn.'
   en: 'An institute researching business relations, business administration, linguistics and applied linguistics; it provides intellectual property consulting, technology transfer brokerage and consulting, conferences and professional training.'

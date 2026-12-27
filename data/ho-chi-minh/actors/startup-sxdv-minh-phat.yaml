@@ -8,6 +8,10 @@ sectors:
 - climate
 founded: 2008
 address: 2/4 Nguyễn Thị Sóc, xã Bà Điểm, TPHCM, Việt Nam
+coordinates:
+- 106.60159
+- 10.85711
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực môi trường; thành lập năm 2008; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: environment; founded in 2008; stage: startup.'

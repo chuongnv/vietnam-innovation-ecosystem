@@ -7,6 +7,10 @@ categories:
 sectors:
 - health
 address: 309/3, Nguyễn Văn Trỗi, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66784
+- 10.79929
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

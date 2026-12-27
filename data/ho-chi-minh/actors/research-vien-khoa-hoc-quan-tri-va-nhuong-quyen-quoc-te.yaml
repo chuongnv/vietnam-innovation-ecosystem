@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 120/12, Mai Thị Lựu, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.69910
+- 10.79120
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Viện nghiên cứu, phát triển công nghệ về kinh doanh và quản trị, quan hệ sản xuất kinh doanh, giáo dục người khuyết tật và tâm lý học chuyên ngành; dịch vụ gồm tư vấn, môi giới và xúc tiến chuyển giao công nghệ, cung cấp thông tin, đào tạo chuyên môn.'
   en: 'Institute researching business and management, production relations, special education for people with disabilities and applied psychology; services include consulting, brokering and promoting technology transfer, information and professional training.'

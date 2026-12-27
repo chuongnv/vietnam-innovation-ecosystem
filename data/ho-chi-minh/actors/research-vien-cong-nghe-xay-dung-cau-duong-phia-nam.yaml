@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 237, Quốc lộ 13, Phường Bình Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.71295
+- 10.81690
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu khoa học công nghệ phục vụ xây dựng giao thông; tư vấn lập dự án, thiết kế, thẩm tra, giám sát, thí nghiệm và kiểm định chất lượng công trình giao thông, thủy lợi, dân dụng và hạ tầng kỹ thuật.'
   en: 'An institute researching science and technology for transport construction; it provides project preparation, design, verification, supervision, testing and quality inspection for transport, irrigation, civil and infrastructure works.'

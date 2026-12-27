@@ -9,6 +9,10 @@ sectors:
 founded: 2020
 website: https://thiti.vn/
 address: 310 Phạm Thể Hiển, Phường Chánh Hưng, Tp HCM
+coordinates:
+- 106.68254
+- 10.74886
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực sản xuất thực phẩm, nông/lâm nghiệp; thành lập năm 2020; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: food production, agriculture/forestry; founded in 2020; stage: startup.'

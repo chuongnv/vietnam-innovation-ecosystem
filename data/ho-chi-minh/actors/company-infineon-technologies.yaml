@@ -9,6 +9,10 @@ sectors:
 - climate
 founded: 2019
 address: Tầng 14, Tòa nhà Peakview, số 36 phố Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống Đa, Thành phố Hà Nội, Việt Nam
+coordinates:
+- 105.82425
+- 21.01867
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực năng lượng, chế biến, chế tạo; thành lập năm 2019; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: energy, processing, manufacturing; founded in 2019; stage: startup.'

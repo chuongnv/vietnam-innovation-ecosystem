@@ -8,6 +8,10 @@ sectors:
 - agrifood
 founded: 2024
 address: 313/4 Nguyễn Duy Dương, Phường Vườn Lài, TP.HCM
+coordinates:
+- 106.67067
+- 10.76232
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực sản xuất thực phẩm, nông/lâm nghiệp; thành lập năm 2024; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: food production, agriculture/forestry; founded in 2024; stage: startup.'

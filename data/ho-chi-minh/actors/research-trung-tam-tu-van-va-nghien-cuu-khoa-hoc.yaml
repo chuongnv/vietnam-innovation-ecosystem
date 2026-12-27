@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 4, Nguyễn Thị Minh Khai, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70407
+- 10.78967
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu thủy lực, khí tượng thủy văn, môi trường và biến đổi khí hậu, giảm nhẹ thiên tai, cùng địa kỹ thuật, kết cấu và vật liệu xây dựng; tư vấn thẩm tra, thiết kế, giám sát, kiểm định công trình và quản lý dự án xây dựng.'
   en: 'Centre researching hydro-meteorology, hydraulics, environment and climate change, structures, geotechnics, building materials and disaster mitigation; it offers review, design, supervision and inspection of works and construction project management.'

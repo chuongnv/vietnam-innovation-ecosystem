@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 279, Nguyễn Tri Phương, Phường Diên Hồng, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66831
+- 10.76099
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu và ứng dụng toán học ứng dụng, tổ chức hội thảo, chuyển giao kết quả nghiên cứu, tư vấn và đào tạo, bồi dưỡng chuyên môn.'
   en: 'An institute doing research and applications in applied mathematics, organising conferences, transferring research results and providing consulting and professional training.'

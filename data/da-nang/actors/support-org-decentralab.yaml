@@ -10,6 +10,10 @@ categories:
 status: active
 website: https://decentralab.asia
 address: 70 Phan Thanh, Đà Nẵng
+coordinates:
+- 108.20843
+- 16.06352
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 legal_name: "DECENTRALAB PTE. LTD. (Singapore)"
 description:
   vi: "Studio Web3 phát triển ứng dụng phi tập trung, đơn vị tạo ra Copin.io."

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 23/30, Đường C1, Phường Tân Bình, Thành phố Hồ Chí Minh
+coordinates:
+- 106.64540
+- 10.80358
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo và chuẩn đo lường, thử nghiệm chất lượng hàng hóa; tư vấn xây dựng phòng thử nghiệm, hệ thống đảm bảo đo lường và bảo trì thiết bị.'
   en: 'Centre researching and providing verification, calibration and testing of measuring instruments and measurement standards and product quality testing; it also advises on test-lab set-up and measurement assurance systems and maintains equipment.'

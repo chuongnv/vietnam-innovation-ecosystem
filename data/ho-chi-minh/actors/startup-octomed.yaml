@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2023
 address: Tầng 2, Tòa nhà Saigon Paragon, Số 3 Nguyễn Lương Bằng, Phường Tân Mỹ, TP Hồ Chí Minh
+coordinates:
+- 106.72182
+- 10.72944
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2023; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2023; stage: startup.'

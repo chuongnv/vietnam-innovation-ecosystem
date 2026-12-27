@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 10A, Tản Viên, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66550
+- 10.80758
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu về quản trị kinh doanh; tư vấn áp dụng công cụ quản lý chất lượng, xây dựng tiêu chuẩn, cung cấp thông tin và đào tạo về quản lý chất lượng cho tổ chức, doanh nghiệp.'
   en: 'Centre researching business administration; it advises organisations and businesses on applying quality management tools and developing standards, and provides information and training on quality management.'

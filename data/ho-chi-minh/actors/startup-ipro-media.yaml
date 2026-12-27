@@ -9,6 +9,10 @@ sectors:
 - ai
 founded: 2021
 address: 45 Nguyễn Văn Trỗi, Phường 4, Thành phố Vũng Tàu
+coordinates:
+- 107.07747
+- 10.35385
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, chế biến, chế tạo; thành lập năm 2021; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT, processing, manufacturing; founded in 2021; stage: startup.'

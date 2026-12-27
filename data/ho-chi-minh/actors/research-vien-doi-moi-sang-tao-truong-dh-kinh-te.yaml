@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 232/6, Võ Thị Sáu, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68558
+- 10.78274
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Trường Đại học Kinh tế TP.HCM, nghiên cứu về đổi mới sáng tạo và hỗ trợ đưa sản phẩm KH&CN ra thị trường; tư vấn, đào tạo cho cá nhân, doanh nghiệp phát triển ý tưởng đổi mới sáng tạo và tổ chức hội thảo chuyên đề.'
   en: 'An institute under the University of Economics Ho Chi Minh City (UEH) researching innovation and helping bring S&T products to market; it advises and trains individuals and businesses developing innovative ideas and organises thematic workshops.'

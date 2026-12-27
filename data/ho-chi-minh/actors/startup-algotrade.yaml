@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2020
 address: Tầng 12, Tòa nhà Trụ sở điều hành và Trung tâm thương mại Viettel, số 285 Cách Mạng Tháng Tám, phường Hòa Hưng, TP. Hồ Chí Minh
+coordinates:
+- 106.67983
+- 10.77843
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2020; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2020; stage: startup.'

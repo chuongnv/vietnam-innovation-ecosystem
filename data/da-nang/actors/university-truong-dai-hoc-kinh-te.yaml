@@ -10,6 +10,10 @@ categories:
 - Trường thành viên
 website: https://due.udn.vn/
 address: 71 Ngũ Hành Sơn, Đà Nẵng
+coordinates:
+- 108.23914
+- 16.04739
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Startup Runway 2026; Tuần lễ khởi nghiệp HSSV.
   en: Startup Runway 2026; Student Startup Week.

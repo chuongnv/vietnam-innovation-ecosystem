@@ -304,6 +304,7 @@ Chi tiết từng trường: [docs/data-model.md](docs/data-model.md). Nhật k�
 - Sách trắng Doanh nghiệp tạo tác động xã hội Việt Nam 2023 (AED – UNDP), thông cáo UNDP Việt Nam, danh sách doanh nghiệp xã hội được CSIP hỗ trợ
 - indanang.vn (sự kiện, DAVAS, case study), YBA Đà Nẵng, TechFest, thuvienphapluat.vn, Báo ảnh Việt Nam/TTXVN
 - StartupBlink Global Startup Ecosystem Index 2026, Startup Genome Global Startup Ecosystem Report 2026, WIPO GII 2025 và 2026, Chỉ số đổi mới sáng tạo cấp địa phương PII 2026 (Bộ KH&CN), Cổng Thông tin điện tử Chính phủ (văn bản trung ương), báo cáo VPCA, TVS, DealStreetAsia, Endeavor; Awesome AI Market Maps (MIT)
+- Tọa độ: © OpenStreetMap contributors (ODbL) và Overture Maps Foundation
 - Website chính thức của từng tổ chức; logo từ website chính thức, Wikimedia Commons, thư viện logo haitrieu.com
 
 Mỗi hồ sơ ghi nguồn riêng trong trường `sources`.

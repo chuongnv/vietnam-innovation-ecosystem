@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 279, Nguyễn Tri Phương, Phường Vườn Lài, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66831
+- 10.76099
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Trường Đại học Kinh tế TP.HCM, nghiên cứu quản trị kinh doanh, luật kinh tế, kinh tế ngành và khoa học quản lý; tổ chức hội thảo, tư vấn, đánh giá nhiệm vụ KH&CN và bồi dưỡng ngắn hạn.'
   en: 'Centre of the University of Economics HCMC researching business administration, economic law, sectoral economics and management science; it holds seminars, consults, evaluates S&T projects and runs short courses.'

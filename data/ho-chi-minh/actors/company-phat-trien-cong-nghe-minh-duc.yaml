@@ -5,6 +5,10 @@ type: company
 categories:
 - Doanh nghiệp khoa học và công nghệ
 address: 99/60 Phạm Đăng Giảng, Khu Phố 3, Phường Bình Hưng Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.60515
+- 10.81891
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

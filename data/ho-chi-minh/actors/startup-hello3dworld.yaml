@@ -9,6 +9,10 @@ sectors:
 founded: 2015
 website: https://m.hello3dworld.com/
 address: Số 19, Đường số 36, Phường Tân Hưng, TP.HCM
+coordinates:
+- 106.70865
+- 10.73996
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Nền tảng kết hợp AI và 3D cho phép người dùng tự tạo avatar và không gian số 3D bằng thao tác kéo thả; đã thực hiện các dự án số hóa 3D như Phòng Truyền thống Quận Phú Nhuận và Chợ Bến Thành.'
   en: 'An AI and 3D platform that lets users create their own avatars and 3D digital spaces through drag-and-drop; it has carried out 3D digitisation projects such as the Phu Nhuan District heritage room and Ben Thanh Market.'

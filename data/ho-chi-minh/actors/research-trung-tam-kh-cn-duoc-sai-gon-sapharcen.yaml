@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 41, Đinh Tiên Hoàng, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.69903
+- 10.78873
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Trường Đại học Y Dược TP.HCM, nghiên cứu, ứng dụng trong lĩnh vực dược; sản xuất thử sản phẩm từ kết quả nghiên cứu, tư vấn, chuyển giao công nghệ và bồi dưỡng chuyên môn.'
   en: 'Centre of the University of Medicine and Pharmacy at HCMC conducting pharmaceutical research and applications; it pilot-produces research-based products and provides consulting, technology transfer and professional training.'

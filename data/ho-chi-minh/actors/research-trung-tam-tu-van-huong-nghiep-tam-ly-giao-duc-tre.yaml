@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 47/42/20, Bùi Đình Túy, Phường Bình Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.70725
+- 10.80738
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm cung cấp dịch vụ tư vấn và thông tin khoa học trong lĩnh vực tâm lý học, giáo dục và y tế công cộng, tập trung vào hướng nghiệp và giáo dục trẻ.'
   en: 'A centre providing consulting and scientific information in psychology, education and public health, focusing on career guidance and child education.'

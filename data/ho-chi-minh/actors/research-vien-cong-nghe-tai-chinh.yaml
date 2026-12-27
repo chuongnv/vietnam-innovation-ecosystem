@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 279, Nguyễn Tri Phương, Phường Diên Hồng, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66831
+- 10.76099
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Trường Đại học Kinh tế TP.HCM, nghiên cứu về tài chính và công nghệ tài chính (fintech); tổ chức hội thảo, sự kiện, tư vấn, phát triển dự án và đào tạo, bồi dưỡng chuyên môn.'
   en: 'An institute under the University of Economics Ho Chi Minh City (UEH) researching finance and financial technology (fintech); it organises conferences and events, provides consulting and project development, and runs professional training.'

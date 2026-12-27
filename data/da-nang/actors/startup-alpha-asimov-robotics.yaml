@@ -14,6 +14,10 @@ tax_code: '0109810355'
 founded: 2021
 contact_email: "info@alphaasimov.com"
 address: "Tầng 30, 17 Quang Trung, phường Hải Châu, Đà Nẵng"
+coordinates:
+- 108.22200
+- 16.07486
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: "Phát triển robot giao hàng tự hành và robot tuần tra an ninh tự hành."
   en: "Develops autonomous delivery robots and autonomous security patrol robots."

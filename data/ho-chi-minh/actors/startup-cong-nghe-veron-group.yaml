@@ -8,6 +8,10 @@ sectors:
 - health
 founded: 2025
 address: 27D Đường Quốc Hương, Phường An Khánh, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.73159
+- 10.80451
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực y tế, CSSK; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: medical, healthcare; founded in 2025; stage: startup.'

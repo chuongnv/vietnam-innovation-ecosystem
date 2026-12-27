@@ -8,6 +8,10 @@ sectors:
 - edu
 founded: 2024
 address: Số 14 Lam Sơn, Phường 2, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.66680
+- 10.80867
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực giáo dục; thành lập năm 2024; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sector: education; founded in 2024; stage: minimum viable product (MVP).'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 296, Nguyễn Văn Đậu, Phường Bình Lợi Trung, TP. Hồ Chí Minh
+coordinates:
+- 106.69402
+- 10.81406
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu, chuyển giao công nghệ trong xây dựng, quản lý, bảo trì đường bộ; khảo sát dữ liệu đường bộ, tư vấn lập dự án, giám sát, thẩm tra, kiểm định chất lượng công trình và thí nghiệm vật liệu giao thông.'
   en: 'Centre researching and transferring technology for road construction, management and maintenance; it surveys road condition data and provides project preparation, supervision, appraisal, quality inspection of works and testing of road materials.'

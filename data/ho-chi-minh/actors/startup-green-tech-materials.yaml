@@ -9,6 +9,10 @@ sectors:
 - climate
 founded: 2021
 address: Số nhà 63/4A đường Ngô Đức Kế, phường 7, TP.Vũng Tàu
+coordinates:
+- 107.08320
+- 10.36665
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực khác; thành lập năm 2021; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: other; founded in 2021; stage: startup.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 37, Trần Quý Khoách, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68808
+- 10.79322
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm tư vấn và đào tạo về kinh tế, quản lý, chủ yếu là quản lý chất lượng, cùng các mảng marketing, xuất nhập khẩu, tài chính - kế toán, dự án đầu tư, thương hiệu và nhượng quyền.'
   en: 'Centre providing consulting and training in economics and management, mainly quality management, along with marketing, import-export, finance and accounting, investment projects, branding and franchising.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 52, Đường số 6, Phường Long Trường, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.79150
+- 10.79958
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu đa lĩnh vực về xử lý chất thải, hóa vô cơ – hữu cơ, phân bón, quan trắc và phục hồi môi trường, cảm biến sinh học, vật liệu nano, địa kỹ thuật và hạ tầng; cung cấp thử nghiệm, giám định chất lượng, tư vấn tiêu chuẩn và phòng thử nghiệm.'
   en: 'A multi-field research centre covering waste treatment, inorganic and organic chemistry, fertilisers, environmental monitoring and remediation, biosensors, nanomaterials, geotechnics and infrastructure; it provides quality testing and inspection and advises on standards and testing laboratories.'

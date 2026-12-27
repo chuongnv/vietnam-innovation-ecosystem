@@ -15,6 +15,10 @@ sectors:
 status: active
 website: https://azrobotics.com
 address: Tòa nhà X2 Office, 458 Nguyễn Hữu Thọ, phường Cẩm Lệ, TP Đà Nẵng
+coordinates:
+- 108.20834
+- 16.03096
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Thiết kế, sản xuất linh kiện và hệ thống UAV tại Đà Nẵng, gồm bộ điều khiển bay, bộ điều tốc, hệ động lực, truyền dẫn đa kênh, AI trên thiết bị và phần mềm quản lý đội bay. Có tên trong danh bạ đối tác của Đề án kinh tế không gian tầm thấp (QĐ 5480/QĐ-UBND).
   en: Da Nang company designing and building UAV components and systems, including flight controllers, ESCs, propulsion, multi-channel datalinks, onboard AI and fleet software. Listed in the partner directory of the city's low-altitude economy scheme (Decision 5480/QD-UBND).

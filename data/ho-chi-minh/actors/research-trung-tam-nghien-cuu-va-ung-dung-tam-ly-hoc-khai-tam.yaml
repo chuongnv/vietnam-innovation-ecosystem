@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 521/105C, Cách Mạng Tháng Tám, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68553
+- 10.77572
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Trung tâm nghiên cứu tâm lý học chuyên ngành, cung cấp dịch vụ tư vấn, chuyển giao kết quả nghiên cứu và bồi dưỡng chuyên môn về tâm lý.'
   en: 'A centre researching applied psychology, providing consulting, transfer of research results and professional training in psychology.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 12, Tân Trào, Phường Tân Mỹ, Thành phố Hồ Chí Minh
+coordinates:
+- 106.72335
+- 10.72931
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu về kinh doanh, quản trị, công nghệ phần mềm và hệ thống thông tin – truyền thông phục vụ kinh tế số; cung cấp dịch vụ hội thảo, thông tin khoa học, môi giới và tư vấn chuyển giao công nghệ.'
   en: 'An institute researching business, management, software engineering and ICT systems for the digital economy; it offers conferences, S&T information, and technology-transfer brokerage and consulting.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 12, Nguyễn Văn Bảo, Phường Hạnh Thông, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68681
+- 10.82238
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu công nghệ sinh học và thực phẩm cho các ngành công nghiệp cùng nông, lâm, ngư nghiệp; sản xuất thử chế phẩm sinh học, thử nghiệm mô hình, thiết bị, đồng thời tư vấn và đào tạo trong lĩnh vực này.'
   en: 'Institute researching biotechnology and food technology for industry, agriculture, forestry and fisheries; it pilot-produces bio-products, trials models and equipment, and offers consulting and training in the field.'

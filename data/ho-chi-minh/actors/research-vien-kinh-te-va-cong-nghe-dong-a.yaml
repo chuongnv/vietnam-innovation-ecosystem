@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 1, Đường 34, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.60704
+- 10.74763
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Viện nghiên cứu ứng dụng về kinh doanh, quản trị kinh doanh và triết học; sản xuất thử, chuyển giao phần mềm phục vụ tài chính, kế toán và quản trị doanh nghiệp, kèm dịch vụ tư vấn và đào tạo.'
   en: 'An institute conducting applied research in business, management and philosophy; it develops and transfers software for finance, accounting and business management, along with consulting and training services.'

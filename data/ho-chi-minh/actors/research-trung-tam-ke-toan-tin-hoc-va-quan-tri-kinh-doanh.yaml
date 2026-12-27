@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 54/2A-54/4-54/5, Thoại Ngọc Hầu, Phường Tân Phú, Thành phố Hồ Chí Minh
+coordinates:
+- 106.63836
+- 10.78370
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng trong kinh doanh và quản trị kinh doanh; phát triển thử nghiệm phần mềm kế toán, quản trị, cung cấp tư vấn và đào tạo chuyên môn.'
   en: 'Centre researching and applying business and management practices; it develops and pilots accounting and management software and provides consulting and professional training.'

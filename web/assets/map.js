@@ -82,6 +82,8 @@
     new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     if (window.matchMedia) { var mq = window.matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", retheme); }
     el._layer = L.layerGroup().addTo(map);
+    /* Tọa độ hồ sơ lấy phần lớn từ hai nguồn mở này. */
+    map.attributionControl.addAttribution('&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://overturemaps.org">Overture Maps</a>');
     return map;
   }
 
@@ -96,14 +98,33 @@
         var css = getComputedStyle(document.documentElement);
         var sea = css.getPropertyValue("--sea").trim() || "#C8201C", sun = css.getPropertyValue("--sun").trim() || "#1F4E8C";
         var b = [];
-        feats.forEach(function (f) {
-          var c = f.geometry.coordinates, p = f.properties, ll = [c[1], c[0]];
-          var m = L.circleMarker(ll, { radius: p.precision === "ward" ? 7 : 9, weight: 2, color: "#FFFFFF", fillColor: p.precision === "ward" ? sun : sea, fillOpacity: .9 });
-          var d = document.createElement("div"), a = document.createElement("a"); a.href = VIE.root + (p.url || ("to-chuc/" + p.id + "/"));
-          a.textContent = VIE.name({ name: { vi: p.name, en: p.name_en } });
-          d.append(a, document.createElement("br"), VIE.el("span", "muted", VIE.typeLabel(p.type) + (p.precision === "ward" ? " (" + VIE.t("by_ward") + ")" : "")));
-          m.bindPopup(d); m.addTo(el._layer); b.push(ll);
+        /* Nhiều tổ chức chung một địa chỉ: gộp thành một điểm, ô thông tin liệt kê đủ. */
+        var spots = {};
+        feats.forEach(function (f) { var c = f.geometry.coordinates, k = c[0].toFixed(4) + "," + c[1].toFixed(4); (spots[k] = spots[k] || []).push(f); });
+        Object.keys(spots).forEach(function (k) {
+          var fs = spots[k], c = fs[0].geometry.coordinates, ll = [c[1], c[0]];
+          var rough = fs.every(function (f) { return f.properties.precision !== "address"; });
+          var m = L.circleMarker(ll, { radius: (rough ? 6 : 7) + Math.min(fs.length - 1, 5), weight: 1.5, color: "#FFFFFF", fillColor: rough ? sun : sea, fillOpacity: .9 });
+          m.bindPopup(function () {
+            var d = document.createElement("div");
+            fs.forEach(function (f) {
+              var p = f.properties, r = document.createElement("p"), a = document.createElement("a"); r.style.margin = "0 0 8px";
+              a.href = VIE.root + (p.url || ("to-chuc/" + p.id + "/"));
+              a.textContent = VIE.name({ name: { vi: p.name, en: p.name_en } });
+              var how = p.precision === "ward" ? "by_ward" : p.precision === "street" ? "by_street" : "";
+              r.append(a, document.createElement("br"), VIE.el("span", "muted", VIE.typeLabel(p.type) + (how ? " (" + VIE.t(how) + ")" : "")));
+              d.append(r);
+            });
+            return d;
+          }, { maxHeight: 260 });
+          m.addTo(el._layer); b.push(ll);
         });
+        /* Lọc theo một thành phố mà vài hồ sơ có trụ sở nơi khác: vẫn mở bản đồ ở thành phố đó. */
+        var mid = function (i) { return b.map(function (x) { return x[i]; }).sort(function (x, y) { return x - y; })[b.length >> 1]; };
+        if (b.length > 20) {
+          var la = mid(0), ln = mid(1), near = b.filter(function (x) { return Math.abs(x[0] - la) < 1 && Math.abs(x[1] - ln) < 1; });
+          if (near.length >= b.length * 0.95) b = near;
+        }
         setTimeout(function () { map.invalidateSize(); if (b.length) map.fitBounds(b, { padding: [40, 40], maxZoom: 13 }); }, 50);
         if (note) note.textContent = VIE.lang() === "en"
           ? feats.length + " of " + (ids ? ids.length : g.features.length) + " results have a location. Add an address to a profile to put it on the map."

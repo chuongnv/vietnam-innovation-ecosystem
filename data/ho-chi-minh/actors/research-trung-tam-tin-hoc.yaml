@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 227, Nguyễn Văn Cừ, TP. Hồ Chí Minh
+coordinates:
+- 106.68238
+- 10.76278
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng công nghệ thông tin, sản xuất thử, chuyển giao và kinh doanh sản phẩm CNTT; cung cấp tư vấn, giám sát, thẩm định dự án CNTT, các dịch vụ CNTT và đào tạo tin học.'
   en: 'A centre doing applied IT research that pilots, transfers and sells IT products; it provides consulting, supervision and appraisal of IT projects, IT services and computer training.'

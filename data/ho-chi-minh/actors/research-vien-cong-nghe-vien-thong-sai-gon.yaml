@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 100, Đào Duy Anh, Phường Đức Nhuận, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67571
+- 10.80713
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu và triển khai công nghệ thông tin, cơ điện tử và viễn thông; sản xuất thử, chuyển giao công nghệ và tư vấn khảo sát, thiết kế, giám sát, quản lý dự án công trình điện tử – viễn thông.'
   en: 'An institute researching and deploying IT, mechatronics and telecommunications technology; it pilots and transfers technology and provides survey, design, supervision and project-management consulting for electronics and telecom works.'

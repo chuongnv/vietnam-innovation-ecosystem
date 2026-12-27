@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 78, Thông Tây Hội, Phường Gò Vấp, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66884
+- 10.83289
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về quản trị kinh doanh; cung cấp dịch vụ tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và các khóa bồi dưỡng về quản trị.'
   en: 'Institute doing applied research in business administration; offers consulting, transfer of research results, scientific information and management training courses.'

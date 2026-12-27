@@ -17,7 +17,7 @@
       upcoming: "Sắp diễn ra", past: "Đã diễn ra", organizer: "Đơn vị tổ chức", all_events: "Tất cả sự kiện",
       policy_search: "Tìm văn bản, nội dung…", all_policies: "Tất cả chính sách",
       map_note: "{a} trên {b} hồ sơ đã có vị trí trên bản đồ.", map_help: "Biết địa chỉ chính xác của một tổ chức? Thêm tọa độ để tổ chức đó hiện trên bản đồ.",
-      no_place: "Chưa có vị trí", by_ward: "Vị trí theo phường, xã", by_addr: "Vị trí theo địa chỉ"
+      no_place: "Chưa có vị trí", by_ward: "Vị trí theo phường, xã", by_street: "Vị trí gần đúng, theo đường", by_addr: "Vị trí theo địa chỉ"
     },
     en: {
       nav_home: "Home", nav_dir: "Directory", nav_map: "Map", nav_opps: "Opportunities", nav_cities: "Places", nav_sectors: "Sectors", nav_data: "Data", search_ph2: "Search by name, sector, description…", r_hai_phong: "Hai Phong", nav_events: "Events", nav_policy: "Policies", nav_contribute: "Contribute",
@@ -35,7 +35,7 @@
       upcoming: "Upcoming", past: "Past", organizer: "Organiser", all_events: "All events",
       policy_search: "Search documents, content…", all_policies: "All policies",
       map_note: "{a} of {b} profiles have a location on the map.", map_help: "Know an organisation's exact address? Add coordinates so it shows on the map.",
-      no_place: "No location yet", by_ward: "Located by ward or commune", by_addr: "Located by address"
+      no_place: "No location yet", by_ward: "Located by ward or commune", by_street: "Approximate, located by street", by_addr: "Located by address"
     }
   };
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },

@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2019
 address: 74 đường số 10, cityland, Phường Gò Vấp
+coordinates:
+- 106.66886
+- 10.83677
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2019; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2019; stage: startup.'

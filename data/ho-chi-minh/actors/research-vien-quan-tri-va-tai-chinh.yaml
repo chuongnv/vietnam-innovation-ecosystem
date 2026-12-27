@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 60, Nguyễn Văn Thủ, Phường Gia Định, Thành phố Hồ Chí Minh
+coordinates:
+- 106.70144
+- 10.79221
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 591/2, Lê Hồng Phong, Phường Phú Lợi, Thành phố Thủ Đức
+coordinates:
+- 106.68307
+- 10.96791
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM, trực thuộc VIỆN KHOA HỌC LÂM NGHIỆP NAM BỘ.
   en: Science and technology organisation in Ho Chi Minh City, under the Forest Science Institute of South Vietnam.

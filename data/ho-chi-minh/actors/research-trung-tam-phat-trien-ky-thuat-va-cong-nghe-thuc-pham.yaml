@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 243, Phan Đăng Lưu, Phường Đức Nhuận, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68081
+- 10.79946
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm triển khai dự án công nghiệp, dân dụng, hạ tầng kỹ thuật và cấp thoát nước; cung cấp dịch vụ tư vấn thiết kế, cung ứng và lắp đặt thiết bị, xây dựng phòng thí nghiệm, hệ thống xử lý môi trường, giám định hàng hóa và kiểm soát an toàn thực phẩm.'
   en: 'Centre carrying out industrial, civil, water-supply and drainage and technical-infrastructure projects; it offers design consulting, equipment supply and installation, laboratory and environmental-treatment system construction, goods inspection and food-safety control.'

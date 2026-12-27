@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 119, Trường Định, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68858
+- 10.77846
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng công nghệ sinh học trong hóa sinh, công nghệ gen, nhân giống cây trồng – vật nuôi, vật liệu và nhiên liệu sinh học; sản xuất thử, kinh doanh sản phẩm nghiên cứu và tư vấn, chuyển giao công nghệ.'
   en: 'An applied biotechnology research centre working on biochemistry, gene technology, plant and animal breeding, and bio-based materials and fuels; it pilots and sells research products and offers consulting and technology transfer.'

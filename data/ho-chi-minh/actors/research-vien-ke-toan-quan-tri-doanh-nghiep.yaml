@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 157, Lý Chính Thắng, TP. Hồ Chí Minh
+coordinates:
+- 106.68451
+- 10.78396
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về quản trị kinh doanh, chú trọng kế toán quản trị doanh nghiệp; cung cấp dịch vụ tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và bồi dưỡng chuyên môn.'
   en: 'Institute doing applied research in business administration with a focus on management accounting; offers consulting, transfer of research results, scientific information and professional training.'

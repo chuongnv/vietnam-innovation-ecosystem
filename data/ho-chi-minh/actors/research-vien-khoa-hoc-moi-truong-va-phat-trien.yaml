@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 179, Bạch Đằng, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67558
+- 10.81602
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu ứng dụng về quan trắc và xử lý ô nhiễm, quản lý chất thải, khía cạnh xã hội của môi trường và quy hoạch đô thị, nông thôn; cung cấp tư vấn, chuyển giao công nghệ và đào tạo, bồi dưỡng.'
   en: 'An institute conducting applied research on pollution monitoring and treatment, waste management, social aspects of the environment and urban and rural planning; it provides consulting, technology transfer and training.'

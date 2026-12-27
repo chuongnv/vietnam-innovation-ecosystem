@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 20, Ngô Thời Nhiệm, TP. Hồ Chí Minh
+coordinates:
+- 106.68863
+- 10.77944
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Trường Đại học Sài Gòn, nghiên cứu và chuyển giao công nghệ về môi trường, năng lượng và tái tạo tài nguyên; tư vấn đánh giá tác động môi trường, quan trắc, phân tích và thiết kế, thi công công trình xử lý chất thải, tiết kiệm năng lượng.'
   en: 'An institute under Saigon University researching and transferring technology in environment, energy and resource recovery; it provides environmental impact assessment, monitoring and analysis, and designs and builds waste-treatment and energy-saving installations.'

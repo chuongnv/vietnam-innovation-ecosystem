@@ -13,6 +13,10 @@ sectors:
 website: https://avocaapp.com/
 website_status: Tên miền avocaapp.com không còn hoạt động (11/2026)
 address: 25 Xuan Tam, Đà Nẵng
+coordinates:
+- 108.21577
+- 16.08868
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Dự án học tập ứng dụng AI.
   en: AI-powered learning project.

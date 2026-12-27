@@ -10,6 +10,10 @@ sectors:
 founded: 2019
 website: https://davenghethuat.com/
 address: 19 Bạch Đằng, Phường Bà Rịa, Thành phố Hồ Chí Minh
+coordinates:
+- 107.16931
+- 10.49419
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Dự án khởi nghiệp thu gom, xử lý vỏ sò, ốc thải bỏ và chế tác thành đồ lưu niệm, quà tặng và vật phẩm trang trí, nhằm giảm rác thải hải sản ra môi trường.'
   en: 'A startup project that collects and processes discarded shells of clams and snails and crafts them into souvenirs, gifts and decorative items, reducing seafood waste in the environment.'

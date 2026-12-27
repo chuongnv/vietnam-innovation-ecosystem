@@ -11,6 +11,10 @@ founded: 2025
 contact_email: "contact@obacker.com"
 contact_phone: "02 888 999 789"
 address: "Tầng 2, 06 Trần Phú, phường Hải Châu, Đà Nẵng"
+coordinates:
+- 108.22257
+- 16.08162
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: "Dịch vụ back-office trọn gói cho doanh nghiệp: kế toán, thuế, pháp lý, nhân sự và hành chính văn phòng. Cùng DISSC tổ chức hội thảo pháp lý, thuế, dữ liệu (12/2025)."
   en: "Back-office services for businesses: accounting, tax, legal, HR and office administration. Co-hosted a legal, tax and data workshop with DISSC (December 2025)."

@@ -7,6 +7,10 @@ categories:
 sectors:
 - ai
 address: Phòng 23-6, Tầng 23 Tòa Nhà UOA Tower, Số 6 Tân Trào, Phường Tân Mỹ, TP. Hồ Chí Minh
+coordinates:
+- 106.72480
+- 10.73006
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 1, Mạc Đĩnh Chi, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.70164
+- 10.78265
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng trong lĩnh vực môi trường; cung cấp dịch vụ thử nghiệm mẫu môi trường, nông nghiệp, thực phẩm, đánh giá tác động môi trường, quy hoạch, tư vấn và đào tạo.'
   en: 'Centre conducting environmental research and applications; it offers testing of environmental, agricultural and food samples, environmental impact assessment, planning, consulting and training.'

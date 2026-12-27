@@ -8,6 +8,10 @@ sectors:
 - marketing
 founded: 2023
 address: 28 Trường Sơn, Phường Tân Sơn Nhất, TP. HCM
+coordinates:
+- 106.66484
+- 10.80881
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Doanh nghiệp vận hành quảng cáo ngoài trời dạng kỹ thuật số, đi kèm hệ thống đo lường hiệu quả và quản lý chiến dịch cho nhà quảng cáo.'
   en: 'Company operating digital out-of-home advertising, with a built-in system for measuring performance and managing campaigns for advertisers.'

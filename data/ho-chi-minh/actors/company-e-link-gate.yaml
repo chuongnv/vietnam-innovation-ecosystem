@@ -8,6 +8,10 @@ sectors:
 - deeptech
 - ai
 address: 35, Nguyễn Thông, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68466
+- 10.77798
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

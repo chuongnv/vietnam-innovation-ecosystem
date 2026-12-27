@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 98, Vũ Tông Phan, Phường Bình Trưng, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.74077
+- 10.79662
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, phát triển công nghệ về kiến trúc, kỹ thuật xây dựng, hạ tầng đô thị, giao thông, thủy lợi và vật liệu xây dựng, kể cả vật liệu tiên tiến; dịch vụ gồm thử nghiệm và giám định chất lượng hàng hóa, tư vấn, giám sát dự án xây dựng, môi giới chuyển giao công nghệ và đào tạo.'
   en: 'Institute researching architecture, construction engineering, urban infrastructure, transport and irrigation works, and building and advanced materials; services include product testing and quality inspection, consulting and supervision of construction projects, technology transfer brokerage and training.'

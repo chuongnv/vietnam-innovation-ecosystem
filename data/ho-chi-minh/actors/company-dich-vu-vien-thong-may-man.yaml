@@ -5,6 +5,10 @@ type: company
 categories:
 - Doanh nghiệp khoa học và công nghệ
 address: 02-04, Alexandre De Rhodes, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.69761
+- 10.78068
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

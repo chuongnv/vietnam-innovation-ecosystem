@@ -8,6 +8,10 @@ sectors:
 - edu
 founded: 2017
 address: Tầng 2 Toà nhà MIOS, 121 Hoàng Hoa Thám, Phường Gia Định, Tp.HCM
+coordinates:
+- 106.68853
+- 10.80801
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực giáo dục; thành lập năm 2017; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: education; founded in 2017; stage: startup.'

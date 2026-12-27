@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 1A, Hoàng Diệu, TP. Hồ Chí Minh
+coordinates:
+- 106.67217
+- 10.79616
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện trực thuộc Trường Đại học Kinh tế TP.HCM, nghiên cứu kinh tế phục vụ quản lý tài nguyên và môi trường cùng quản trị kinh doanh; tư vấn chính sách, phát triển doanh nghiệp, tổ chức hội thảo, đào tạo và hỗ trợ đào tạo sau đại học của trường.'
   en: 'An institute under the University of Economics Ho Chi Minh City (UEH) researching economics for natural resource and environmental management as well as business management; it provides policy and business-development advice, workshops and training, and supports the university''s postgraduate programmes.'

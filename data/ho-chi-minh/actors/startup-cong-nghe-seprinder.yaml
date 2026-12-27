@@ -11,6 +11,10 @@ sectors:
 founded: 2024
 website: https://seprinder.com
 address: 93 Trần Thánh Tông, Phường Tân Sơn, TP Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.64017
+- 10.82822
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Doanh nghiệp công nghệ hoạt động trong lĩnh vực IoT và in 3D, xây dựng và vận hành sàn thương mại điện tử Seprinder cho sản phẩm kỹ thuật số.'
   en: 'A technology company working in IoT and 3D printing that builds and operates Seprinder, an e-commerce marketplace for digital products.'

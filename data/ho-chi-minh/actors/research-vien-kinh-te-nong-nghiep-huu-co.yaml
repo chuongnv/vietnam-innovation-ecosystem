@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 216, Phạm Thái Bường, Phường Tân Hưng, TP. Hồ Chí Minh
+coordinates:
+- 106.70960
+- 10.72748
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu ứng dụng về chọn tạo và nhân giống cây trồng, chăm sóc vật nuôi, hóa hữu cơ và quản trị kinh doanh hướng tới nông nghiệp hữu cơ; sản xuất thử từ kết quả nghiên cứu, tư vấn và chuyển giao.'
   en: 'An institute conducting applied research on crop breeding and propagation, livestock care, organic chemistry and business management oriented to organic agriculture; it pilots research outputs and provides consulting and transfer.'

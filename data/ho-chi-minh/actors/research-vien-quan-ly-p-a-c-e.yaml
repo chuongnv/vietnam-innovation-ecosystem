@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 341, Nguyễn Trãi, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.68965
+- 10.76871
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về quản trị kinh doanh; cung cấp dịch vụ tư vấn, chuyển giao kết quả, phổ biến thông tin khoa học và bồi dưỡng chuyên môn về quản lý.'
   en: 'Institute doing applied research in business administration; offers consulting, transfer of research results, scientific information and professional management training.'

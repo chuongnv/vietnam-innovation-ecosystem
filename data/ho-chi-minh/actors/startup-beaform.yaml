@@ -8,6 +8,10 @@ sectors:
 - agrifood
 founded: 2025
 address: Bcons Plaza, 22A/6 Đ. Thống Nhất, Đông Hoà, Dĩ An, Bình Dương
+coordinates:
+- 106.79185
+- 10.89309
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực sản xuất tp, nông/lâm nghiệp; thành lập năm 2025; giai đoạn Ý tưởng.'
   en: 'Profile on HOIP – sectors: food production, agriculture/forestry; founded in 2025; stage: idea.'

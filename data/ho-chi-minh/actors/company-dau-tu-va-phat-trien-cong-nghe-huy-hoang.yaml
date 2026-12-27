@@ -5,6 +5,10 @@ type: company
 categories:
 - Doanh nghiệp khoa học và công nghệ
 address: 343, Phạm Ngũ Lão, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.69007
+- 10.76721
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Doanh nghiệp khoa học và công nghệ tại TP.HCM, được Sở KH&CN TP.HCM cấp giấy chứng nhận.
   en: Science and technology enterprise in Ho Chi Minh City, certified by the Ho Chi Minh City Department of Science and Technology.

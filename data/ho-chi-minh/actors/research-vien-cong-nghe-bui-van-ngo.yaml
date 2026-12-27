@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 241, An Dương Vương, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.62034
+- 10.72946
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện trực thuộc Công ty TNHH Bùi Văn Ngọ Cơ khí Sài Gòn, nghiên cứu phát triển công nghệ về cơ khí chế tạo máy, CNTT và điện - điện tử; kinh doanh sản phẩm từ nghiên cứu, tư vấn và chuyển giao công nghệ.'
   en: 'Institute under Bui Van Ngo Saigon Mechanical Co., Ltd., researching and developing electrical and electronic engineering, IT and machine building; it sells research-based products and offers consulting and technology transfer.'

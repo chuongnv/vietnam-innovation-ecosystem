@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 103/33, Tân Hóa, Phường Phú Thạnh, Thành phố Hồ Chí Minh
+coordinates:
+- 106.63427
+- 10.75786
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu khoa học môi trường, xử lý chất thải, sản xuất sạch, phục hồi môi trường, quan trắc ô nhiễm và đa dạng sinh học; cung cấp tư vấn, chuyển giao công nghệ, thông tin và bồi dưỡng chuyên môn.'
   en: 'Centre researching environmental science, waste treatment, cleaner production, environmental remediation, pollution monitoring and biodiversity; it provides consulting, technology transfer, information and professional training.'

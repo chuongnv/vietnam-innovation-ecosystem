@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 14/23, Đường số 53, Phường An Hội Tây, Thành phố Hồ Chí Minh
+coordinates:
+- 106.64495
+- 10.85226
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm trực thuộc Công ty CP Nam Công Group, nghiên cứu xây dựng, cơ khí chế tạo máy, vật liệu, kỹ thuật thực phẩm và phần mềm; sản xuất thử, tư vấn, chuyển giao công nghệ, tổ chức hội thảo và đào tạo.'
   en: 'Centre under Nam Cong Group JSC researching construction, mechanical engineering, materials, food engineering and software; it carries out pilot production, consulting, technology transfer, seminars and training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 9, Sông Thương, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.66742
+- 10.80873
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm cung cấp dịch vụ đại diện và tư vấn sở hữu trí tuệ, tư vấn chuyển giao công nghệ và xây dựng tiêu chuẩn cho tổ chức, doanh nghiệp có nhu cầu.'
   en: 'A centre providing intellectual property representation and advice, technology transfer consulting and standards development advice for organisations and businesses.'

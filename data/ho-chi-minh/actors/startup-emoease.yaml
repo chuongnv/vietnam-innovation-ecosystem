@@ -8,6 +8,10 @@ sectors:
 - health
 founded: 2025
 address: Số 281/50/9 Lê Văn Sỹ, Phường Tân Sơn Hòa, TP Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.66710
+- 10.79320
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực y tế, CSSK; thành lập năm 2025; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sectors: medical, healthcare; founded in 2025; stage: minimum viable product (MVP).'

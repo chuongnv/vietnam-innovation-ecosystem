@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 121, Lý Chính Thắng, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68504
+- 10.78736
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm trực thuộc Hội Y tế công cộng TP.HCM, nghiên cứu và ứng dụng trong các mảng y tế công cộng, dinh dưỡng, thực phẩm; đồng thời chuyển giao thành quả nghiên cứu, tư vấn, cung cấp thông tin và tập huấn.'
   en: 'Centre under the Ho Chi Minh City Public Health Association, researching and applying knowledge in public health, nutrition and food; it also transfers research results and provides consulting, information and training.'

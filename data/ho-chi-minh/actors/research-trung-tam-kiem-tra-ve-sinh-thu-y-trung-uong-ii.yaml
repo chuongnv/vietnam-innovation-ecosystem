@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 521/1 Hoàng Văn Thụ, Phường Tân Sơn Nhất, TP. Hồ Chí Minh
+coordinates:
+- 106.65680
+- 10.79590
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Đơn vị trực thuộc Cục Thú y, xây dựng phương pháp thử và tiêu chuẩn kỹ thuật; xét nghiệm vệ sinh thú y và an toàn thực phẩm cho động vật và sản phẩm từ động vật, thức ăn chăn nuôi, thuốc thú y; đánh giá, chứng nhận cơ sở và đào tạo.'
   en: 'Unit under the Department of Animal Health, developing test methods and technical standards; it tests veterinary hygiene and food-safety indicators for animals, animal products, feed and veterinary drugs, and assesses and certifies facilities and provides training.'

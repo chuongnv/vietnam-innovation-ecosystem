@@ -8,6 +8,10 @@ sectors:
 - climate
 founded: 2025
 address: 1007 Phan Văn Trị, Phường 1, Quận Gò Vấp
+coordinates:
+- 106.67917
+- 10.83025
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực môi trường; thành lập năm 2025; giai đoạn Sản phẩm / Dịch vụ Sơ khai (MVP).'
   en: 'Profile on HOIP – sector: environment; founded in 2025; stage: minimum viable product (MVP).'

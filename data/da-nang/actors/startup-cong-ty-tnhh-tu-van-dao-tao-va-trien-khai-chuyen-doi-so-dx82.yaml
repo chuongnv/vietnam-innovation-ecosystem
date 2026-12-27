@@ -8,6 +8,10 @@ sectors:
 website: https://dx82.vn/
 contact_email: "support@dx82.vn"
 address: "04 Hải Phòng, phường Hải Châu, Đà Nẵng"
+coordinates:
+- 108.22008
+- 16.07269
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: "Tư vấn, đào tạo và triển khai chuyển đổi số, tập trung vào CRM và tự động hóa bán hàng, chăm sóc khách hàng."
   en: "Digital transformation consulting, training and delivery, focused on CRM and automation of sales and customer care."

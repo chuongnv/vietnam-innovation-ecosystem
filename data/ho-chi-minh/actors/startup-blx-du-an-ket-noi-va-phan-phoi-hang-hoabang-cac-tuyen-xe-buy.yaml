@@ -8,6 +8,10 @@ sectors:
 - mobility
 founded: 2025
 address: 63/19 đường 10 Phường Tăng Nhơn Phú TP.HCM
+coordinates:
+- 106.77635
+- 10.83563
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phương tiện vận tải, logistics; thành lập năm 2025; giai đoạn Ý tưởng.'
   en: 'Profile on HOIP – sectors: transport vehicles, logistics; founded in 2025; stage: idea.'

@@ -6,6 +6,10 @@ categories:
 - Không gian làm việc chung
 - Không gian ĐMST
 address: Tầng 3, 35 Thái Phiên, Đà Nẵng
+coordinates:
+- 108.22249
+- 16.06488
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 region: da-nang
 verification:
   level: unverified

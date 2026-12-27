@@ -8,6 +8,10 @@ type: startup
 categories:
 - Doanh nghiệp khoa học và công nghệ
 address: 217 Nguyen Sinh Sac, Đà Nẵng
+coordinates:
+- 108.16026
+- 16.07206
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Giải pháp kiểm thử tự động cho sản phẩm điện tử, từ bo mạch đến thành phẩm.
   en: Automated testing solutions for electronic products, from circuit boards to finished goods.

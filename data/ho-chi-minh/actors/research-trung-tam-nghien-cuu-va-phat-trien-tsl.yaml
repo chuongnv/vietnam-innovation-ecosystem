@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 592A, Cộng Hòa, Phường Tân Sơn, TP. Hồ Chí Minh
+coordinates:
+- 106.63609
+- 10.80617
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Trung tâm nghiên cứu về an toàn thực phẩm, hóa phân tích, hóa polyme, công nghệ hóa học, vi sinh và sinh học phân tử; cung cấp dịch vụ thử nghiệm, giám định chất lượng hàng hóa, kiểm định – hiệu chuẩn phương tiện đo và chuyển giao công nghệ.'
   en: 'A research centre in food safety, analytical and polymer chemistry, chemical engineering, microbiology and molecular biology; it provides product testing and inspection, calibration of measuring instruments and technology transfer.'

@@ -8,6 +8,10 @@ sectors:
 - edu
 website: https://tex.vn/
 address: 179 Tran Hung Dao, Đà Nẵng
+coordinates:
+- 108.22911
+- 16.07841
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: Công nghệ cho giáo dục và thực nghiệm.
   en: Technology for education and experimentation.

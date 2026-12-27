@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 275B, Phạm Ngũ Lão, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.69173
+- 10.76792
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu, ứng dụng khoa học về lịch sử Việt Nam, gắn với lịch sử dòng họ; cung cấp các dịch vụ tư vấn, chuyển giao kết quả, phổ biến thông tin và tập huấn chuyên môn.'
   en: 'Institute doing applied research on Vietnamese history, with a focus on family lineage history; offers consulting, transfer of research results, information dissemination and professional training.'

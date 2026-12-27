@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 15, Bà Lê Chân, Phường Tân Định, TP. Hồ Chí Minh
+coordinates:
+- 106.68994
+- 10.79110
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm trực thuộc Hội Khoa học Kỹ thuật An toàn Thực phẩm Việt Nam, nghiên cứu về an toàn và công nghệ thực phẩm, dinh dưỡng, thực phẩm chức năng; tư vấn về an toàn thực phẩm, chất lượng hàng hóa và mở các khóa đào tạo ngắn hạn.'
   en: 'Centre under the Vietnam Food Safety Science and Technology Association, researching food safety and technology, nutrition and functional foods; it advises on product quality and food safety and runs short training courses.'

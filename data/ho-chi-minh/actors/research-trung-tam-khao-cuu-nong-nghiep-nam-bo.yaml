@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện/Trung tâm nghiên cứu
 address: 59/9 đường 48, phường Hiệp Bình Chánh, thành phố Thủ Đức, TP. Hồ Chí Minh.
+coordinates:
+- 106.72635
+- 10.83787
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM, trực thuộc Viện Khoa học Kỹ thuật Nông nghiệp Miền Nam.
   en: Science and technology organisation in Ho Chi Minh City, under the Institute of Agricultural Science for Southern Vietnam.

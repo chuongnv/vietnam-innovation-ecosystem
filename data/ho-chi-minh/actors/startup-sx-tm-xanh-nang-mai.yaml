@@ -9,6 +9,10 @@ sectors:
 founded: 2023
 website: https://nangmai.vn/vi/
 address: 41B DC13, p.Tây Thạnh, Tp.HCM
+coordinates:
+- 106.61068
+- 10.80600
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực sản xuất tp, nông/lâm nghiệp; thành lập năm 2023; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: food production, agriculture/forestry; founded in 2023; stage: startup.'

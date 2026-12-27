@@ -8,6 +8,10 @@ sectors:
 - deeptech
 founded: 2019
 address: 654 Bình Giã, phường 10, TP.Vũng Tàu
+coordinates:
+- 107.08896
+- 10.35311
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực khác; thành lập năm 2019; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: other; founded in 2019; stage: startup.'

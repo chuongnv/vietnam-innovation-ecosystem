@@ -9,6 +9,10 @@ sectors:
 founded: 2024
 website: https://leandix.com/
 address: Tầng 8, Tầng 9, Tòa nhà Pearl Plaza, số 561A Điện Biên Phủ, Phường 25, Quận Bình Thạnh, Thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.71849
+- 10.79989
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2024; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2024; stage: startup.'

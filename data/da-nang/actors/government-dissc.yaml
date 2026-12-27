@@ -10,6 +10,10 @@ categories:
 status: inactive
 contact_email: htkndmst@danang.gov.vn
 address: 58 Nguyễn Chí Thanh, Đà Nẵng
+coordinates:
+- 108.22063
+- 16.07437
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: Đã ngừng hoạt động từ 01/11/2026, hợp nhất vào DNIC. Vận hành startupdanang.vn, SURF, DAVAS; nay thuộc Trung tâm ĐMST Đà Nẵng.
   en: Ceased operations on 1 November 2026, merged into DNIC. Operated startupdanang.vn, SURF and DAVAS; now part of the Da Nang Innovation Centre.

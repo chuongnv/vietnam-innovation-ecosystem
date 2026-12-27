@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 126, Nguyễn Thị Minh Khai, Phường Xuân Hòa, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69298
+- 10.77786
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu ứng dụng về quản trị kinh doanh và công nghệ phần mềm; sản xuất thử, kinh doanh sản phẩm nghiên cứu và cung cấp tư vấn, thông tin khoa học, bồi dưỡng chuyên môn.'
   en: 'An institute conducting applied research in business management and software engineering; it pilots and sells research products and offers consulting, S&T information and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 251, Khánh Hội, Phường Vĩnh Hội, TP. Hồ Chí Minh
+coordinates:
+- 106.69860
+- 10.75927
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu và ứng dụng khoa học trong lĩnh vực kinh tế, cung cấp tư vấn và bồi dưỡng về tài chính, kế toán, kiểm toán, quản trị kinh doanh, du lịch, pháp lý, ngoại ngữ và tin học quản lý.'
   en: 'An institute researching and applying science in economics, offering consulting and training in finance, accounting, auditing, business administration, tourism, legal matters, foreign languages and management IT.'

@@ -8,6 +8,10 @@ sectors:
 - edu
 founded: 2017
 address: 606/48 Đường 3/2, Phường Diên Hồng, TP. HCM
+coordinates:
+- 106.66205
+- 10.76675
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực giáo dục; thành lập năm 2017; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: education; founded in 2017; stage: startup.'

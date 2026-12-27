@@ -8,6 +8,10 @@ sectors:
 - property
 founded: 2025
 address: 152 - 154 Võ Văn Kiệt, Phường Bến Thành, TP. Hồ Chí Minh
+coordinates:
+- 106.69895
+- 10.76515
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực khác; thành lập năm 2025; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: other; founded in 2025; stage: startup.'

@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện/Trung tâm nghiên cứu
 address: 104 Bát Nàn, Phường Bình Trưng, TP. Hồ Chí Minh
+coordinates:
+- 106.75165
+- 10.77895
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: Tổ chức khoa học và công nghệ tại TP.HCM.
   en: Science and technology organisation in Ho Chi Minh City.

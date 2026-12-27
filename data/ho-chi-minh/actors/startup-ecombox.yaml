@@ -10,6 +10,10 @@ sectors:
 founded: 2024
 website: https://ecombox.vn
 address: 235, Đường 154, Phường Tăng Nhơn Phú, TP. Hồ Chí Minh
+coordinates:
+- 106.81110
+- 10.86484
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Nền tảng vận hành thương mại điện tử: quay video đóng gói, bán đa kênh và quản lý kho đến từng kệ.'
   en: 'An e-commerce operations platform: packing video recording, multichannel selling and warehouse management down to individual shelves.'

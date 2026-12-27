@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: 57, Yên Đỗ, Phường Gia Định, Thành phố Hồ Chí Minh
+coordinates:
+- 106.69829
+- 10.79911
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu và phát triển công nghệ về điện, điện tử, CNTT-truyền thông, IoT, AI, GIS, cơ khí chế tạo, hóa học và môi trường; cung cấp dịch vụ kiểm định, hiệu chuẩn phương tiện đo, tư vấn chất lượng, mã số mã vạch và chuyển giao kết quả nghiên cứu.'
   en: 'An institute doing research and development in electrical and electronic engineering, ICT, IoT, AI, GIS, mechanical engineering, chemistry and environment; it provides inspection and calibration of measuring instruments, quality consulting, barcoding services and transfer of research results.'

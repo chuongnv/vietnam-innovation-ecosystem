@@ -9,6 +9,10 @@ sectors:
 - agrifood
 founded: 2020
 address: 80 Nguyễn Văn Cừ, Phường Tam Thắng, TP Hồ Chí Minh, Việt Nam
+coordinates:
+- 107.09077
+- 10.36825
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực sản xuất thực phẩm, nông/lâm nghiệp, chế biến, chế tạo; thành lập năm 2020; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: food production, agriculture/forestry, processing, manufacturing; founded in 2020; stage: startup.'

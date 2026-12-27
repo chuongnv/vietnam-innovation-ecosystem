@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 96, Cao Thắng, Phường Xuân Hòa, TP. Hồ Chí Minh
+coordinates:
+- 106.68210
+- 10.79330
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu về quản trị kinh doanh, quan trắc và xử lý ô nhiễm môi trường, hóa phân tích và đo lường; tư vấn ISO, xây dựng phòng thử nghiệm, thử nghiệm – giám định chất lượng sản phẩm và tổ chức bồi dưỡng nghiệp vụ.'
   en: 'A centre researching business management, environmental monitoring and pollution treatment, analytical chemistry and metrology; it advises on ISO systems and testing laboratories, tests and inspects product quality, and runs professional training.'

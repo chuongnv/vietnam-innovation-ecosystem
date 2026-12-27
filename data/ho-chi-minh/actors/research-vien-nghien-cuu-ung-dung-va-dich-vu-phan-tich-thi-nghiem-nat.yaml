@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Viện nghiên cứu
 address: 15, Hoàng Quốc Việt, Phường Phú Thuận, Thành phố Hồ Chí Minh
+coordinates:
+- 106.73810
+- 10.71436
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Viện nghiên cứu công nghệ môi trường và vi sinh trong nông nghiệp, đồng thời cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, tư vấn xây dựng phòng thử nghiệm và bảo trì thiết bị đo lường.'
   en: 'An institute researching environmental technology and agricultural microbiology, which also provides inspection, calibration and testing of measuring instruments, advice on setting up testing laboratories and maintenance of measurement equipment.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 24/4/6A, Trần Ngọc Diện, Phường An Khánh, Thành phố Thủ Đức, Thành phố Hồ Chí Minh
+coordinates:
+- 106.74049
+- 10.80466
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu về tài nguyên, môi trường và biến đổi khí hậu, gồm khí tượng, khí hậu, thủy văn, tài nguyên nước, trắc địa – bản đồ, quy hoạch, xử lý chất thải và quan trắc ô nhiễm; cung cấp tư vấn và chuyển giao kết quả nghiên cứu.'
   en: 'An institute researching natural resources, environment and climate change, including meteorology, climatology, hydrology, water resources, surveying and mapping, planning, waste treatment and pollution monitoring; it provides consulting and transfer of research results.'

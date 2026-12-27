@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 98, Ngô Tất Tố, TP. Hồ Chí Minh
+coordinates:
+- 106.71125
+- 10.79246
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng về quản lý, công nghệ môi trường và an toàn, vệ sinh lao động; sản xuất thử thiết bị bảo hộ, bảo vệ môi trường, tư vấn thiết kế hệ thống xử lý, quan trắc và đào tạo.'
   en: 'Centre researching environmental management and technology as well as occupational safety and health; it pilot-produces protective and environmental equipment and provides treatment-system design, monitoring, consulting and training.'

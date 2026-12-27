@@ -9,6 +9,10 @@ sectors:
 - ai
 founded: 2021
 address: 2/112 Nguyễn Gia Thiều, phường Võ Thị Sáu, Quận 3, thành phố Hồ Chí Minh, Việt Nam
+coordinates:
+- 106.68967
+- 10.77908
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, chế biến, chế tạo; thành lập năm 2021; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT, processing, manufacturing; founded in 2021; stage: startup.'

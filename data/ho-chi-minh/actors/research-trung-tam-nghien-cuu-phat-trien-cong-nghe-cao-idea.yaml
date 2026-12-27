@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 16, Bình Lợi, Phường Bình Lợi Trung, Thành phố Hồ Chí Minh
+coordinates:
+- 106.70661
+- 10.82608
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Trung tâm nghiên cứu cơ khí chính xác, chế tạo máy, robot, tự động hóa và phần mềm nhúng, IoT, quản lý sản xuất; kinh doanh sản phẩm từ kết quả nghiên cứu, môi giới, xúc tiến chuyển giao công nghệ và đào tạo.'
   en: 'Centre researching precision mechanics, machine building, robotics, automation, embedded software, IoT and production-management software; it sells research-based products, brokers and promotes technology transfer and provides training.'

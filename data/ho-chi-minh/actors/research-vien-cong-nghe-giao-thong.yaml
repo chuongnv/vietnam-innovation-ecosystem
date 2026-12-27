@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 92/5, Đường Số 29, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.61242
+- 10.75635
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu ứng dụng về công trình giao thông vận tải, thiết kế và chế tạo máy xây dựng, ô tô, cùng công nghệ phục hồi môi trường; cung cấp tư vấn, chuyển giao kết quả nghiên cứu và bồi dưỡng chuyên môn.'
   en: 'An institute conducting applied research on transport infrastructure, design and manufacture of construction machinery and vehicles, and environmental restoration technology; it provides consulting, transfer of results and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 343/24-26, Sư Vạn Hạnh, TP. Hồ Chí Minh
+coordinates:
+- 106.67021
+- 10.76986
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu và ứng dụng di truyền y học và công nghệ tế bào trong y học, sản xuất thử nghiệm từ kết quả nghiên cứu và cung cấp tư vấn, chuyển giao công nghệ, bồi dưỡng chuyên môn.'
   en: 'An institute doing research and applications in medical genetics and cell technology in medicine, carrying out pilot production and providing consulting, technology transfer and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 370, Trường Chinh, Phường Đông Hưng Thuận, TP. Hồ Chí Minh
+coordinates:
+- 106.62122
+- 10.83440
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm chuyên kiểm định, hiệu chuẩn và thử nghiệm các phương tiện đo, giám định hàng hóa về số lượng lẫn chất lượng; ngoài ra tư vấn thiết lập phòng đo lường, xây dựng tiêu chuẩn, quản lý chất lượng và bảo trì thiết bị.'
   en: 'Centre specialising in inspection, calibration and testing of measuring instruments and in quantity and quality surveys of goods; it also advises on setting up metrology labs, standards, quality management and equipment maintenance.'

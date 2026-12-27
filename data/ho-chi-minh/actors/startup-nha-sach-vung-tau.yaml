@@ -6,6 +6,10 @@ categories:
 - Dịch vụ
 founded: 2013
 address: 62 Trương Văn Bang, Phường 7, Thành phố Vũng Tàu, Tỉnh Bà Rịa - Vũng Tàu
+coordinates:
+- 107.08533
+- 10.36525
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực dịch vụ; thành lập năm 2013; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sector: services; founded in 2013; stage: startup.'

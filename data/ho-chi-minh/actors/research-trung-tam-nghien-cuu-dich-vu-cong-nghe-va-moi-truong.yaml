@@ -6,6 +6,10 @@ categories:
 - Tổ chức khoa học và công nghệ
 - Trung tâm nghiên cứu
 address: 20, Đường số 4, Phường Hòa Hưng, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67909
+- 10.77679
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu, ứng dụng công nghệ xử lý chất thải, sản xuất sạch, tái chế, quan trắc ô nhiễm, thủy văn và tài nguyên nước; cung cấp tư vấn, chuyển giao công nghệ, thông tin và bồi dưỡng chuyên môn.'
   en: 'Centre researching and applying waste treatment, cleaner production, recycling, pollution monitoring, hydrology and water resources; it provides consulting, technology transfer, information and professional training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 28/6, Phạm Huy Thông, Phường An Nhơn, Thành phố Hồ Chí Minh
+coordinates:
+- 106.68251
+- 10.83325
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu về kinh doanh, quản trị kinh doanh và khoa học giáo dục; cung cấp tư vấn chuyển giao kết quả nghiên cứu cùng các khóa tập huấn, bồi dưỡng nghiệp vụ chuyên môn.'
   en: 'An institute researching business, business management and educational science; it provides consulting on the transfer of research results and runs professional training courses.'

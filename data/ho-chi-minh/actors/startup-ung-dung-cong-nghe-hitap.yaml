@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2022
 address: Số 161 Đường Nguyễn Thị Minh Khai, Phường 8, Thành phố Vũng Tàu
+coordinates:
+- 107.09228
+- 10.35122
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT; thành lập năm 2022; giai đoạn Khởi nghiệp.'
   en: 'Profile on HOIP – sectors: software, IT; founded in 2022; stage: startup.'

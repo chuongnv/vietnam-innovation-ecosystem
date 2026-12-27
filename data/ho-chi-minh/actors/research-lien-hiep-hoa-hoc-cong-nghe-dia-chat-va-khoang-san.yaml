@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 4, Đường 19B, Phường An Lạc, TP. Hồ Chí Minh
+coordinates:
+- 106.61802
+- 10.75260
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Tổ chức KH&CN hoạt động trong các ngành địa chất, khoáng vật, trắc địa và bản đồ, kết hợp nghiên cứu với ứng dụng thực tiễn; đồng thời nhận tư vấn, chuyển giao thành quả, cung cấp thông tin và tập huấn chuyên môn.'
   en: 'S&T organisation working in geology, mineralogy, geodesy and cartography, combining research with practical application; it also offers consulting, transfer of results, information services and professional training.'

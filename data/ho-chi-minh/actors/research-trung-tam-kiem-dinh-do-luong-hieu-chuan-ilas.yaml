@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 7/7S, Bà Điểm 9, Xã Bà Điểm, Huyện Hóc Môn, Thành phố Hồ Chí Minh
+coordinates:
+- 106.60521
+- 10.84295
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, tên đường
 description:
   vi: 'Trung tâm trực thuộc Công ty CP Kiểm định Đo lường Hiệu chuẩn ILAS, nghiên cứu cơ khí và chế tạo máy; cung cấp dịch vụ kiểm định, hiệu chuẩn và thử nghiệm cho phương tiện đo, thiết bị.'
   en: 'Centre under ILAS Measurement Inspection and Calibration JSC, researching mechanical engineering and machine building; it provides inspection, calibration and testing services for measuring instruments and equipment.'

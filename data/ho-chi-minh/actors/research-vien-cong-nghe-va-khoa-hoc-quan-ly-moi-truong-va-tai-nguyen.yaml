@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 950/43, Nguyễn Kiệm, Phường Hạnh Thông, Thành phố Hồ Chí Minh
+coordinates:
+- 106.67967
+- 10.82443
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Viện nghiên cứu ứng dụng về quản lý, xử lý chất thải, quan trắc và kiểm soát ô nhiễm, địa chất, tài nguyên nước, thủy văn và thủy sản; cung cấp tư vấn, chuyển giao kết quả nghiên cứu và bồi dưỡng chuyên môn.'
   en: 'An institute conducting applied research on waste management and treatment, pollution monitoring and control, geology, water resources, hydrology and aquaculture; it provides consulting, transfer of results and training.'

@@ -5,6 +5,10 @@ type: research
 categories:
 - Tổ chức khoa học và công nghệ
 address: 195, Linh Trung, Phường Linh Xuân, Thành phố Hồ Chí Minh
+coordinates:
+- 106.78334
+- 10.85805
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, đoạn đường
 description:
   vi: 'Trung tâm nghiên cứu ứng dụng về công trình giao thông và địa kỹ thuật; thử nghiệm, chứng nhận, giám định chất lượng vật liệu xây dựng và tư vấn kỹ thuật cho công trình hạ tầng đô thị, giao thông.'
   en: 'A centre doing applied research on transport works and geotechnics; it tests, certifies and inspects construction materials and provides technical consulting for urban and transport infrastructure.'

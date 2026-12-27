@@ -48,6 +48,10 @@ coordinates:
 coordinates_source: OpenStreetMap 11/2026, số nhà
 ```
 
+Ba mức chính xác ghi ở cuối `coordinates_source`: `số nhà`, `đoạn đường` (suy từ số nhà lân cận) và `tên đường` (điểm giữa đoạn đường trong phường). Hai mức sau hiện trên bản đồ là vị trí gần đúng.
+
+Để tìm tọa độ hàng loạt cho hồ sơ đã có địa chỉ ở TP.HCM, Hà Nội, Đà Nẵng, chạy `python3 tools/tim_toa_do.py`, thêm `--ghi` để ghi vào hồ sơ. Công cụ dùng dữ liệu mở của [Overture Maps](https://overturemaps.org), trong đó có OpenStreetMap; địa chỉ thiếu phường hoặc không đủ chứng cứ thì bỏ qua.
+
 Tác nhân chưa có tọa độ nhưng có trường `place` sẽ hiện ở vị trí của phường, xã đó, nếu phường, xã đã có tọa độ trong `places.yaml`.
 
 ## Cơ hội (`opportunities.yaml`)

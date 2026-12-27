@@ -8,6 +8,10 @@ sectors:
 - ai
 founded: 2016
 address: P507, Lô A, 44 Đặng Văn Ngữ, F10, Q.Phú Nhuận
+coordinates:
+- 106.66934
+- 10.79514
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà
 description:
   vi: 'Nền tảng phân tích dữ liệu low-code với các mẫu dashboard tùy biến, kết nối dữ liệu đám mây và Google Sheets, giúp doanh nghiệp xây dựng báo cáo phân tích với chi phí thấp.'
   en: 'A low-code data analytics platform with customisable dashboard templates that connects to cloud data and Google Sheets, helping businesses set up analytics reporting at low cost.'
