@@ -409,6 +409,7 @@ img.person{border-radius:50%!important;object-fit:cover!important;padding:0!impo
 .vc-fig .vb{font-weight:700;fill:var(--ink)}
 .vc-fig .lb2{font-weight:700;fill:var(--sun)}
 .vc-pipe td,.vc-pipe th{vertical-align:top}
+.vc-deals{min-width:860px}.vc-deals td{white-space:normal}
 @media (max-width:860px){.vc-charts{grid-template-columns:1fr}.vc-fig.half{grid-column:1/-1}}
 .vc-fig .legend .lg-i i{width:12px;height:12px}
 /* Danh bạ trên trang địa phương */
