@@ -1,0 +1,25 @@
+id: company-bach-tung-motor
+name:
+  vi: Bách Tùng Motor
+type: company
+categories:
+- Động cơ, linh kiện UAV
+- Cơ khí chính xác
+sectors:
+- deeptech
+status: active
+description:
+  vi: 'Phát triển động cơ không chổi than (BLDC) cho máy bay không người lái, dựa trên năng lực gia công cơ khí của Công ty TNHH Cơ khí và Xây dựng Bách Tùng, có nhà máy tại Bình Dương cũ (nay thuộc TP.HCM) và Đà Nẵng. Theo VietNamNet, động cơ đạt công suất đỉnh 3.800 W, lực đẩy khoảng 22 kg.'
+  en: 'Develops brushless (BLDC) motors for drones, building on the machining capacity of Bach Tung Mechanical and Construction Co., Ltd., which has plants in former Binh Duong (now part of Ho Chi Minh City) and Da Nang. VietNamNet reports peak power of 3,800 W and about 22 kg of thrust.'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: năng lực công nghệ, sản xuất UAV và cơ hội tham gia chuỗi giá trị toàn cầu.'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: ho-chi-minh
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- VietNamNet – Bách Tùng “lên đời” chuỗi cung ứng bằng động cơ drone Việt
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://vietnamnet.vn/bach-tung-len-doi-chuoi-cung-ung-bang-dong-co-drone-viet-2477185.html

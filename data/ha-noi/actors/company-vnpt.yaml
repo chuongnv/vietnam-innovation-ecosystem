@@ -1,0 +1,31 @@
+id: company-vnpt
+name:
+  vi: Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT)
+  en: Vietnam Posts and Telecommunications Group
+alt_names:
+- VNPT
+- Tập đoàn VNPT
+type: company
+categories:
+- Tập đoàn nhà nước
+- Viễn thông, công nghệ thông tin
+sectors:
+- ai
+status: active
+website: https://vnpt.com.vn/
+address: Tòa nhà VNPT, 57 Huỳnh Thúc Kháng, phường Láng, Hà Nội
+description:
+  vi: 'Tập đoàn nhà nước về viễn thông và công nghệ thông tin, gồm hạ tầng số, dịch vụ viễn thông (VinaPhone), dịch vụ số (VNPT-Media), giải pháp số (VNPT-IT) và sản phẩm công nghiệp công nghệ (VNPT Technology).'
+  en: 'State-owned telecommunications and IT group covering digital infrastructure, telecom services (VinaPhone), digital services (VNPT-Media), digital solutions (VNPT-IT) and industrial technology products (VNPT Technology).'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: kết quả thí điểm Chương trình hỗ trợ cửa hàng, hộ kinh doanh bán buôn, bán lẻ chuyển đổi số (RDX).'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://vnpt.com.vn/

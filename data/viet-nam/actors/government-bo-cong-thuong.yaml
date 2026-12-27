@@ -1,0 +1,26 @@
+id: government-bo-cong-thuong
+name:
+  vi: Bộ Công Thương
+  en: Ministry of Industry and Trade
+alt_names:
+- MOIT
+type: government
+categories:
+- Cơ quan trung ương
+status: active
+website: https://moit.gov.vn/
+description:
+  vi: 'Bộ quản lý nhà nước về công nghiệp và thương mại, trong đó có thương mại điện tử. Cục Thương mại điện tử và Kinh tế số là đơn vị trực thuộc phụ trách thương mại điện tử và kinh tế số trong ngành.'
+  en: 'Government ministry responsible for industry and trade, including e-commerce. Its E-commerce and Digital Economy Agency covers e-commerce and the digital economy in the sector.'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: mở rộng thị trường số và củng cố niềm tin trong giao dịch điện tử cho doanh nghiệp nhỏ và vừa, hộ kinh doanh.'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://moit.gov.vn/don-vi-quan-ly-nha-nuoc/khoi-tong-cuc-cuc/cuc-thuong-mai-dien-tu-va-kinh-te-so

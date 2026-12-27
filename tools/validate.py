@@ -114,6 +114,8 @@ for _f in sorted(glob.glob(os.path.join(ROOT, "data", "*", "events.yaml"))):
         _ev_ids[_ev.get("id")] = _rel
         for _o in _ev.get("organizer_ids") or []:
             if _o not in ids: errors.append(f"{_rel}#{_k}: organizer_ids '{_o}' không tồn tại")
+        for _o in _ev.get("partner_ids") or []:
+            if _o not in ids: errors.append(f"{_rel}#{_k}: partner_ids '{_o}' không tồn tại")
 
 opp_schema = Draft202012Validator(json.load(open(os.path.join(ROOT, "schema", "opportunity.schema.json"), encoding="utf-8")), format_checker=FormatChecker())
 AGGREGATORS = ("startupdanang.vn",)

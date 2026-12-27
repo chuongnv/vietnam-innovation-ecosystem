@@ -1,15 +1,23 @@
 id: government-trung-tam-bao-ton-di-san-van-hoa-the-gioi-hoi-an
 name:
-  vi: Trung tâm Bảo tồn Di sản văn hóa thế giới Hội An
+  vi: Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An
 type: government
 categories:
 - Đơn vị bảo tồn, du lịch
+- Đơn vị sự nghiệp công lập
+sectors:
+- tourism
+status: active
 website: https://hoianheritage.net/
+address: 10B Trần Hưng Đạo, phường Hội An, TP. Đà Nẵng
 description:
-  vi: Bảo tồn di sản, trải nghiệm du khách, vận hành du lịch thông minh.
-  en: Heritage conservation, visitor experience and smart tourism operations.
+  vi: Đơn vị sự nghiệp công lập thuộc Sở Văn hóa, Thể thao và Du lịch TP. Đà Nẵng, quản lý, bảo tồn và phát huy giá trị Đô thị cổ Hội An; quản lý bảo tàng, hướng dẫn tham quan, giáo dục di sản. Cùng UN-Habitat tổ chức cuộc thi Thiết kế Không gian Sáng tạo Hội An 2026.
+  en: Public body under the Da Nang Department of Culture, Sports and Tourism that manages, conserves and promotes Hoi An Ancient Town, runs museums, visitor services and heritage education. Co-organised the Hoi An Creative Space Design Contest 2026 with UN-Habitat.
 region: da-nang
 verification:
-  level: unverified
+  level: source_checked
+  date: '2026-12-27'
 sources:
 - Bản đồ hệ sinh thái
+- YBA Đà Nẵng – hồ sơ Trung tâm (12/2026)
+source_url: https://www.ybadanang.com/to-chuc/trung-tam-bao-ton-di-san-hoi-an/

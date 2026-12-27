@@ -1,0 +1,26 @@
+id: government-bo-van-hoa-the-thao-va-du-lich
+name:
+  vi: Bộ Văn hóa, Thể thao và Du lịch
+  en: Ministry of Culture, Sports and Tourism
+alt_names:
+- Bộ VHTTDL
+- MOCST
+type: government
+categories:
+- Cơ quan trung ương
+status: active
+website: https://bvhttdl.gov.vn/
+description:
+  vi: 'Bộ quản lý nhà nước về văn hóa, thể thao và du lịch, trong đó có phát triển công nghiệp văn hóa.'
+  en: 'Government ministry responsible for culture, sports and tourism, including the development of cultural industries.'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: phát triển công nghiệp văn hóa trong nền kinh tế số.'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/

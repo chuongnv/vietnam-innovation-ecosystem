@@ -551,11 +551,11 @@ def profile_list(xs):
 events_by_org = collections.defaultdict(list)
 for _f in sorted(glob.glob(os.path.join(ROOT, "data", "*", "events.yaml"))):
     for _ev in yaml.safe_load(open(_f, encoding="utf-8")) or []:
-        _ids = set(_ev.get("organizer_ids") or []) | set(_ev.get("participant_ids") or []) | set(_ev.get("winner_ids") or []) \
+        _ids = set(_ev.get("organizer_ids") or []) | set(_ev.get("participant_ids") or []) | set(_ev.get("winner_ids") or []) | set(_ev.get("partner_ids") or []) \
             | {sp.get("org_id") for sp in (_ev.get("speakers") or []) if sp.get("org_id")}
         _role = {}
         for _x in _ids:
-            _role[_x] = "org" if _x in (_ev.get("organizer_ids") or []) else ("win" if _x in (_ev.get("winner_ids") or []) else ("join" if _x in (_ev.get("participant_ids") or []) else "spk"))
+            _role[_x] = "org" if _x in (_ev.get("organizer_ids") or []) else ("win" if _x in (_ev.get("winner_ids") or []) else ("join" if _x in (_ev.get("participant_ids") or []) else ("partner" if _x in (_ev.get("partner_ids") or []) else "spk")))
         for _x in _ids:
             events_by_org[_x].append((_ev, _role[_x]))
 issue_base = f"https://github.com/{REPO}/issues/new?"
@@ -613,7 +613,7 @@ for a in actors:
         _today = TODAY
         _up = sorted([x for x in _evs if str(x[0].get("end") or x[0]["start"]) >= _today], key=lambda x: str(x[0]["start"]))
         _past = sorted([x for x in _evs if str(x[0].get("end") or x[0]["start"]) < _today], key=lambda x: str(x[0]["start"]), reverse=True)
-        _rl = {"org": ("Tổ chức", "Organiser"), "join": ("Tham gia", "Participant"), "win": ("Đoạt giải", "Winner"), "spk": ("Diễn giả, giám khảo", "Speaker, judge")}
+        _rl = {"org": ("Tổ chức", "Organiser"), "join": ("Tham gia", "Participant"), "partner": ("Đồng hành, tài trợ", "Partner, sponsor"), "win": ("Đoạt giải", "Winner"), "spk": ("Diễn giả, giám khảo", "Speaker, judge")}
         def _evli(x):
             ev, role = x
             d1, d2 = str(ev["start"]), str(ev.get("end") or ev["start"])
@@ -1785,7 +1785,7 @@ for k, base in _latest.items():
     _t = _re.sub(r"\s*\(lần \d+\)|\s*lần thứ [IVXivx]+", "", _t).strip()
     title = _t.replace(str(y0), str(NEXT_YEAR)) if str(y0) in _t else f'{_t} {NEXT_YEAR}'
     # Không chép danh sách diễn giả, đội tham gia, liên kết của lần trước sang trang dự kiến
-    pe = {kk: vv for kk, vv in base.items() if kk not in ("opportunity", "time", "url", "speakers", "speakers_label", "speakers_source", "participant_ids", "winner_ids", "links")}
+    pe = {kk: vv for kk, vv in base.items() if kk not in ("opportunity", "time", "url", "speakers", "speakers_label", "speakers_source", "participant_ids", "partner_ids", "winner_ids", "links")}
     pe.update({"id": pid, "title": title, "_projected": True, "_base": base, "_start": _shift(base["_start"], NEXT_YEAR), "_end": _shift(base["_end"], NEXT_YEAR),
                "start": _shift(base["_start"], NEXT_YEAR).isoformat(), "end": _shift(base["_end"], NEXT_YEAR).isoformat(), "_state": "upcoming", "_next": None,
                "official_url": base.get("url")})
@@ -1903,6 +1903,7 @@ for ev in events:
     if not ev.get("_projected"):
         open(os.path.join(OUT, "su-kien", ev["id"], "su-kien.ics"), "w", encoding="utf-8", newline="").write(ics_for(ev))
     orgs = [by_id[i] for i in ev.get("organizer_ids") or [] if i in by_id]
+    partners = [by_id[i] for i in ev.get("partner_ids") or [] if i in by_id]
     opp = next((o for o in opps if o["id"] in (ev.get("opportunity"), "opp-" + str(ev.get("opportunity")))), None)
     vi = EV_CAT.get(ev.get("category"), EV_CAT["ecosystem"])[0]
     same = sorted([x for x in events if x is not ev and (x.get("category") == ev.get("category") or x["_region"] == ev["_region"])], key=lambda x: abs((x["_start"] - ev["_start"]).days))[:4]
@@ -1921,6 +1922,7 @@ for ev in events:
 <aside class="ev-side">
 <div class="box"><h2 class="small" data-vi="Đơn vị tổ chức" data-en="Hosted by">Đơn vị tổ chức</h2>
 {mini_cards(orgs) if orgs else f'<p>{e(ev.get("organizer",""))}</p>'}</div>
+{f'<div class="box"><h2 class="small" data-vi="Đồng hành, tài trợ" data-en="Partners, sponsors">Đồng hành, tài trợ</h2>{mini_cards(partners)}</div>' if partners else ""}
 <p class="small muted" style="margin-top:12px"><span data-vi="Nguồn" data-en="Source">Nguồn</span>: <a href="{e(ev.get("source",""))}" rel="noopener">{e(_re.sub(r"^https?://", "", ev.get("source","")).split("/")[0])}</a></p></aside>
 <article><p>{state_txt}<span class="stag" style="margin-left:6px">{e(vi)}</span></p><h1 style="margin-top:10px">{e(ev["title"])}</h1>{proj_note}
 <div class="ev-facts">

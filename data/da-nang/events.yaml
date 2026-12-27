@@ -340,3 +340,118 @@
     org_id: international-vjba
   speakers_source: https://drive.google.com/drive/folders/1aV_eKGw4BbYseFWRyLQHt4Te_IDCuuGO
   source: https://drive.google.com/drive/folders/1aV_eKGw4BbYseFWRyLQHt4Te_IDCuuGO
+- id: dien-dan-dmst-thanh-nien-cong-dong-2026
+  title: Diễn đàn Đổi mới sáng tạo cho Thanh niên và Cộng đồng
+  start: '2026-12-26'
+  end: '2026-12-26'
+  time: 07:30–10:30
+  venue: Khách sạn Hội An Historic, 10 Trần Hưng Đạo, phường Hội An, TP. Đà Nẵng
+  category: ecosystem
+  format: in_person
+  organizer: Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An; UN-Habitat
+  organizer_ids:
+  - government-trung-tam-bao-ton-di-san-van-hoa-the-gioi-hoi-an
+  - creator-un-habitat-vietnam
+  partner_ids:
+  - international-fondation-botnar
+  - support-org-yba-da-nang
+  url: https://www.ybadanang.com/su-kien/2026-12-26-dien-dan-dmst-thanh-nien/
+  summary: 'Tổng kết ba năm dự án “Thúc đẩy đổi mới sáng tạo cho thanh niên và cộng đồng vì phát triển đô thị bền vững” tại Hội An và Tam Kỳ, do Fondation Botnar (Thụy Sĩ) tài trợ. Kết quả: 675 giải pháp được số hóa trên bản đồ “Bản lĩnh xứ Quảng”, 2 không gian sáng tạo, 3 chương trình đào tạo với 140 học viên, 2 cuộc thi và 3 sáng kiến thí điểm: Tam Thanh Footprint, Tam Thanh Ayo! (Quảng Phú), Bến Tái Sinh (Hội An). Hơn 80 học sinh, sinh viên dự và góp ý cho giai đoạn 2027–2028. Hội Doanh nhân trẻ TP. Đà Nẵng đồng hành.'
+  speakers:
+  - name: Kiều Việt Cường
+    title: Quyền Trưởng đại diện tại Việt Nam
+    org: UN-Habitat
+    org_id: creator-un-habitat-vietnam
+  - name: Nguyễn Viết Toàn
+    title: Giám đốc; chia sẻ về hợp tác Nhà nước, Nhà trường, Doanh nghiệp
+    org: Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC)
+    org_id: government-trung-tam-doi-moi-sang-tao-da-nang
+  speakers_label: Người phát biểu
+  speakers_source: https://tuoitre.vn/da-nang-can-ra-de-cho-nguoi-tre-cung-giai-quyet-10026122610505232.htm
+  links:
+  - label: Bài tường thuật – YBA Đà Nẵng
+    url: https://www.ybadanang.com/su-kien/2026-12-26-dien-dan-dmst-thanh-nien/
+  - label: Số hóa 675 giải pháp sáng tạo để phát triển đô thị bền vững – Báo Đà Nẵng
+    url: https://baodanang.vn/so-hoa-675-giai-phap-sang-tao-de-phat-trien-do-thi-ben-vung-3362836.html
+  - label: Đà Nẵng cần “ra đề” cho người trẻ cùng giải quyết – Tuổi Trẻ
+    url: https://tuoitre.vn/da-nang-can-ra-de-cho-nguoi-tre-cung-giai-quyet-10026122610505232.htm
+  source: https://www.ybadanang.com/su-kien/2026-12-26-dien-dan-dmst-thanh-nien/
+- id: dien-dan-kinh-te-so-viet-nam-2026
+  title: Diễn đàn Kinh tế số Việt Nam và Lễ trao Giải thưởng Công nghệ số Make in Viet Nam năm 2026
+  start: '2026-12-28'
+  end: '2026-12-28'
+  time: 07:00–16:00
+  venue: KOI Resort & Residence Da Nang, 11 Trường Sa, phường Ngũ Hành Sơn, TP. Đà Nẵng
+  category: ecosystem
+  format: hybrid
+  organizer: Bộ Khoa học và Công nghệ chủ trì, phối hợp với Văn phòng Chính phủ và UBND TP. Đà Nẵng
+  organizer_ids:
+  - government-ministry-of-science-and-technology
+  - government-ubnd-thanh-pho-da-nang
+  url: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+  summary: 'Chủ đề “Doanh nghiệp công nghệ số Việt Nam – Kiến tạo hệ sinh thái số – Mở không gian phát triển mới”. Chương trình gộp hai diễn đàn quốc gia thường niên về kinh tế số, xã hội số và về phát triển doanh nghiệp công nghệ số; dự kiến 300–500 đại biểu trực tiếp và 33 điểm cầu trực tuyến. Buổi sáng là phiên chính thức và Lễ trao Giải thưởng Make in Viet Nam, có 194 hồ sơ đủ điều kiện xét giải, lần đầu xét sản phẩm trí tuệ nhân tạo. Buổi chiều có hai chuyên đề: chuyển đổi số doanh nghiệp nhỏ và vừa, hộ kinh doanh; phát triển kinh tế không gian tầm thấp.'
+  participant_ids:
+  - company-vnpt
+  - company-misa
+  - company-sapo
+  - company-tu-thien-kim
+  - company-bach-tung-motor
+  - company-sumo-solutions
+  speakers:
+  - name: PGS.TS. Vũ Hải Quân
+    title: Bộ trưởng; phát biểu khai mạc
+    org: Bộ Khoa học và Công nghệ
+    org_id: government-ministry-of-science-and-technology
+  - name: Nguyễn Mạnh Hùng
+    title: Chủ tịch UBND thành phố; phát biểu chào mừng
+    org: UBND TP. Đà Nẵng
+    org_id: government-ubnd-thanh-pho-da-nang
+  - name: Trần Thị Quốc Hiền
+    title: Vụ trưởng Vụ Kinh tế số và Xã hội số; báo cáo kinh tế số, xã hội số
+    org: Bộ Khoa học và Công nghệ
+    org_id: government-ministry-of-science-and-technology
+  - name: Nguyễn Huy Dũng
+    title: Thứ trưởng; tham luận về công nghiệp văn hóa trong nền kinh tế số
+    org: Bộ Văn hóa, Thể thao và Du lịch
+    org_id: government-bo-van-hoa-the-thao-va-du-lich
+  - name: Hồ Quang Bửu
+    title: Phó Chủ tịch UBND thành phố; tham luận về kết nối khu thương mại tự do, trung tâm tài chính quốc tế và đổi mới sáng tạo
+    org: UBND TP. Đà Nẵng
+    org_id: government-ubnd-thanh-pho-da-nang
+  - name: Ngô Diên Hy
+    title: Phó Tổng Giám đốc; tham luận về kết quả thí điểm Chương trình RDX
+    org: Tập đoàn VNPT
+    org_id: company-vnpt
+  - name: TS. Nguyễn Khắc Lịch
+    title: Cục trưởng; báo cáo công nghiệp công nghệ số, Make in Viet Nam
+    org: Cục Công nghệ số và Trí tuệ nhân tạo
+    org_id: government-cuc-cong-nghe-so-va-tri-tue-nhan-tao-bo-kh-cn
+  - name: PGS.TS. Đặng Thị Việt Đức
+    title: Trưởng khoa Tài chính Kế toán, Trưởng Lab Kinh tế số; tham luận về năng suất lao động doanh nghiệp nhỏ và vừa
+    org: Học viện Công nghệ Bưu chính Viễn thông
+    org_id: university-hoc-vien-cong-nghe-buu-chinh-vien-thong
+  - name: Nguyễn Hồng Hải
+    title: Giám đốc Văn phòng Đà Nẵng; tham luận về Agentic Commerce
+    org: MISA
+    org_id: company-misa
+  - name: Võ Thị Thùy Linh
+    title: Tham luận về nhu cầu thị trường dịch vụ UAV
+    org: Công ty TNHH Tứ Thiên Kim
+    org_id: company-tu-thien-kim
+  - name: ThS. Phùng Quốc Kim Long
+    title: Tổng Giám đốc; tham luận về hạ tầng đo kiểm, thử nghiệm UAV
+    org: Sumo Solutions Việt Nam
+    org_id: company-sumo-solutions
+  - name: PGS.TS. Phạm Văn Hồng
+    title: Hiệu trưởng Trường Kinh tế; tham luận về tiêu chuẩn và nguồn nhân lực cho công nghiệp UAV
+    org: Đại học Phenikaa
+    org_id: university-truong-dai-hoc-phenikaa
+  speakers_source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+  links:
+  - label: Đăng ký tham dự (biểu mẫu của Ban Tổ chức)
+    url: https://docs.google.com/forms/d/e/1FAIpQLSeTrm-0ZKZX2FX9acHXDUV6zMQAyuGBksUit8Th_PvOyuhLRg/viewform
+  - label: Chương trình chi tiết – YBA Đà Nẵng
+    url: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+  - label: Giải thưởng Make in Viet Nam 2026 lần đầu xét chọn sản phẩm trí tuệ nhân tạo – Bộ KH&CN
+    url: https://mst.gov.vn/giai-thuong-make-in-viet-nam-2026-lan-dau-xet-chon-san-pham-tri-tue-nhan-tao-197261226114913393.htm
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
