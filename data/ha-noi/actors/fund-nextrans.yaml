@@ -1,0 +1,16 @@
+id: fund-nextrans
+name:
+  vi: Nextrans
+type: fund
+website: https://www.nextransvn.com/
+description:
+  vi: Quỹ đầu tư mạo hiểm gốc Hàn Quốc, có văn phòng ở Hà Nội, đầu tư startup giai đoạn đầu tại Việt Nam, Hàn Quốc và Mỹ.
+  en: Korean-rooted venture capital firm with a Hanoi office, investing in early-stage startups in Vietnam, Korea and the United States.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- DealStreetAsia, 09/03/2021
+source_url: https://www.nextransvn.com/

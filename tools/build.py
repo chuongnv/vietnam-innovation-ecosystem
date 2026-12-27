@@ -1007,6 +1007,28 @@ def dist_rows_rank(d):
     rows = "".join(f'<tr><td>{e(k)}</td><td>#{v}</td><td><span class="bar-in" style="width:{max(3, round(100 * (140 - v) / 139))}%"></span></td></tr>' for k, v in sorted(d.items(), key=lambda x: x[1]))
     return f'<div class="tbl-wrap"><table class="tbl dist"><tbody>{rows}</tbody></table></div><p class="small muted">Thanh dài hơn là hạng tốt hơn.</p>'
 
+PII = {}
+_piip = os.path.join(ROOT, "data", "benchmarks", "pii-2026.yaml")
+if os.path.exists(_piip):
+    PII = yaml.safe_load(open(_piip, encoding="utf-8"))
+
+def pii_section():
+    """Bảng Chỉ số đổi mới sáng tạo cấp địa phương, kèm số hồ sơ đang có để thấy nơi còn thiếu dữ liệu."""
+    if not PII:
+        return ""
+    n = collections.Counter(a["region"] for a in actors)
+    mx = max(x["score"] for x in PII["provinces"])
+    rows = "".join(f'<tr><td>{x["rank"]}</td><td>{e(REGION_VI[x["region"]])}</td><td>{n[x["region"]]}</td><td>{format(x["score"], ".2f").replace(".", ",")}</td>'
+                   f'<td><span class="bar-in" style="width:{round(100 * x["score"] / mx)}%"></span></td></tr>' for x in PII["provinces"])
+    src = ", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in PII["sources"])
+    lead_vi = "Chỉ số PII 2026 do Bộ Khoa học và Công nghệ công bố, chấm 34 tỉnh, thành theo thang 100. Cột Hồ sơ là số hồ sơ đang có trong danh bạ này."
+    lead_en = "The 2026 Provincial Innovation Index, published by the Ministry of Science and Technology, scores all 34 provinces and cities out of 100. Profiles is the number of entries in this directory."
+    return (f'<section id="pii" class="sec"><h2 data-vi="Đổi mới sáng tạo theo tỉnh, thành (PII 2026)" data-en="Innovation by province (PII 2026)">Đổi mới sáng tạo theo tỉnh, thành (PII 2026)</h2>'
+            f'<p data-vi="{lead_vi}" data-en="{lead_en}">{lead_vi}</p>'
+            '<div class="tbl-wrap"><table class="tbl dist"><thead><tr><th data-vi="Hạng" data-en="Rank">Hạng</th><th data-vi="Địa phương" data-en="Province">Địa phương</th><th data-vi="Hồ sơ" data-en="Profiles">Hồ sơ</th>'
+            '<th data-vi="Điểm" data-en="Score">Điểm</th><th><span class="sr" data-vi="So sánh điểm" data-en="Score bar">So sánh điểm</span></th></tr></thead><tbody>'
+            + rows + f'</tbody></table></div><p class="small muted"><span data-vi="Nguồn:" data-en="Sources:">Nguồn:</span> {src}.</p></section>')
+
 def city_table(active=None):
     rows = ""
     for c in BENCH.get("cities", []):
@@ -1170,7 +1192,7 @@ if BENCH:
                   kpi("Giá trị hệ sinh thái", "Ecosystem value", money(co["ecosystem_value_usd"])),
                   kpi("Vốn đầu tư 2017–2025", "Funding 2017–2025", money(co["funding_2017_2025_usd"])),
                   kpi("Vốn năm 2025", "Funding 2025", money(co["funding_2025_usd"]), f'{co["deals_2025"]} thương vụ'),
-                  *([kpi("Chỉ số GII 2025 (WIPO)", "Global Innovation Index 2025", f'#{co["gii_2025"]["rank"]}', f'trên {co["gii_2025"]["of"]} nền kinh tế')] if co.get("gii_2025") else []),
+                  *([kpi("Chỉ số GII 2026 (WIPO)", "Global Innovation Index 2026", f'#{co["gii_2026"]["rank"]}', f'trên {co["gii_2026"]["of"]} nền kinh tế')] if co.get("gii_2026") else []),
                   kpi("Tác nhân trong danh bạ", "Actors in this directory", f'{len(actors)}'),
                   kpi("Cơ hội đang theo dõi", "Opportunities tracked", f'{len(opps)}')])
     write("thanh-pho/index.html", page("Thành phố", f"""
@@ -1178,13 +1200,14 @@ if BENCH:
 <h1 data-vi="Hệ sinh thái khởi nghiệp Việt Nam theo thành phố" data-en="Vietnam's startup ecosystem by city">Hệ sinh thái khởi nghiệp Việt Nam theo thành phố</h1>
 <p class="lead" data-vi="Tổng quan quốc gia, bảng xếp hạng các thành phố và trang riêng cho từng thành phố." data-en="Country overview, city ranking and a page for each city.">Tổng quan quốc gia, bảng xếp hạng các thành phố và trang riêng cho từng thành phố.</p></div>
 <div class="wrap" style="padding-bottom:72px">
-<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a><a href="#thanh-pho" data-vi="Các thành phố" data-en="Cities">Các thành phố</a><a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a></nav>
+<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a><a href="#thanh-pho" data-vi="Các thành phố" data-en="Cities">Các thành phố</a><a href="#pii" data-vi="PII 2026" data-en="PII 2026">PII 2026</a><a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a></nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{kp}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(co.get("insights"))}
 {('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
 <a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VinVentures, VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, nhận định, con đường hình thành unicorn</span></a>
-{('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2025 (hạng trên 139)" data-en="GII 2025 pillars (rank of 139)">Bảy trụ cột GII 2025 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2025"]["pillars"])) if co.get("gii_2025") else ""}</section>
+{('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2026 (hạng trên 139)" data-en="GII 2026 pillars (rank of 139)">Bảy trụ cột GII 2026 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2026"]["pillars"])) if co.get("gii_2026") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
+{pii_section()}
 {sgen_section()}
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
 <h3 data-vi="Hạng thế giới theo năm (càng cao càng tốt)" data-en="Global rank by year (higher is better)">Hạng thế giới theo năm (càng cao càng tốt)</h3>
@@ -1356,7 +1379,7 @@ home = f"""
 <div><section><div class="sec-h"><h2 data-vi="Địa phương" data-en="Places">Địa phương</h2><a href="{SITE_ROOT}thanh-pho/" data-vi="So sánh các thành phố" data-en="Compare cities">So sánh các thành phố</a></div>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th data-vi="Hồ sơ" data-en="Profiles">Hồ sơ</th><th data-vi="Cơ hội" data-en="Opportunities">Cơ hội</th><th data-vi="Hạng thế giới" data-en="Global rank">Hạng thế giới</th></tr></thead><tbody>{city_rows}</tbody></table></div>
 <p class="small muted" style="margin-top:8px" data-vi="Hạng thế giới theo StartupBlink 2026." data-en="Global rank from StartupBlink 2026.">Hạng thế giới theo StartupBlink 2026.</p></section>
-<section><div class="sec-h"><h2 data-vi="Chính sách mới (Đà Nẵng)" data-en="New policies (Da Nang)">Chính sách mới (Đà Nẵng)</h2><a href="{SITE_ROOT}chinh-sach/" data-i18n="all_policies">Tất cả chính sách</a></div>
+<section><div class="sec-h"><h2 data-vi="Chính sách mới" data-en="New policies">Chính sách mới</h2><a href="{SITE_ROOT}chinh-sach/" data-i18n="all_policies">Tất cả chính sách</a></div>
 <ul class="pol">{po_html}</ul></section></div>
 </div></section>
 <section class="band"><div class="wrap">
@@ -1382,7 +1405,7 @@ HOME_FAQ = [
  ("Làm sao để thêm hoặc sửa hồ sơ tổ chức của tôi?", "Gửi biểu mẫu \"Thêm hoặc sửa một hồ sơ\" trên GitHub, hoặc sửa trực tiếp tệp dữ liệu và mở Pull Request. Mọi thay đổi được kiểm tra tự động và duyệt trước khi lên trang."),
 ]
 home_faq_html = ('<section class="sec wrap" id="hoi-dap"><h2>Câu hỏi thường gặp</h2>' + "".join(f'<details class="faq"><summary><h3>{e(q)}</h3></summary><p>{e(a)}</p></details>' for q, a in HOME_FAQ) + "</section>")
-home_facts_html = (f'<section class="sec wrap" id="so-lieu"><h2>Số liệu nổi bật</h2><p>Theo <a href="https://www.startupblink.com/startupecosystem/vietnam" rel="noopener">StartupBlink</a>, hệ sinh thái khởi nghiệp Việt Nam xếp hạng 50 thế giới năm 2026; theo <a href="https://www.wipo.int/global_innovation_index/en/" rel="noopener">Chỉ số Đổi mới sáng tạo toàn cầu của WIPO</a>, Việt Nam xếp hạng 44 trên 139 nền kinh tế năm 2025. '
+home_facts_html = (f'<section class="sec wrap" id="so-lieu"><h2>Số liệu nổi bật</h2><p>Theo <a href="https://www.startupblink.com/startupecosystem/vietnam" rel="noopener">StartupBlink</a>, hệ sinh thái khởi nghiệp Việt Nam xếp hạng 50 thế giới năm 2026; theo <a href="https://www.wipo.int/global_innovation_index/en/" rel="noopener">Chỉ số Đổi mới sáng tạo toàn cầu của WIPO</a>, Việt Nam xếp hạng 43 trên 139 nền kinh tế năm 2026. '
                    f'Vốn đầu tư mạo hiểm vào Việt Nam năm 2025 đạt 509 triệu USD qua 103 thương vụ (VPCA, NIC, Do Ventures). Danh bạ hiện có {len(actors)} hồ sơ, {_n_st} startup, {_n_fund} quỹ, {_n_sup} tổ chức hỗ trợ và {_n_ev} sự kiện; nguồn gồm <a href="https://hoip.sihub.gov.vn/" rel="noopener">HOIP</a>, <a href="https://nssc.gov.vn/" rel="noopener">NSSC</a>, <a href="https://opendata.hochiminhcity.gov.vn/" rel="noopener">Cổng dữ liệu mở TP.HCM</a>, <a href="https://congdulieu.vn/" rel="noopener">Cổng dữ liệu Đà Nẵng</a>.</p>'
                    f'<p class="small muted">Cập nhật lần cuối: <time datetime="{TODAY}">{fmt_date(TODAY)}</time>. Biên soạn: Nguyễn Văn Chương và cộng đồng đóng góp.</p></section>')
 home = home.replace('</div></section>\n', '</div></section>\n', 1) + home_facts_html + home_faq_html
@@ -1395,23 +1418,30 @@ write("index.html", page("", home, "home", desc=SITE_DESC,
            + f'<link rel="alternate" type="text/markdown" href="{SITE_ROOT}index.md"><meta property="article:modified_time" content="{TODAY}">'))
 
 # ---------- chính sách ----------
+def policy_place(x):
+    """Phạm vi áp dụng, lấy theo thư mục chứa văn bản: data/viet-nam là văn bản trung ương."""
+    return "Trung ương" if x["region"] == "viet-nam" else REGION_VI[x["region"]]
 by_year = collections.OrderedDict()
 for x in policies:
     by_year.setdefault(str(x.get("issued") or "")[:4] or "Khác", []).append(x)
 po_body = "".join(
     f'<section class="month" data-year="{e(y)}"><h2>{e(y)}</h2><ul class="list-plain">' + "".join(
-        f'<li class="po" data-text="{e((x["document"] + " " + str(x.get("summary") or "")).lower())}">'
+        f'<li class="po" data-region="{e(x["region"])}" data-text="{e((x["document"] + " " + str(x.get("summary") or "")).lower())}">'
         + f'<a href="{SITE_ROOT}chinh-sach/{x["id"].removeprefix("policy-")}/"><b>{e(x["document"])}</b></a>'
         + (f' <span class="muted small">{e(fmt_date(x.get("issued")))}</span>' if x.get("issued") else "")
+        + f' <span class="muted small">· {policy_place(x)}</span>'
         + (f'<br>{e(x.get("summary"))}' if x.get("summary") else "") + '</li>' for x in xs) + '</ul></section>'
     for y, xs in by_year.items())
-po_script = """<script>document.addEventListener('DOMContentLoaded',function(){var q=document.getElementById('pq');
-q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();document.querySelectorAll('.po').forEach(function(li){li.hidden=v&&li.getAttribute('data-text').indexOf(v)<0});
-document.querySelectorAll('[data-year]').forEach(function(s){s.hidden=!s.querySelector('.po:not([hidden])')});});});</script>"""
+po_script = """<script>document.addEventListener('DOMContentLoaded',function(){var q=document.getElementById('pq'),r=document.getElementById('pr');
+function f(){var v=q.value.trim().toLowerCase(),g=r.value;document.querySelectorAll('.po').forEach(function(li){li.hidden=!!(v&&li.getAttribute('data-text').indexOf(v)<0)||!!(g&&li.getAttribute('data-region')!==g)});
+document.querySelectorAll('[data-year]').forEach(function(s){s.hidden=!s.querySelector('.po:not([hidden])')});}
+q.addEventListener('input',f);r.addEventListener('change',f);});</script>"""
+po_regions = sorted({x["region"] for x in policies}, key=lambda k: (k != "viet-nam", REGION_VI[k]))
+po_opts = "".join(f'<option value="{k}">{policy_place({"region": k})}</option>' for k in po_regions)
 write("chinh-sach/index.html", page("Chính sách", f"""
 <div class="wrap page-head"><h1 data-i18n="nav_policy">Chính sách</h1>
-<p class="lead" data-vi="Văn bản hỗ trợ khởi nghiệp, đổi mới sáng tạo và chuyển đổi số tại Đà Nẵng, theo năm ban hành." data-en="Documents supporting startups, innovation and digital transformation in Da Nang, by year issued.">Văn bản hỗ trợ khởi nghiệp, đổi mới sáng tạo và chuyển đổi số tại Đà Nẵng, theo năm ban hành.</p>
-<div class="bar" style="margin-top:20px"><label class="sr" for="pq" data-i18n="policy_search">Tìm</label><input id="pq" type="search" data-i18n-ph="policy_search" placeholder="Tìm văn bản, nội dung…"></div></div>
+<p class="lead" data-vi="Văn bản hỗ trợ khởi nghiệp, đổi mới sáng tạo và chuyển đổi số của trung ương và Đà Nẵng, theo năm ban hành. Danh mục chưa ghi tình trạng hiệu lực; hãy kiểm tra trước khi áp dụng." data-en="Documents supporting startups, innovation and digital transformation, national and Da Nang, by year issued. The list does not track whether a document is still in force.">Văn bản hỗ trợ khởi nghiệp, đổi mới sáng tạo và chuyển đổi số của trung ương và Đà Nẵng, theo năm ban hành. Danh mục chưa ghi tình trạng hiệu lực; hãy kiểm tra trước khi áp dụng.</p>
+<div class="bar" style="margin-top:20px"><label class="sr" for="pq" data-i18n="policy_search">Tìm</label><input id="pq" type="search" data-i18n-ph="policy_search" placeholder="Tìm văn bản, nội dung…"><label class="sr" for="pr" data-vi="Phạm vi" data-en="Scope">Phạm vi</label><select id="pr"><option value="" data-vi="Tất cả phạm vi" data-en="All scopes">Tất cả phạm vi</option>{po_opts}</select></div></div>
 <div class="wrap" style="padding-bottom:72px">{po_body}</div>{po_script}""", "policy", desc=f"{len(policies)} văn bản chính sách về khởi nghiệp, đổi mới sáng tạo, khoa học công nghệ và chuyển đổi số, tra cứu theo loại và năm."))
 
 
@@ -1561,7 +1591,7 @@ def doc_kind(d):
         if d.startswith(k): return v
     return "Văn bản"
 def doc_issuer(d):
-    for k, v in (("HĐND", "Hội đồng nhân dân thành phố"), ("UBND", "Ủy ban nhân dân thành phố"), ("TTg", "Thủ tướng Chính phủ"), ("BKHCN", "Bộ Khoa học và Công nghệ"), ("CP", "Chính phủ"), ("QH", "Quốc hội")):
+    for k, v in (("/TW", "Bộ Chính trị"), ("HĐND", "Hội đồng nhân dân thành phố"), ("UBND", "Ủy ban nhân dân thành phố"), ("TTg", "Thủ tướng Chính phủ"), ("BKHCN", "Bộ Khoa học và Công nghệ"), ("CP", "Chính phủ"), ("QH", "Quốc hội")):
         if k in d: return v
     return ""
 for x in policies:
@@ -1572,7 +1602,7 @@ for x in policies:
     facts = [("Số hiệu", "Number", e(x["document"])), ("Loại văn bản", "Type", e(kind))]
     if issuer: facts.append(("Cơ quan ban hành", "Issued by", e(issuer)))
     if x.get("issued"): facts.append(("Ngày ban hành", "Issued", e(fmt_date(x["issued"]))))
-    facts.append(("Địa phương", "Place", "Đà Nẵng"))
+    facts.append(("Phạm vi", "Scope", policy_place(x)))
     if x.get("source"): facts.append(("Nguồn", "Source", e(x["source"])))
     fh = "".join(f'<dt data-vi="{a}" data-en="{b}">{a}</dt><dd>{c}</dd>' for a, b, c in facts)
     body = f"""
@@ -1587,15 +1617,15 @@ for x in policies:
 {('<div class="section"><h2 data-vi="Cùng loại, cùng năm" data-en="Same type, same year">Cùng loại, cùng năm</h2><ul class="list-plain">' + "".join(f'<li><a href="{SITE_ROOT}chinh-sach/{y["id"].removeprefix("policy-")}/">{e(y["document"])}</a> <span class="muted small">{e(y.get("summary") or "")}</span></li>' for y in near) + '</ul></div>') if near else ""}
 </article>
 <aside class="side"><div class="box"><h2 data-vi="Thông tin chưa đúng?" data-en="Something wrong?">Thông tin chưa đúng?</h2>
-<p style="margin-top:12px"><a class="btn ghost" href="https://github.com/{REPO}/edit/main/data/da-nang/policies.yaml" data-vi="Sửa trên GitHub" data-en="Edit on GitHub">Sửa trên GitHub</a></p></div></aside></div>"""
+<p style="margin-top:12px"><a class="btn ghost" href="https://github.com/{REPO}/edit/main/data/{x["region"]}/policies.yaml" data-vi="Sửa trên GitHub" data-en="Edit on GitHub">Sửa trên GitHub</a></p></div></aside></div>"""
     ld = {"@context": "https://schema.org", "@type": "Legislation", "name": x["document"], "legislationIdentifier": x["document"],
-          "legislationType": kind, "url": f"{SITE_URL}/chinh-sach/{slug}/", "spatialCoverage": "Đà Nẵng, Việt Nam"}
+          "legislationType": kind, "url": f"{SITE_URL}/chinh-sach/{slug}/", "spatialCoverage": "Việt Nam" if x["region"] == "viet-nam" else f'{REGION_VI[x["region"]]}, Việt Nam'}
     if x.get("issued"): ld["legislationDate"] = x["issued"]
     if x.get("summary"): ld["description"] = x["summary"]
     if issuer: ld["legislationPassedBy"] = {"@type": "GovernmentOrganization", "name": issuer}
     write(f"chinh-sach/{slug}/index.html", page(f'{x["document"]}: {x.get("summary") or kind}', body, "policy",
-          desc=f'{kind} {x["document"]}' + (f' ngày {fmt_date(x["issued"])}' if x.get("issued") else "") + (f': {x["summary"]}' if x.get("summary") else "") + ". Đà Nẵng.",
-          head='<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"), lastmod=GIT_DATES.get("data/da-nang/policies.yaml", TODAY))
+          desc=f'{kind} {x["document"]}' + (f' ngày {fmt_date(x["issued"])}' if x.get("issued") else "") + (f': {x["summary"]}' if x.get("summary") else "") + f". {policy_place(x)}.",
+          head='<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"), lastmod=GIT_DATES.get(f'data/{x["region"]}/policies.yaml', TODAY))
 
 # ---- dữ liệu ----
 # Cột mới (name_en, longitude, latitude) thêm ở cuối để không đổi vị trí các cột cũ
@@ -2951,7 +2981,7 @@ Cập nhật: {TODAY}. Biên soạn: Nguyễn Văn Chương và cộng đồng �
 ## Số liệu
 - Hồ sơ: {len(actors)} (startup {_n_st}, quỹ {_n_fund}, tổ chức hỗ trợ {_n_sup}, trường và viện {_n_uni})
 - Sự kiện: {_n_ev}; cơ hội: {len(opps)}
-- Việt Nam: hạng 50 thế giới (StartupBlink 2026), hạng 44/139 (WIPO GII 2025), vốn mạo hiểm 2025: 509 triệu USD (VPCA)
+- Việt Nam: hạng 50 thế giới (StartupBlink 2026), hạng 43/139 (WIPO GII 2026), vốn mạo hiểm 2025: 509 triệu USD (VPCA)
 
 ## Câu hỏi thường gặp
 """ + "".join(f"### {q}\n{a}\n\n" for q, a in HOME_FAQ) + _llms_more

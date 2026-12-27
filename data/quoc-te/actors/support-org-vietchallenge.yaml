@@ -1,0 +1,17 @@
+id: support-org-vietchallenge
+name:
+  vi: VietChallenge
+type: support_org
+website: https://vietchallenge.org/
+linkedin: https://www.linkedin.com/company/6643789/
+founded: 2015
+description:
+  vi: Tổ chức phi lợi nhuận đăng ký tại Massachusetts (Mỹ), khởi đầu năm 2015 ở Boston bằng một cuộc thi khởi nghiệp cho người Việt trên toàn cầu. Kết nối nhà sáng lập người Việt với cố vấn, nhà đầu tư và đối tác.
+  en: Massachusetts-registered nonprofit that began in Boston in 2015 as a startup competition for Vietnamese founders worldwide. Connects Vietnamese founders with mentors, investors and partners.
+region: quoc-te
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+source_url: https://vietchallenge.org/

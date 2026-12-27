@@ -1,0 +1,17 @@
+id: fund-vinventures
+name:
+  vi: VinVentures
+type: fund
+website: https://www.vinventures.net/
+founded: 2024
+description:
+  vi: Quỹ đầu tư mạo hiểm do Vingroup ra mắt tháng 10/2024, quy mô 150 triệu USD, trong đó 100 triệu là danh mục nhận từ Vingroup. Đầu tư startup công nghệ giai đoạn đầu về AI, bán dẫn, điện toán đám mây; công bố báo cáo thị trường công nghệ và vốn mạo hiểm Việt Nam hằng năm.
+  en: Venture capital fund launched by Vingroup in October 2024 with USD 150 million under management, of which USD 100 million is a portfolio inherited from Vingroup. Backs early-stage AI, semiconductor and cloud startups and publishes a yearly outlook on Vietnam's tech and venture market.
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- The Investor, 28/10/2024
+source_url: https://www.vinventures.net/

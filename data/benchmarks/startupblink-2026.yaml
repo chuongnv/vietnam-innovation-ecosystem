@@ -85,21 +85,23 @@ country:
     - StartupBlink 2026
     source: StartupBlink 2026
   - theme: Xếp hạng
-    text: Hạng 44/139 về Chỉ số Đổi mới sáng tạo toàn cầu, hạng 2 nhóm thu nhập trung bình thấp; 15 năm liên tiếp (2011–2025) đạt kết quả vượt mức tương ứng với trình độ phát triển.
+    text: Hạng 43/139 về Chỉ số Đổi mới sáng tạo toàn cầu 2026 (năm 2025 hạng 44), hạng 2 trên 36 nước thu nhập trung bình thấp; trong 15 năm liên tiếp (2011–2025) đạt kết quả vượt mức tương ứng với trình độ phát triển.
     sources:
+    - WIPO GII 2026
     - WIPO GII 2025
-    source: WIPO GII 2025
+    source: WIPO GII 2026
   - theme: Xếp hạng
     text: TP.HCM là đại diện duy nhất của Việt Nam trong hai bảng xếp hạng toàn cầu của Startup Genome 2026 (Top 40 và Top 100 mới nổi), thuộc nhóm 91–100 của bảng mới nổi.
     sources:
     - Startup Genome GSER 2026
     source: Startup Genome GSER 2026
   - theme: Thế mạnh, điểm yếu
-    text: 'Đầu ra đổi mới sáng tạo (hạng 37) tốt hơn đầu vào (hạng 50): mạnh ở sản phẩm sáng tạo, tri thức và công nghệ, xuất khẩu công nghệ cao; yếu ở nguồn nhân lực và nghiên cứu (70), thể chế (59), hạ tầng (56). Môi trường kinh doanh hạng 52/125.'
+    text: 'Đầu ra đổi mới sáng tạo (hạng 35, năm 2025 hạng 37) tốt hơn đầu vào (hạng 54, năm 2025 hạng 50): mạnh ở sản phẩm sáng tạo (35), tri thức và công nghệ (35); yếu ở nguồn nhân lực và nghiên cứu (79), thể chế (64), hạ tầng (59). Môi trường kinh doanh hạng 52/125.'
     sources:
+    - WIPO GII 2026
     - WIPO GII 2025
     - StartupBlink 2026
-    source: WIPO GII 2025
+    source: WIPO GII 2026
   - theme: Thế mạnh, điểm yếu
     text: Năng suất lao động tăng 5,4%/năm (2014–2024), nhanh thứ hai thế giới; nhưng chưa có cụm khoa học và công nghệ nào trong top 100 thế giới.
     sources:
@@ -132,6 +134,21 @@ country:
     community_activity_rank_apac: 6
     fintech_rank_global: 39
     fintech_rank_apac: 9
+  gii_2026:
+    rank: 43
+    of: 139
+    input_rank: 54
+    output_rank: 35
+    income_group: Thu nhập trung bình thấp (hạng 2 trên 36)
+    pillars:
+      Thể chế: 64
+      Nguồn nhân lực và nghiên cứu: 79
+      Hạ tầng: 59
+      Trình độ thị trường: 43
+      Trình độ kinh doanh: 48
+      Sản phẩm tri thức và công nghệ: 35
+      Sản phẩm sáng tạo: 35
+    source: WIPO, Global Innovation Index 2026 (https://www.wipo.int/edocs/gii-ranking/2026/vn.pdf)
   gii_2025:
     rank: 44
     of: 139
@@ -431,6 +448,11 @@ cities:
     - StartupBlink 2026
     - Sở KH&CN Đà Nẵng 2025
     source: StartupBlink 2026
+  - theme: Xếp hạng
+    text: Hạng 7/34 về Chỉ số đổi mới sáng tạo cấp địa phương (PII) 2026, 48,17 điểm (năm 2025 hạng 8, 47,20 điểm).
+    sources:
+    - PII 2026, Bộ Khoa học và Công nghệ
+    source: PII 2026
   - theme: Xếp hạng
     text: Hạng 5/63 về Chỉ số đổi mới sáng tạo cấp tỉnh (PII) 2024; bốn lần là "Thành phố khởi nghiệp sáng tạo hấp dẫn" (2020, 2022–2024); VCCI vinh danh "Địa phương điển hình xây dựng hệ sinh thái khởi nghiệp" (2023).
     sources:
