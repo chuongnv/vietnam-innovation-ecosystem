@@ -119,6 +119,12 @@
           }, { maxHeight: 260 });
           m.addTo(el._layer); b.push(ll);
         });
+        /* Lọc theo một thành phố mà vài hồ sơ có trụ sở nơi khác: vẫn mở bản đồ ở thành phố đó. */
+        var mid = function (i) { return b.map(function (x) { return x[i]; }).sort(function (x, y) { return x - y; })[b.length >> 1]; };
+        if (b.length > 20) {
+          var la = mid(0), ln = mid(1), near = b.filter(function (x) { return Math.abs(x[0] - la) < 1 && Math.abs(x[1] - ln) < 1; });
+          if (near.length >= b.length * 0.95) b = near;
+        }
         setTimeout(function () { map.invalidateSize(); if (b.length) map.fitBounds(b, { padding: [40, 40], maxZoom: 13 }); }, 50);
         if (note) note.textContent = VIE.lang() === "en"
           ? feats.length + " of " + (ids ? ids.length : g.features.length) + " results have a location. Add an address to a profile to put it on the map."
