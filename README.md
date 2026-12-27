@@ -18,7 +18,7 @@ Danh bạ mở về startup, quỹ, vườn ươm, không gian sáng tạo, trư
 
 ## Vì sao cần bản đồ này
 
-Việt Nam đã có một hệ sinh thái khởi nghiệp đáng kể: hạng 50 thế giới theo StartupBlink 2026, hạng 44/139 về Chỉ số Đổi mới sáng tạo toàn cầu (GII 2025), hơn 500 triệu USD vốn đầu tư mạo hiểm năm 2025. Nhưng thông tin về hệ sinh thái lại nằm rải rác: danh sách ươm tạo trong file Excel của từng vườn ươm, hồ sơ startup trên nhiều nền tảng của từng thành phố, sự kiện trên fanpage, chính sách trong các văn bản riêng lẻ, số liệu trong báo cáo PDF mỗi năm một lần. Không ai nhìn thấy toàn cảnh, và không ai cập nhật được toàn cảnh.
+Việt Nam đã có một hệ sinh thái khởi nghiệp đáng kể: hạng 50 thế giới theo StartupBlink 2026, hạng 43/139 về Chỉ số Đổi mới sáng tạo toàn cầu (GII 2026), hơn 500 triệu USD vốn đầu tư mạo hiểm năm 2025. Nhưng thông tin về hệ sinh thái lại nằm rải rác: danh sách ươm tạo trong file Excel của từng vườn ươm, hồ sơ startup trên nhiều nền tảng của từng thành phố, sự kiện trên fanpage, chính sách trong các văn bản riêng lẻ, số liệu trong báo cáo PDF mỗi năm một lần. Không ai nhìn thấy toàn cảnh, và không ai cập nhật được toàn cảnh.
 
 ### 5 câu hỏi "vì sao"
 
@@ -275,7 +275,7 @@ data/
     events.yaml            # sự kiện
     opportunities.yaml     # cơ hội: kêu gọi hồ sơ, cuộc thi, demo day, kết nối đầu tư
   da-nang/policies.yaml    # văn bản chính sách và kết quả thực hiện
-  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, Startup Genome, GII, báo cáo vốn, Sách trắng SIB)
+  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, Startup Genome, GII, PII, báo cáo vốn, Sách trắng SIB)
   site.yaml                # nhận diện của trang: mô tả, hồ sơ của dự án trên các nền tảng
   LICENSE.md
 logos/                     # logo tổ chức (nhãn hiệu của chủ sở hữu, không thuộc CC BY)
@@ -303,7 +303,7 @@ Chi tiết từng trường: [docs/data-model.md](docs/data-model.md). Nhật k�
 - NSSC (mạng lưới đối tác), VNEI (95 thành viên), VUSTA và VIFOTEC
 - Sách trắng Doanh nghiệp tạo tác động xã hội Việt Nam 2023 (AED – UNDP), thông cáo UNDP Việt Nam, danh sách doanh nghiệp xã hội được CSIP hỗ trợ
 - indanang.vn (sự kiện, DAVAS, case study), YBA Đà Nẵng, TechFest, thuvienphapluat.vn, Báo ảnh Việt Nam/TTXVN
-- StartupBlink Global Startup Ecosystem Index 2026, Startup Genome Global Startup Ecosystem Report 2026, WIPO GII 2025, báo cáo VPCA, TVS, DealStreetAsia, Endeavor; Awesome AI Market Maps (MIT)
+- StartupBlink Global Startup Ecosystem Index 2026, Startup Genome Global Startup Ecosystem Report 2026, WIPO GII 2025 và 2026, Chỉ số đổi mới sáng tạo cấp địa phương PII 2026 (Bộ KH&CN), Cổng Thông tin điện tử Chính phủ (văn bản trung ương), báo cáo VPCA, TVS, DealStreetAsia, Endeavor; Awesome AI Market Maps (MIT)
 - Website chính thức của từng tổ chức; logo từ website chính thức, Wikimedia Commons, thư viện logo haitrieu.com
 
 Mỗi hồ sơ ghi nguồn riêng trong trường `sources`.

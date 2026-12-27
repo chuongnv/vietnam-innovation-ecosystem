@@ -1,0 +1,21 @@
+id: fund-ascend-vietnam-ventures
+name:
+  vi: Ascend Vietnam Ventures
+alt_names:
+- AVV
+- 500 Startups Vietnam
+type: fund
+website: https://avv.co
+linkedin: https://www.linkedin.com/company/avvco
+description:
+  vi: Quỹ đầu tư mạo hiểm ở TP.HCM, rót vốn giai đoạn đầu (tiền hạt giống, hạt giống) vào startup công nghệ Việt Nam. Quỹ đầu tiên vốn là 500 Startups Vietnam, chốt 14 triệu USD năm 2018 và sau đổi tên thành AVV Fund 1.
+  en: Ho Chi Minh City venture capital firm backing Vietnamese technology startups at pre-seed and seed stage. Its first fund, originally 500 Startups Vietnam, closed at USD 14 million in 2018 and was later renamed AVV Fund 1.
+region: ho-chi-minh
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- TechNode Global, 23/05/2025
+- 500 Global, 19/11/2018
+source_url: https://avv.co
