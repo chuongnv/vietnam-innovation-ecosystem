@@ -1,0 +1,30 @@
+id: company-sumo-solutions
+name:
+  vi: Công ty TNHH Sumo Solutions Việt Nam (Sumo Lab)
+alt_names:
+- Sumo Solutions VN
+- Công ty TNHH Sumo Solutions VN
+- Sumo Lab
+type: company
+categories:
+- Dịch vụ UAV
+- Đo kiểm, thử nghiệm UAV
+sectors:
+- deeptech
+status: active
+website: https://sumosolutions.vn/
+description:
+  vi: 'Cung cấp giải pháp máy bay không người lái: khảo sát, lập bản đồ, quét 3D, kiểm tra công trình năng lượng và hạ tầng. Theo tham luận của công ty, phòng thử nghiệm Sumo Lab đo kiểm động cơ, cánh quạt, pin, tương thích điện từ và độ bền môi trường của UAV.'
+  en: 'Drone solutions provider: surveying, mapping, 3D scanning, and inspection of energy sites and infrastructure. According to the company, its Sumo Lab tests UAV motors, propellers, batteries, electromagnetic compatibility and environmental durability.'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: hạ tầng đo kiểm, thử nghiệm và đánh giá chất lượng cho công nghiệp UAV Việt Nam.'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: viet-nam
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://sumosolutions.vn/about-us/what-we-do

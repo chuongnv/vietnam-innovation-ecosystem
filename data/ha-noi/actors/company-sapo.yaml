@@ -1,0 +1,31 @@
+id: company-sapo
+name:
+  vi: Công ty Cổ phần Công nghệ Sapo
+  en: Sapo Technology JSC
+alt_names:
+- Sapo
+type: company
+categories:
+- Phần mềm bán hàng
+sectors:
+- commerce
+- ai
+founded: 2008
+status: active
+website: https://www.sapo.vn/
+address: Tầng 6, tòa nhà Ladeco, 266 Đội Cấn, phường Ngọc Hà, Hà Nội
+description:
+  vi: 'Nền tảng quản lý và bán hàng đa kênh cho cửa hàng, hộ kinh doanh, doanh nghiệp nhỏ: bán tại quầy, kho, hóa đơn điện tử, kế toán, thanh toán, giao hàng và trợ lý AI Sabi. Công ty cho biết có hơn 230.000 nhà bán hàng sử dụng.'
+  en: 'Multichannel sales and management platform for shops, household businesses and small firms: point of sale, inventory, e-invoicing, accounting, payments, delivery and the AI assistant Sabi. The company reports more than 230,000 sellers.'
+history:
+- date: '2026-12-28'
+  text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: nền tảng số và AI dễ tiếp cận, chi phí phù hợp cho doanh nghiệp nhỏ và vừa, hộ kinh doanh.'
+  source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+region: ha-noi
+verification:
+  level: source_checked
+  date: '2026-12-27'
+sources:
+- Website chính thức
+- YBA Đà Nẵng – Diễn đàn Kinh tế số Việt Nam 2026 (28/12/2026)
+source_url: https://www.sapo.vn/

@@ -85,7 +85,7 @@ Tối đa 3 mã trong `schema/sectors.yaml`: `ai`, `fintech`, `web3`, `commerce`
 
 ## Sự kiện (`data/<địa phương>/events.yaml`)
 
-Mỗi sự kiện: `id`, `title`, `start`, `end` (YYYY-MM-DD), `venue`, `category` (capital, web3, ai, deeptech, founders, ecosystem, health), `organizer`, `organizer_ids` (tuỳ chọn), `url` (trang chính thức), `recurrence: annual` và `month` nếu diễn ra hằng năm, `summary`, `opportunity` (id cơ hội liên quan, tuỳ chọn), `source`. Trang `/su-kien/` hiển thị theo ngày (Sắp tới, Lịch thường niên, Đã qua); mỗi sự kiện có trang riêng và tệp lịch `.ics`.
+Mỗi sự kiện: `id`, `title`, `start`, `end` (YYYY-MM-DD), `venue`, `category` (capital, web3, ai, deeptech, founders, ecosystem, health), `organizer`, `organizer_ids` (tuỳ chọn), `partner_ids` (đơn vị đồng hành, tài trợ, không phải đơn vị tổ chức; tuỳ chọn), `url` (trang chính thức), `recurrence: annual` và `month` nếu diễn ra hằng năm, `summary`, `opportunity` (id cơ hội liên quan, tuỳ chọn), `source`. Trang `/su-kien/` hiển thị theo ngày (Sắp tới, Lịch thường niên, Đã qua); mỗi sự kiện có trang riêng và tệp lịch `.ics`.
 
 ## Chuyên gia (`type: expert`)
 
