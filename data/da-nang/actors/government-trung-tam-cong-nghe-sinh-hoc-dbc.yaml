@@ -11,7 +11,6 @@ categories:
 - Vườn ươm
 founded: 2011
 status: inactive
-website: https://dbc.danang.gov.vn
 contact_email: Danabiotech@danang.gov.vn
 description:
   vi: Đã ngừng hoạt động từ 01/11/2026, hợp nhất vào DNIC. Công nghệ sinh học, GreenTech & FoodTech Lab; nay thuộc Trung tâm ĐMST Đà Nẵng.
@@ -21,7 +20,7 @@ history:
   text: Ngừng hoạt động độc lập; hợp nhất cùng hai trung tâm còn lại thành Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC), theo Quyết định 4640/QĐ-UBND ngày 09/10/2026.
   source: https://startupdanang.vn/da-nang-thanh-lap-trung-tam-doi-moi-sang-tao
 region: da-nang
-website_status: Ngừng hoạt động từ 01/11/2026, hợp nhất vào Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC) theo QĐ 4640/QĐ-UBND
+website_status: 'Ngừng hoạt động từ 01/11/2026, hợp nhất vào Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC) theo QĐ 4640/QĐ-UBND. Đã bỏ dbc.danang.gov.vn: tên miền không tồn tại (12/2026)'
 verification:
   level: source_checked
 sources:

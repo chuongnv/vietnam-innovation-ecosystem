@@ -10,7 +10,6 @@ sectors:
 - ai
 - health
 founded: 2023
-website: https://yuumiai.vn/
 address: Quận 7, thành phố Hồ Chí Minh
 description:
   vi: 'Ứng dụng chăm sóc sức khỏe tích hợp AI do bác sĩ lâm sàng và kỹ sư CNTT phát triển, hỗ trợ khám sàng lọc, lưu trữ hồ sơ sức khỏe và đặt các gói khám chuyên sâu.'
@@ -20,6 +19,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/632
   accessed: '2026-11-22'
+website_status: 'Đã bỏ yuumiai.vn: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

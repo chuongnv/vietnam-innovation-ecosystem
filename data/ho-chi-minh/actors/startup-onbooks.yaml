@@ -7,7 +7,6 @@ categories:
 sectors:
 - edu
 founded: 2015
-website: https://onbooks.com.vn/
 address: Tòa Nhà STMORITZ, 1014 Phạm Văn Đồng, Phường Hiệp Bình, Thành Phố Hồ Chí Minh
 coordinates:
 - 106.73476
@@ -21,6 +20,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/815
   accessed: '2026-11-22'
+website_status: 'Đã bỏ onbooks.com.vn: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

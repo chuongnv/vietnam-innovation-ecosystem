@@ -6,9 +6,9 @@ sectors:
 - agrifood
 founded: 2025
 status: active
-website: https://haiconyen.com/
+website: https://haiconyen.vn/
 region: da-nang
-website_status: Hoạt động
+website_status: Hoạt động; haiconyen.com qua https ra trang mặc định của máy chủ nên đổi sang haiconyen.vn (12/2026)
 verification:
   level: source_checked
 sources:

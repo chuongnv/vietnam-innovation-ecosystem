@@ -7,7 +7,6 @@ categories:
 sectors:
 - ai
 founded: 2024
-website: https://wiintek.com/
 address: 183c Nguyễn Văn Đậu, Phường Bình Lợi Trung, TP.HCM
 coordinates:
 - 106.69164
@@ -22,6 +21,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/613
   accessed: '2026-11-22'
+website_status: 'Đã bỏ wiintek.com: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

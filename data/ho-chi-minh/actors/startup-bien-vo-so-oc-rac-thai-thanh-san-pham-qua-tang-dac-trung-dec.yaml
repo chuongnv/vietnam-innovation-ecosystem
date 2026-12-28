@@ -8,7 +8,6 @@ categories:
 sectors:
 - climate
 founded: 2019
-website: https://davenghethuat.com/
 address: 19 Bạch Đằng, Phường Bà Rịa, Thành phố Hồ Chí Minh
 coordinates:
 - 107.16931
@@ -22,6 +21,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/604
   accessed: '2026-11-22'
+website_status: 'Đã bỏ davenghethuat.com: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

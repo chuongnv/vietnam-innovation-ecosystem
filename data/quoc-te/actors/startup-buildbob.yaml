@@ -5,7 +5,7 @@ type: startup
 sectors:
 - ai
 - property
-website: https://buildbob.com/
+website_status: 'Đã bỏ buildbob.com: tên miền đang rao bán (12/2026)'
 region: quoc-te
 verification:
   level: unverified

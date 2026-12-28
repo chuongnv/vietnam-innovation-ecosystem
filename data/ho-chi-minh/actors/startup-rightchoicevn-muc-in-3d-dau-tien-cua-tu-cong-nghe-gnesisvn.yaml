@@ -9,7 +9,6 @@ categories:
 sectors:
 - health
 founded: 2025
-website: https://rightchoicevn.com/
 address: 11b Nguyễn Thị Náo, Thái Mỹ, Củ Chi, HCM
 description:
   vi: 'Thương hiệu RightChoice của Công ty Công nghệ GnesisVN, sản xuất mực in 3D dạng resin UV trong nước.'
@@ -19,6 +18,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/599
   accessed: '2026-11-22'
+website_status: 'Đã bỏ rightchoicevn.com: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

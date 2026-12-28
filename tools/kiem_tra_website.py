@@ -28,8 +28,10 @@ SIGNS = {
     "mac_dinh": ["welcome to nginx", "apache2 ubuntu default", "apache2 debian default", "iis windows server", "test page for the",
                  "it works!", "just another wordpress site", "mot trang web moi su dung wordpress", "hello world!", "chao tat ca moi nguoi",
                  "lorem ipsum", "index of /", "default web site page", "default page", "web server's default page", "plesk", "trang mac dinh",
-                 "sample page", "website mau", "giao dien mau", "your site title", "my wordpress", "my store", "future home of"],
-    "do_ten_mien": ["domain is for sale", "domain for sale", "buy this domain", "this domain is parked", "parked domain", "domain parking",
+                 "sample page", "website mau", "giao dien mau", "your site title", "my wordpress", "my store", "future home of",
+                 "something amazing will be constructed", "successfully installed the litespeed", "designed by zozothemes",
+                 "deployment could not be found", "deployment_not_found", "site not found | framer"],
+    "do_ten_mien": ["domain is for sale", "may be for sale", "parked free", "forsale.", "domain for sale", "buy this domain", "this domain is parked", "parked domain", "domain parking",
                     "sedoparking", "hugedomains", "dan.com", "afternic", "related searches", "ten mien nay da duoc dang ky",
                     "ten mien dang duoc rao ban", "ban ten mien", "domain has expired", "ten mien da het han", "ten mien het han"],
     "tam_ngung": ["account suspended", "account has been suspended", "tam ngung", "coming soon", "under construction", "dang xay dung",
@@ -48,6 +50,15 @@ def fold(s):
 
 def host(u):
     return re.sub(r"^www\.", "", (urllib.parse.urlparse(u).hostname or "").lower())
+
+
+class Redirect(urllib.request.HTTPRedirectHandler):
+    # Python trước 3.11 không tự theo mã 308
+    def http_error_308(self, req, fp, code, msg, headers):
+        return self.http_error_301(req, fp, 301, msg, headers)
+
+
+urllib.request.install_opener(urllib.request.build_opener(Redirect))
 
 
 def fetch(url):
@@ -77,7 +88,11 @@ def check(a):
             rec["note"] = note
     except Exception as e:
         code = getattr(e, "code", None)
-        rec.update(status=code, error=str(getattr(e, "reason", None) or e)[:120], flags=["loi"])
+        if code == 404:
+            # Trang 404 của nhà cung cấp hosting cho biết bản triển khai không còn
+            seen = fold(e.read(20_000).decode("utf-8", "replace"))
+            rec["signs"] = [w for w in SIGNS["mac_dinh"] if w in seen]
+        rec.update(status=code, error=str(getattr(e, "reason", None) or e)[:120], flags=["loi"] + (["mac_dinh"] if rec.get("signs") else []))
         return rec
     m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
     rec["title"] = re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:140] if m else ""
@@ -85,7 +100,7 @@ def check(a):
     body = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)))
     body = re.sub(r"\s+", " ", body).strip()
     rec["text"] = body[:220]
-    seen = fold(f"{rec['title']} {html.unescape(metas)} {body}")
+    seen = fold(f"{rec['final']} {rec['title']} {html.unescape(metas)} {body}")
     for flag, words in SIGNS.items():
         hit = [w for w in words if w in seen]
         if hit:

@@ -4,6 +4,7 @@ name:
 type: startup
 status: active
 website: https://megatrip.vn
+website_status: megatrip.vn lỗi DNS, chưa kết luận (12/2026)
 region: da-nang
 verification:
   level: partner_verified
