@@ -1,0 +1,17 @@
+id: research-trung-tam-vu-tru-viet-nam
+name:
+  vi: Trung tâm Vũ trụ Việt Nam (VNSC)
+  en: Vietnam National Space Center (VNSC)
+type: research
+categories:
+- Công nghệ vũ trụ
+sectors:
+- deeptech
+description:
+  vi: Đơn vị thuộc Viện Hàn lâm KH&CN Việt Nam. Hợp tác với VinSpace từ thiết kế, chế tạo, tích hợp, thử nghiệm đến vận hành vệ tinh và đào tạo nhân lực.
+  en: Unit of the Vietnam Academy of Science and Technology. Works with VinSpace on satellite design, manufacturing, integration, testing, operation and training.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 69

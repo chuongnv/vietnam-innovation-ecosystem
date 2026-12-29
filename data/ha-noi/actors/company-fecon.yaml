@@ -1,0 +1,16 @@
+id: company-fecon
+name:
+  vi: FECON
+type: company
+categories:
+- Nền móng, công trình ngầm, hạ tầng
+sectors:
+- property
+description:
+  vi: Doanh nghiệp xây dựng hạ tầng, hợp tác nghiên cứu khoa học với Trường Đại học Thủy lợi cho nhu cầu phát triển hạ tầng thủy lợi.
+  en: Infrastructure contractor with a research partnership with Thuyloi University on water infrastructure.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 67

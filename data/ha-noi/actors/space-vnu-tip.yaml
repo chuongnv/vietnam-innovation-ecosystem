@@ -1,0 +1,22 @@
+id: space-vnu-tip
+name:
+  vi: Công viên Công nghệ cao và Đổi mới sáng tạo – Đại học Quốc gia Hà Nội
+  en: VNU Hi-Tech and Innovation Park
+type: space
+categories:
+- Công viên công nghệ cao
+sectors:
+- deeptech
+founded: 2025
+description:
+  vi: Công viên của ĐHQG Hà Nội tại Hòa Lạc, rộng 22,9 ha, ra mắt ngày 1/3/2025. Nơi đặt các viện nghiên cứu và trung tâm hỗ trợ của ĐHQGHN, ươm tạo doanh nghiệp khoa học công nghệ; ưu tiên bán dẫn, AI, công nghệ sinh học, môi trường, vật liệu.
+  en: A 22.9-hectare VNU park in Hoa Lac, launched on 1 March 2025. It hosts VNU research institutes and support centres and incubates science and technology firms, with a focus on chips, AI, biotech, environment and materials.
+region: ha-noi
+verification:
+  level: source_checked
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 35
+- Báo Nhân Dân, 1/3/2025
+source_url: https://nhandan.vn/dai-hoc-quoc-gia-ha-noi-ra-mat-cong-vien-cong-nghe-cao-va-doi-moi-sang-tao-post862527.html
+alt_names:
+- VNU-TIP

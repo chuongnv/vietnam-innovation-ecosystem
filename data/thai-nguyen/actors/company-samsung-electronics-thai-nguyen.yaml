@@ -1,0 +1,17 @@
+id: company-samsung-electronics-thai-nguyen
+name:
+  vi: Samsung Electronics Việt Nam Thái Nguyên (SEVT)
+  en: Samsung Electronics Vietnam Thai Nguyen (SEVT)
+type: company
+categories:
+- Doanh nghiệp tham gia đổi mới sáng tạo mở
+sectors:
+- deeptech
+description:
+  vi: Nhà máy điện tử của Samsung tại Thái Nguyên. Đặt hàng Phenikaa-X robot tự hành chở pallet tải trọng 1.000 kg, nhận bàn giao tháng 4/2024.
+  en: Samsung's electronics plant in Thai Nguyen. Commissioned a 1,000 kg autonomous pallet mover from Phenikaa-X, delivered in April 2024.
+region: thai-nguyen
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 66, 70

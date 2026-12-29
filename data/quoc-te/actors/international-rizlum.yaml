@@ -1,0 +1,16 @@
+id: international-rizlum
+name:
+  vi: Rizlum
+type: international
+categories:
+- Doanh nghiệp công nghệ
+sectors:
+- ai
+description:
+  vi: Doanh nghiệp Pháp, lập phòng nghiên cứu chung với Trường CNTT, Đại học Phenikaa về giải pháp AI cho doanh nghiệp, kèm đào tạo và hướng dẫn nghiên cứu sinh.
+  en: French company running a joint lab with Phenikaa University's School of Computing on applied AI for business, including student and PhD supervision.
+region: quoc-te
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 70
