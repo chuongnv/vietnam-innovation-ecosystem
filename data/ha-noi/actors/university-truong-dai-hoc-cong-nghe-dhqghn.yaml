@@ -1,0 +1,16 @@
+id: university-truong-dai-hoc-cong-nghe-dhqghn
+name:
+  vi: Trường Đại học Công nghệ – ĐHQGHN (UET)
+  en: VNU University of Engineering and Technology (UET)
+type: university
+sectors:
+- ai
+- edu
+description:
+  vi: Trường thành viên của ĐHQG Hà Nội. Có SQA Lab phát triển công cụ kiểm thử tự động AkaUT, chuyển giao cho khối ô tô của FPT; từng làm giải pháp lọc tin nhắn rác cho Samsung.
+  en: Member of VNU Hanoi. Its SQA Lab built the AkaUT automated testing tool transferred to FPT's automotive unit; it also built a spam message filter for Samsung.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 69-70

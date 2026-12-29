@@ -1,0 +1,18 @@
+id: university-truong-dai-hoc-nha-trang
+name:
+  vi: Trường Đại học Nha Trang
+  en: Nha Trang University
+type: university
+sectors:
+- agrifood
+- edu
+description:
+  vi: Trường mạnh về thủy sản, nuôi trồng, công nghệ thực phẩm và kinh tế biển. Thu từ khoa học công nghệ 17 tỷ đồng năm 2025.
+  en: University strong in fisheries, aquaculture, food technology and the marine economy. Science and technology income was VND 17 billion in 2025.
+region: khanh-hoa
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 18
+alt_names:
+- NTU

@@ -1,0 +1,207 @@
+# Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (ấn bản thứ nhất). Trang /doi-moi-sang-tao-mo/ và mục "Trong VOIR 2026" ở hồ sơ dựng từ tệp này.
+# Tóm tắt do bản đồ tự viết. `p` là số trang in trong báo cáo. `ids`, `id` là mã hồ sơ trong danh bạ.
+title: Báo cáo Đổi mới sáng tạo mở Việt Nam 2026
+subtitle: 'Hợp tác giữa trường đại học và doanh nghiệp: thực trạng, điểm nghẽn và khuyến nghị'
+short: VOIR 2026
+edition: Ấn bản thứ nhất, 12/2026, 78 trang
+publishers: [support-org-el-truong-dai-hoc-vinuni, international-swiss-ep, support-org-bk-holdings]
+summary: >-
+  Công bố khoa học của Việt Nam tăng nhanh nhưng ít kết quả đi được ra thị trường. Báo cáo xem ba mắt xích là trường đại học, doanh nghiệp
+  và tổ chức trung gian, rồi đề xuất bảo vệ người ra quyết định, trả công đúng cho nhà nghiên cứu và dùng vốn công cho khâu kiểm chứng công nghệ.
+numbers:
+- group: Quốc gia
+  items:
+  - {value: 43/139, label: Hạng GII 2026, note: 'Đầu ra hạng 35, đầu vào hạng 54', p: 9}
+  - {value: Hạng 24, label: Hợp tác nghiên cứu trường và doanh nghiệp, note: Tăng 7 bậc trong GII 2026, p: 10}
+  - {value: '0,41% GDP', label: Tổng chi R&D, note: 'Năm 2023; thế giới 1,97% (2024); mục tiêu 2% vào năm 2030', p: '10, 24'}
+  - {value: '21.014', label: Công bố Scopus của khối đại học năm 2025, note: 'Tăng 16,06%; chiếm 83,61% cả nước', p: 10}
+- group: Trường đại học
+  items:
+  - {value: '5%', label: Thu nhập từ nghiên cứu trong nguồn lực tài chính, note: 'Học phí 67%; 134 trường, 2013–2022', p: 15}
+  - {value: 4/84, label: Bằng độc quyền được thương mại hóa, note: '14 đơn vị thuộc ĐHQG Hà Nội, 2019–2023', p: 17}
+  - {value: '1,83%', label: Đơn sáng chế theo đặt hàng của doanh nghiệp, note: '4 trên 218 đơn, cùng khảo sát ĐHQG Hà Nội', p: 17}
+  - {value: '520,8 tỷ đồng', label: Thu từ nghiên cứu và chuyển giao của UEH năm 2024, note: 'Khoảng 27% tổng thu, trường hợp nổi bật', p: 15}
+- group: Doanh nghiệp
+  items:
+  - {value: '58,1%', label: Phần R&D do doanh nghiệp tài trợ, note: Hạng 13 thế giới, p: 24}
+  - {value: '0,3% GDP', label: R&D do doanh nghiệp trực tiếp làm, note: Hạng 49 thế giới, p: 24}
+  - {value: '16%', label: 'Doanh nghiệp coi trường, viện trong nước là nguồn công nghệ', note: 'Khoảng 75% công nghệ, thiết bị đang dùng đến từ nước ngoài', p: 29}
+  - {value: '16%', label: Doanh nghiệp có bộ phận R&D, note: Theo nghiên cứu của TS. Đặng Vũ Cảnh Linh, p: 29}
+- group: Tổ chức trung gian
+  items:
+  - {value: '20', label: Sàn giao dịch công nghệ, note: Tính đến tháng 5/2026, p: 33}
+  - {value: 62.548 và 750, label: Công nghệ chào bán và nhu cầu tìm mua trên các sàn, note: Đến ngày 22/8/2026, p: 33}
+  - {value: '11,2 tỷ đồng', label: Giá trị 72 giao dịch qua sàn, note: Tám tháng đầu năm 2026, p: 33}
+  - {value: '2.439', label: Doanh nghiệp được 107 tổ chức trung gian hỗ trợ, note: Khảo sát SATITECH năm 2025, p: 33}
+charts:
+- {id: gii, type: rank, title: 'Hạng GII của Việt Nam, 2016–2026 (càng cao càng tốt)', labels: ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'], values: [59, 47, 45, 42, 42, 44, 48, 46, 44, 44, 43], source: WIPO, p: 9}
+- id: quy-mo
+  type: pair
+  half: true
+  title: Doanh nghiệp có hoạt động đổi mới sáng tạo theo quy mô (%)
+  names: [Trước, Sau]
+  items: [[Nhỏ, 35.7, 28.8], [Vừa, 41.2, 36.2], [Lớn, 42.9, 63.1], [Chung, 38.8, 34.6]]
+  note: Giai đoạn 2023–2024. Doanh nghiệp lớn tăng mạnh, doanh nghiệp nhỏ và vừa giảm nên tỷ lệ chung vẫn giảm.
+  source: Điều tra của Bộ KH&CN năm 2025
+  p: 25
+- id: truong-dn
+  type: hbar
+  half: true
+  pct: true
+  title: Doanh nghiệp hợp tác với trường qua hình thức nào
+  items: [[Tuyển sinh viên, 81.7], ['Sáng chế, cấp phép', 18.3]]
+  note: Mẫu khảo sát không đại diện, chỉ phản ánh nhóm tham gia.
+  source: Dang và cộng sự (2024)
+  p: 17
+- id: hoat-dong
+  type: hbar
+  pct: true
+  title: Doanh nghiệp làm gì để đổi mới, năm 2022
+  items: [['Mua công nghệ, máy móc, phần mềm', 17.7], ['Tiếp thị, nghiên cứu thị trường', 10.8], ['Kỹ thuật, thiết kế, sáng tạo khác', 10.2], ['R&D đổi mới công nghệ, sản phẩm', 9.6], ['Cơ sở dữ liệu, phần mềm', 7.7], ['Đào tạo nhân viên về ĐMST', 6.8], ['Quản lý đổi mới sáng tạo', 4.3], ['Mua tri thức, thương hiệu', 2.5]]
+  note: Tính trên tổng số doanh nghiệp được điều tra.
+  source: 'Khoa học, Công nghệ và Đổi mới sáng tạo Việt Nam 2023, Bảng 3.12'
+  p: 26
+bottlenecks:
+- side: Trường đại học
+  p: 18–22
+  items:
+  - {title: Có quyền nhưng ngại quyết, text: 'Luật đã cho trường tự định giá, góp vốn, chuyển giao. Nhiều trường chưa có quy chế nội bộ, phân cấp và hồ sơ giải trình nên người ký vẫn e ngại.'}
+  - {title: Định giá khó, text: 'Trường dựa vào chi phí đã bỏ ra, doanh nghiệp nhìn vào giá trị sử dụng và thị trường. Công nghệ chưa có doanh thu thì thiếu dữ liệu để so sánh.'}
+  - {title: Nhà nghiên cứu thiếu thời gian và động lực, text: 'Gặp doanh nghiệp, làm mẫu thử, đàm phán chưa được tính vào giờ chuẩn nếu chưa có hợp đồng. Vài trường tự chủ đã quy đổi một giờ nghiên cứu ứng dụng bằng 3–4 giờ công bố.'}
+  - {title: Thiếu người điều hành spin-off, text: 'Nhóm nghiên cứu mạnh vẫn thiếu người làm giám đốc, gọi vốn, quản trị. Giảng viên trẻ thành công thường ra ngoài lập công ty riêng.'}
+  - {title: Thiếu tiền cho khâu kiểm chứng, text: 'Ngân sách nhà nước chiếm khoảng 15% nguồn thu, phần lớn còn lại là học phí. Công nghệ cần vốn kiểm chứng nhưng chưa đủ hấp dẫn vốn tư nhân.'}
+  - {title: Lệch nhịp với doanh nghiệp, text: 'Dự án hợp tác thường kéo dài 6–12 tháng, trong khi doanh nghiệp cần thử và quyết nhanh hơn, nhất là ở fintech.'}
+- side: Doanh nghiệp
+  p: 27–30
+  items:
+  - {title: Rủi ro pháp lý về sở hữu trí tuệ, text: 'Hai quy trình sáng chế và chuyển giao công nghệ có thời hạn khác nhau. Chi phí kiểm tra quyền đặc biệt nặng với giao dịch nhỏ.'}
+  - {title: Không có cửa nhận đề xuất, text: 'Nhiều doanh nghiệp chưa công bố đầu mối, kênh gửi và tiêu chí. Nơi có đầu mối thì đầu mối thường không có quyền huy động dữ liệu, nhân sự.'}
+  - {title: Quan hệ dừng ở nhân lực, text: 'Gần 90% trường hợp tác với doanh nghiệp về thực tập, nhưng chỉ khoảng 30% doanh nghiệp tham gia trực tiếp vào đào tạo hoặc nghiên cứu.'}
+  - {title: Năng lực tiếp nhận mỏng, text: 'Đưa công nghệ mới vào dây chuyền có thể mất nhiều tháng và phải thử lại ở từng nhà máy. Doanh nghiệp vì thế ưu tiên công nghệ đã trưởng thành.'}
+  - {title: Thiếu vốn cho công nghệ sớm, text: 'Tài sản trí tuệ chưa được nhận làm tài sản bảo đảm rộng rãi, vay tín chấp gần 20%/năm, các khoản đầu tư dưới 1 triệu USD tiếp tục ít đi.'}
+  - {title: Ưu đãi thuế ít người dùng, text: 'Chi phí R&D được trừ tới 200%, nhưng nhiều doanh nghiệp chưa biết hoặc ngại thủ tục chứng minh.'}
+- side: Tổ chức trung gian
+  p: 36–37
+  items:
+  - {title: Văn phòng chuyển giao kiêm nhiệm, text: 'Ở một số trường, việc này vẫn nằm trong phòng quản lý khoa học, thiên về hành chính, thiếu quyền chủ động và ngân sách để theo giao dịch đến cùng.'}
+  - {title: Các khâu rời nhau, text: 'Một công nghệ cần cùng lúc nơi tìm đối tác, định giá, ươm tạo và cấp vốn. Nhà nghiên cứu và doanh nghiệp đang phải tự nối các đầu mối này.'}
+  - {title: Dữ liệu phân mảnh, text: 'Các sàn vận hành riêng, người dùng sàn này không thấy công nghệ của sàn khác. Bộ KH&CN định hướng sàn quốc gia làm đầu mối, TP.HCM đã gộp dữ liệu ba sàn.'}
+universities:
+- area: 'Hà Nội, Thái Nguyên, Bắc Trung Bộ'
+  rows:
+  - {id: university-dai-hoc-bach-khoa-ha-noi, fields: 'Cơ khí, tự động hóa, điện tử, AI, vật liệu, năng lượng', mark: Khoảng 12 spin-off và 120 startup (2013–2023)}
+  - {id: university-dai-hoc-quoc-gia-ha-noi, fields: 'Khoa học tự nhiên, AI, khoa học xã hội, kinh tế', mark: 252 hợp đồng chuyển giao (2021–2025)}
+  - {id: university-truong-dai-hoc-phenikaa, fields: 'Robot, vật liệu, công nghệ sinh học, y dược', mark: 9 spin-off và startup (2020–2024)}
+  - {id: university-truong-dai-hoc-y-ha-noi, fields: 'Y học lâm sàng, dược, y tế công cộng, công nghệ y sinh', mark: Hợp tác chiến lược với Vinmec và VinUni (10/2025)}
+  - {id: university-truong-dai-hoc-thuy-loi, fields: 'Nước, môi trường, xây dựng, quản lý thiên tai', mark: 'Robot kiểm tra đập, UAV lấy mẫu nước'}
+  - {id: university-hoc-vien-ngan-hang, fields: 'Ngân hàng, fintech, kế toán, khoa học dữ liệu', mark: Trung tâm khởi nghiệp và ĐMST (2024)}
+  - {id: university-hoc-vien-nong-nghiep-viet-nam, fields: 'Nông nghiệp công nghệ cao, thực phẩm, chăn nuôi, công nghệ sinh học', mark: Hơn 1.400 dự án khởi nghiệp nông nghiệp}
+  - {id: university-truong-dai-hoc-vinuni, fields: 'AI, y dược, khoa học sự sống, phát triển bền vững', mark: Vingroup cam kết đến 372 triệu USD (2025)}
+  - {id: university-truong-dai-hoc-fpt, fields: 'Kỹ thuật phần mềm, logistics, truyền thông, quản trị', mark: 'Hơn 500 doanh nghiệp đối tác, học tại doanh nghiệp'}
+  - {id: university-dai-hoc-thai-nguyen, fields: 'Nông lâm, kỹ thuật, y dược, sư phạm', mark: 'Hệ sinh thái Nhà nước, trường, doanh nghiệp tại ICTU'}
+  - {id: university-truong-dai-hoc-vinh, fields: 'Giáo dục, nông nghiệp công nghệ cao, kỹ thuật, y dược', mark: Hợp tác SHB về tuyển dụng và thực tập (7/2025)}
+  - {id: university-dai-hoc-hue, fields: 'Khoa học tự nhiên, văn hóa, y dược, AI', mark: Cuộc thi khởi nghiệp ĐMST lần VIII}
+- area: 'Miền Trung, Tây Nguyên, Đồng bằng sông Cửu Long'
+  rows:
+  - {id: university-dai-hoc-da-nang, fields: 'Kỹ thuật, AI, kinh tế, du lịch, sư phạm, ngoại ngữ', mark: Bài báo Q1 và Q2 tăng từ 58% lên 83% (2020–2024)}
+  - {id: university-truong-dai-hoc-duy-tan, fields: 'AI, điện tử viễn thông, y dược, môi trường', mark: Trung tâm ĐMST BK Holdings Duy Tân}
+  - {id: university-truong-dai-hoc-nha-trang, fields: 'Thủy sản, công nghệ thực phẩm, kinh tế biển, kỹ thuật', mark: 'UPM 5 sao, thu KH&CN 17 tỷ đồng (2025)'}
+  - {id: university-truong-dai-hoc-tay-nguyen, fields: 'Cây trồng, lâm nghiệp, y dược, khoa học xã hội', mark: Hợp tác 5 năm với ĐH Cần Thơ về cây trồng (2026)}
+  - {id: university-dai-hoc-can-tho, fields: 'Nông nghiệp công nghệ cao, thủy sản, môi trường, công nghệ sinh học', mark: 'Thu KH&CN 107,7 tỷ đồng (2021)'}
+  - {id: university-truong-dai-hoc-tra-vinh, fields: 'Nông nghiệp, thủy sản, y dược, thực phẩm, ngôn ngữ Khmer', mark: Hạng 42 bảng xếp hạng WURI 2024}
+- area: TP. Hồ Chí Minh
+  rows:
+  - {id: university-dai-hoc-quoc-gia-thanh-pho-ho-chi-minh, fields: 'Khoa học tự nhiên, AI, y dược, khoa học xã hội', mark: VNUHCM Innovation Hub khoảng 800 tỷ đồng (2026)}
+  - {id: university-truong-dai-hoc-bach-khoa-dai-hoc-quoc-gia-tp-hcm, fields: 'Cơ khí, tự động hóa, điện tử, AI, vật liệu, năng lượng', mark: 'Thu KH&CN 126,5 tỷ đồng, chip 5G cho Viettel'}
+  - {id: university-dai-hoc-y-duoc-tp-hcm, fields: 'Y học lâm sàng, dược, công nghệ sinh học, y tế công cộng', mark: 'Giác mạc sinh học, khám chữa bệnh từ xa (2026)'}
+  - {id: university-dai-hoc-kinh-te-thanh-pho-ho-chi-minh-ueh, fields: 'Kinh tế, kinh doanh số, khởi nghiệp, phát triển bền vững', mark: 'Thu nghiên cứu, chuyển giao 520,8 tỷ đồng (2024)'}
+  - {id: university-truong-dai-hoc-ton-duc-thang, fields: 'Kỹ thuật, AI, tài chính, thiết kế', mark: 15 bằng sáng chế Mỹ (2022)}
+  - {id: university-truong-dai-hoc-nguyen-tat-thanh, fields: 'Dược, tài nguyên môi trường, công nghệ sinh học, khách sạn', mark: '25 quy trình, giải pháp chuyển giao (2024)'}
+deals:
+- group: Doanh nghiệp đặt bài toán, trường phát triển
+  rows:
+  - {who: [company-phenikaa-x, university-truong-dai-hoc-phenikaa, company-samsung-electronics-thai-nguyen], field: Robot, status: Đã bàn giao 4/2024, text: 'Robot chở pallet 1.000 kg làm trong bốn tháng theo yêu cầu của nhà máy, thay sáu vị trí lao động. Nhà máy Samsung đầu tiên trên thế giới dùng loại này.', p: '66, 70'}
+  - {who: [university-truong-dai-hoc-cong-nghe-dhqghn, research-svmc], field: Phần mềm di động, status: Đã tiếp nhận, text: 'Giải pháp phát hiện tin nhắn rác, hoàn thành trong 4 tháng rồi được Samsung đưa lên thiết bị.', p: '69–70'}
+  - {who: [university-dai-hoc-bach-khoa-ha-noi, company-toyota-viet-nam], field: Xe hybrid, status: Đánh giá, text: 'Đo tiêu thụ nhiên liệu, phát thải, an toàn của hai mẫu Corolla Cross trong điều kiện Việt Nam.', p: 70}
+  - {who: [university-truong-dai-hoc-bach-khoa-dai-hoc-quoc-gia-tp-hcm, company-heineken-viet-nam], field: Robot, status: Đang triển khai, text: 'Điều chỉnh robot bốn chân của Boston Dynamics để tuần tra an toàn trong nhà máy bia tại Việt Nam.', p: '66, 69'}
+  - {who: [university-hoc-vien-ngan-hang, Bảo hiểm tiền gửi Việt Nam], field: Tài chính, status: Đã hoàn thành, text: Khảo sát nhận thức của người dân về bảo hiểm tiền gửi., p: 67}
+  - {who: [university-truong-dai-hoc-thuy-loi, 'Hải Phòng, Hà Nội, Quảng Ninh'], field: 'Nước, nông nghiệp', status: Đã và đang triển khai, text: 'Số hóa bản đồ ngập ở Hải Phòng, xử lý hồ khẩn cấp ở Hà Nội, lúa phát thải thấp ở Quảng Ninh.', p: '66–67'}
+- group: Trường phát triển, doanh nghiệp thử nghiệm và nhận chuyển giao
+  rows:
+  - {who: [university-truong-dai-hoc-cong-nghe-dhqghn, company-fpt-corporation], field: Kiểm thử phần mềm ô tô, status: Đang thử nghiệm, text: 'Công cụ AkaUT của SQA Lab chuyển giao cho khối FPT Global Automotive & Manufacturing.', p: 70}
+  - {who: [university-truong-dai-hoc-khoa-hoc-tu-nhien-tp-hcm, Doanh nghiệp vật liệu], field: 'Vật liệu, môi trường', status: Sản xuất thử, text: 'Nhóm nghiên cứu làm vật liệu và giải pháp, doanh nghiệp thử nghiệm và sản xuất thử.', p: 70}
+  - {who: [university-truong-dai-hoc-tra-vinh, research-vien-di-truyen-nong-nghiep, company-htx-dua-sap-hoa-tan], field: Nông nghiệp, status: Đã chuyển giao, text: 'Nhân giống dừa sáp bằng nuôi cấy phôi, dự án 10,5 tỷ đồng (2017–2022). Tỷ lệ trái sáp từ 85%, khoảng 5.000 cây giống mỗi năm.', p: 68}
+  - {who: [university-truong-dai-hoc-nguyen-tat-thanh, Startup bao bì sinh học], field: Vật liệu sinh học, status: Đã thương mại hóa, text: 'Doanh nghiệp tách ra từ trường có nhà máy tại Việt Nam, cung cấp nguyên liệu thay nhựa dùng một lần cho khách nước ngoài.', p: 67}
+  - {who: [university-truong-dai-hoc-thuy-loi, Trung tâm Xúc tiến thương mại nông nghiệp, company-portcoast, Viettel Solutions], field: Thương mại hóa, status: Đang triển khai, text: 'Trường đóng gói sản phẩm, đối tác cung cấp kênh bán hàng.', p: 67}
+  - {who: [university-truong-dai-hoc-y-ha-noi, Decotra], field: Dược, status: Đã chuyển giao (2019), text: 'Công thức hai loại nước súc miệng HMU, sau gần 6 năm nghiên cứu.', p: 16}
+  - {who: [research-cvs-dai-hoc-duy-tan, university-truong-dai-hoc-duy-tan, Wellbeing], field: Y tế, status: Đã bán 3/2024, text: 'Máy eCPR huấn luyện hồi sinh tim phổi, bằng sáng chế 36376, đơn hàng đầu 10 máy.', p: 16}
+  - {who: [university-dai-hoc-quoc-gia-thanh-pho-ho-chi-minh, Dệt may Nha Trang], field: Môi trường, status: Theo báo cáo năm 2018, text: 'Viện Môi trường và Tài nguyên chuyển giao hệ thống xử lý nước thải dệt nhuộm 2.950 m³/ngày, trị giá 23,9 tỷ đồng; thêm các hệ thống xử lý nước thải, khí thải 33,9 tỷ đồng tại trạm trung chuyển rác ở TP.HCM.', p: 15}
+  - {who: [university-hoc-vien-nong-nghiep-viet-nam], field: Công nghệ sinh học, status: Lập spin-off, text: 'Sản phẩm dinh dưỡng từ ba loài vi tảo, dự án SAHEP do Ngân hàng Thế giới tài trợ.', p: 16}
+  - {who: [university-truong-dai-hoc-nguyen-tat-thanh, Các địa phương], field: Nông nghiệp, status: Đã triển khai, text: 'Chế phẩm vi sinh xử lý rơm rạ ngay trên đồng và máy ép viên nhiên liệu cho hộ nông dân.', p: 67}
+- group: Doanh nghiệp đầu tư dài hạn vào nghiên cứu
+  rows:
+  - {who: [university-dai-hoc-bach-khoa-ha-noi, company-viettel], field: 5G và 6G, status: Đang vận hành, text: 'Phòng thí nghiệm 5G/6G Viettel–HUST với mạng 5G độc lập do Viettel phát triển.', p: 70}
+  - {who: [university-truong-dai-hoc-bach-khoa-dai-hoc-quoc-gia-tp-hcm, company-vnpt], field: 'AI, bán dẫn', status: 'Từ 2017, gia hạn 2025', text: 'Nghiên cứu công nghệ lõi về AI, vi mạch và chip.', p: 66}
+  - {who: [university-truong-dai-hoc-bach-khoa-dai-hoc-quoc-gia-tp-hcm, company-marvell-viet-nam], field: Bán dẫn, status: Ký 3/2025, text: 'Cam kết dài hạn cho đào tạo và nghiên cứu vi mạch.', p: 66}
+  - {who: [research-vien-ai4life, university-dai-hoc-bach-khoa-ha-noi, company-astrazeneca-viet-nam], field: Y tế, status: Giai đoạn đầu, text: 'Trung tâm Đổi mới sáng tạo Y tế, hỗ trợ 10 dự án của 8 startup.', p: 70}
+  - {who: [university-truong-dai-hoc-phenikaa, international-rizlum], field: 'AI, dữ liệu', status: Đã lập phòng nghiên cứu chung, text: 'Nghiên cứu AI cho doanh nghiệp, kèm hướng dẫn học viên và nghiên cứu sinh.', p: 70}
+  - {who: [company-vindynamics, international-schaeffler], field: Robot hình người, status: Hợp tác R&D, text: 'Phát triển khớp truyền động và hệ thống động cơ.', p: 68}
+  - {who: [company-vinspace, research-trung-tam-vu-tru-viet-nam], field: Vệ tinh, status: Ký 25/9/2026, text: 'Từ thiết kế, chế tạo, thử nghiệm đến vận hành vệ tinh và đào tạo nhân lực.', p: 69}
+- group: Hợp tác nhiều bên
+  rows:
+  - {who: [support-org-saigon-ai-hub, company-vng-corporation, university-dai-hoc-quoc-gia-thanh-pho-ho-chi-minh, international-qualcomm], field: AI, status: Đang vận hành từ 2025, text: 'VNG và ĐHQG-HCM đồng sáng lập, có Google và Qualcomm tham gia. VNG cấp nguồn lực, dữ liệu, chuyên gia; nhóm nghiên cứu giữ quyền với ý tưởng. Cuộc thi One Voice tìm thiết bị dịch không cần mạng đã xong sau 8 tháng.', p: '69, 71'}
+  - {who: [university-truong-dai-hoc-phenikaa, company-phenikaa-x, company-viettel, international-qualcomm], field: '5G, đô thị thông minh', status: Đang triển khai, text: 'Hạ tầng 5G tại trường để phát triển AI và hệ thống tự hành trên nền tảng chung.', p: 71}
+  - {who: [university-hoc-vien-ngan-hang, Vietcombank, Ngân hàng Nhà nước, TDT Asia], field: Fintech, status: Nghiệm thu 2022, text: 'Đề tài cấp Bộ về quan hệ giữa ngân hàng và công ty fintech, đạt mức Xuất sắc.', p: 67}
+  - {who: [university-truong-dai-hoc-thuy-loi, company-fecon], field: Hạ tầng, status: Hợp tác nghiên cứu, text: 'Nối năng lực chuyên môn của trường với nhu cầu hạ tầng thủy lợi.', p: 67}
+  - {who: [university-dai-hoc-kinh-te-thanh-pho-ho-chi-minh-ueh, 'Bộ, ngành, địa phương'], field: 'Kinh tế, chính sách', status: 2020–2025, text: '19 văn bản hợp tác, 105 nhiệm vụ khoa học. Từ 2026 có UEH Connect, UniverCity Innovation Hub và Living Lab.', p: '16, 66'}
+  - {who: [university-truong-dai-hoc-nguyen-tat-thanh, Tây Ninh], field: Khởi nghiệp, status: Biên bản hợp tác, text: 'Học phần khởi nghiệp theo đề bài thực tế về sản phẩm chàm, hơn 100 ý tưởng, có doanh nghiệp đỡ đầu.', p: 67}
+intermediaries:
+- {kind: 'Văn phòng chuyển giao công nghệ (TTO)', role: 'Quản lý danh mục công nghệ, tìm đối tác, điều phối bảo hộ và đàm phán', track: 'Hợp đồng được thực hiện, công nghệ được khai thác'}
+- {kind: 'Vườn ươm, chương trình tăng tốc', role: 'Giúp nhóm phát triển sản phẩm, thị trường, năng lực kinh doanh', track: 'Dự án có khách hàng, thử nghiệm hoặc nguồn lực đi tiếp'}
+- {kind: 'Sàn giao dịch, đơn vị môi giới', role: 'Cung cấp thông tin, sàng lọc nhu cầu, nối cung với cầu', track: 'Kết nối đi đến đánh giá, thử nghiệm, giao dịch'}
+- {kind: 'Đơn vị thử nghiệm, dịch vụ chuyên môn', role: 'Kiểm chứng kỹ thuật, pháp lý, thẩm định giá', track: Bằng chứng và hồ sơ đủ cho giao dịch}
+- {kind: Venture studio, role: 'Cùng xây dự án kinh doanh, bổ sung đội ngũ', track: Dự án có phương án kinh doanh và đội ngũ}
+- {kind: Hạ tầng dùng chung, role: 'Cung cấp thiết bị, không gian, dịch vụ R&D cho nhiều bên', track: 'Mức sử dụng, kết quả thử nghiệm và ứng dụng'}
+- {kind: 'Quỹ, chương trình tài trợ', role: 'Cấp nguồn lực cho kiểm chứng, hoàn thiện, triển khai', track: 'Rủi ro giảm, dự án đạt mốc tiếp theo'}
+intermediaries_p: 34
+models:
+- {id: support-org-bk-holdings, text: 'Lập năm 2008, doanh nghiệp đầu tiên trong một trường đại học ở Việt Nam. Hệ sinh thái Bách khoa Hà Nội tạo khoảng 12 spin-off và 120 startup (2013–2023), huy động tiếp khoảng 100 triệu USD. Lab2Market ươm tạo 17 nhóm từ hơn 10 trường.', p: '16, 34'}
+- {id: fund-bk-fund, text: 'Quỹ từ mạng lưới cựu sinh viên Bách khoa, quy mô dự kiến ban đầu 50 tỷ đồng. Trường góp bằng quyền dùng thương hiệu, giữ 15%. Đến 2026 đã đầu tư 7 công ty.', p: 14}
+- {id: support-org-el-truong-dai-hoc-vinuni, text: 'Ba chương trình VentureX, Deeptech Launchpad, Global Entreprep, vốn mồi tới 2.000 USD mỗi đội, hơn 200 cố vấn. MindPal, Awake Drive, Dynapath đã huy động được vốn.', p: 35}
+- {id: space-vnu-tip, text: '22,9 ha tại Hòa Lạc, tập hợp viện nghiên cứu và trung tâm hỗ trợ của ĐHQG Hà Nội, ưu tiên bán dẫn, AI, công nghệ sinh học, môi trường, vật liệu.', p: 35}
+- {id: support-org-shtp-innovation-center, text: 'Lập tháng 10/2026 từ Vườn ươm Doanh nghiệp Công nghệ cao, nơi đã ươm tạo 117 dự án, 56 dự án thương mại hóa thành công, trong đó có ACIS, Gremsy, VeXeRe.', p: 35}
+- {id: fund-quy-doi-moi-cong-nghe-quoc-gia-natif, text: 'Năm 2026 được cấp hơn 400 tỷ đồng cho nhiệm vụ đổi mới sáng tạo, một số nguồn ghi riêng phần hỗ trợ doanh nghiệp hơn 300 tỷ. Hỗ trợ 50% lãi suất vay, tối đa 6%/năm; tài trợ 15 nhiệm vụ ứng dụng AI, tối đa 3 tỷ đồng mỗi nhiệm vụ.', p: 35}
+- {id: support-org-hatex, text: 'Tư vấn, môi giới chuyển giao công nghệ và thiết bị, trang chủ hiển thị hơn 22.000 sản phẩm chào bán.', p: 36}
+- {id: support-org-hanotex, text: 'Ra mắt ngày 3/2/2026, mục tiêu niêm yết ít nhất 30.000 sản phẩm công nghệ đến năm 2030.', p: 37}
+- {id: support-org-san-giao-dich-khcn-quoc-gia, text: 'Ra mắt ngày 30/6/2025, được định hướng làm đầu mối cho các sàn địa phương.', p: '11, 37'}
+- {id: fund-quy-doi-moi-sang-tao-phenikaa, text: 'Vốn ban đầu 1.000 tỷ đồng từ lợi nhuận sau thuế và tài trợ không hoàn lại của Tập đoàn Phenikaa.', p: 14}
+lessons:
+- {place: Trung Quốc, text: 'Mở quyền tự chủ (2015), miễn trách nhiệm định giá nếu làm đúng quy trình (2016), rồi bỏ thủ tục phê duyệt tài sản công (2019). Giao dịch chỉ nhanh lên sau bước thứ ba. ĐH Giao thông Thượng Hải ghi rõ 12 tình huống được miễn và 22 mục loại trừ.', p: '39–42'}
+- {place: Trung Quốc, text: 'ĐH Giao thông Tây Nam cho trường và nhà sáng chế cùng đứng tên từ khâu nộp đơn, theo tỷ lệ 30:70. Sau hơn một năm có hơn 168 sáng chế được xác lập đồng sở hữu, 16 doanh nghiệp mới. ĐH Bắc Kinh giao phần vốn cho một công ty quản lý tài sản riêng.', p: 42}
+- {place: Anh, text: 'Đánh giá nghiên cứu REF 2021 dành 25% điểm cho tác động ngoài học thuật. Chương trình KTP trả tới 67% chi phí dự án cho doanh nghiệp nhỏ và vừa, 50% cho doanh nghiệp lớn.', p: '43–45'}
+- {place: Hoa Kỳ, text: 'Stanford công khai công thức chia thu nhập, tác giả sáng chế nhận 33,34%, và không cho giảng viên tự đàm phán chuyển giao với công ty của mình. MIT Deshpande cấp vốn theo hai nấc 50.000 và 150.000 USD. SBIR, STTR chia vốn công thành ba giai đoạn. P&G lấy hơn một nửa sản phẩm mới có yếu tố từ bên ngoài.', p: '43–47, 56'}
+- {place: Úc, text: 'Drought Venture Studio bắt đầu từ bài toán hạn hán, thuê đơn vị chuyên nghiệp vận hành bằng 10 triệu AUD. Sau hai năm huy động hơn 22 triệu AUD, đưa 15 sản phẩm ra thị trường.', p: 46}
+- {place: Thụy Sĩ, text: 'Công viên đổi mới sáng tạo Biel/Bienne tập trung vào thế mạnh công nghiệp địa phương, cho doanh nghiệp nhỏ dùng chung nhà máy mẫu và phòng sạch. Swiss Post giao ngân sách đổi mới cho từng đơn vị kinh doanh.', p: '45, 47'}
+- {place: Singapore, text: 'Chương trình EIS cho khấu trừ tới 400% trên 400.000 SGD chi phí R&D đầu tiên và đổi một phần ra tiền mặt, tối đa 20.000 SGD mỗi năm, kể cả khi doanh nghiệp chưa có lãi.', p: 48}
+directions:
+- {title: Làm rõ quyền và bảo vệ người ra quyết định, text: 'Trường ban hành phân cấp, sổ tay theo tình huống, mẫu hợp đồng. Xem xét trách nhiệm dựa trên thông tin có tại thời điểm quyết định.', p: '52–55'}
+- {title: 'Trả thời gian và quyền lợi cho nhà nghiên cứu', text: 'Đưa việc thương mại hóa vào kế hoạch làm việc, thống nhất quyền sở hữu, khai thác, hưởng thu nhập từ đầu.', p: '55–57'}
+- {title: Chuyên nghiệp hóa khâu trung gian, text: 'Mỗi dự án ưu tiên có người phụ trách chính. Thí điểm nối dữ liệu các sàn với sàn quốc gia.', p: '57–59'}
+- {title: Bắt đầu từ nhu cầu đã xác nhận, text: 'Bốn bước: xác nhận bài toán, kiểm chứng kỹ thuật, thử nghiệm tích hợp, tiếp nhận hoặc mở rộng. Mỗi bước có người quyết định.', p: '59–61'}
+- {title: Dùng vốn công cho khâu kiểm chứng, text: 'Tài trợ nhỏ, không hoàn lại, tạm ứng theo mốc; tỷ trọng vốn công giảm dần khi doanh nghiệp vào.', p: '62–64'}
+recommendations:
+- {level: Cao, issue: 'Người quyết định giá, góp vốn chưa được bảo vệ', do: 'Sửa NĐ 267/2025 để bảo vệ người quyết định khi giá qua thẩm định độc lập, niêm yết, đấu giá hoặc thỏa thuận công khai và không vụ lợi', lead: Bộ KH&CN, months: 12}
+- {level: Cao, issue: Nghị định kỷ luật chưa nêu viên chức, do: Bảo đảm nghị định về kỷ luật bao gồm viên chức đơn vị sự nghiệp công lập, lead: Bộ Nội vụ, months: 6}
+- {level: Cao, issue: 'Khoảng trống khi thanh tra, kiểm toán', do: 'Hướng dẫn đánh giá việc tuân thủ tại thời điểm quyết định, không chỉ dựa vào biến động giá trị về sau', lead: 'Thanh tra Chính phủ, Kiểm toán nhà nước, Bộ KH&CN', months: 12}
+- {level: Cao, issue: Hai luật vênh nhau về định giá góp vốn, do: 'Hướng dẫn quan hệ giữa quyền tự quyết giá (Luật 93/2025) và yêu cầu thẩm định giá (Luật Chuyển giao công nghệ)', lead: 'Bộ KH&CN, Bộ Tài chính', months: 6}
+- {level: Cao, issue: Giảng viên thiếu công cụ về thời gian, do: 'Đưa ba cách làm vào thông tư về chế độ làm việc: hợp đồng với doanh nghiệp, cử sang doanh nghiệp, nghỉ không lương', lead: Bộ GD&ĐT, months: 12}
+- {level: Trung bình, issue: Vốn kiểm chứng đòi đối ứng tiền mặt, do: 'Thiết kế tài trợ kiểm chứng với mức đối ứng theo từng đối tượng, tạm ứng theo mốc', lead: 'Bộ KH&CN, Bộ Tài chính, NATIF', months: 12}
+- {level: Trung bình, issue: Khấu trừ 200% chưa rõ với hợp đồng cùng trường, do: 'Hướng dẫn liên tịch xác nhận hợp đồng nghiên cứu với trường là chi phí R&D được trừ, kèm mẫu hồ sơ', lead: 'Bộ Tài chính, Bộ KH&CN', months: 6}
+recommendations_p: 51
+policies: [policy-nq-57-nq-tw, policy-luat-93-2025-qh15, policy-nd-267-2025-nd-cp, policy-nd-268-2025-nd-cp, policy-nd-264-2025-nd-cp, policy-luat-115-2025-qh15, policy-luat-131-2025-qh15, policy-nd-101-2026-nd-cp, policy-nd-77-2026-nd-cp, policy-nd-125-2026-nd-cp, policy-nd-320-2025-nd-cp, policy-luat-129-2025-qh15, policy-nq-37-2026-qh16, policy-qd-1916-qd-ttg, policy-nd-229-2026-nd-cp]
+about:
+- 'Nhóm thực hiện: Trung tâm Khởi nghiệp (E-Lab) Trường Đại học VinUni, Chương trình Khởi nghiệp Thụy Sĩ (Swiss EP) và BK Holdings, cùng tác giả từ Trường ĐH Kinh tế, ĐHQG Hà Nội và Clime Capital.'
+- 'Cách làm: tổng hợp dữ liệu có sẵn, kết hợp khảo sát và phỏng vấn sâu trường đại học, doanh nghiệp trong năm 2026.'
+- 'Giới hạn: mẫu không đại diện cho cả nước, báo cáo không nêu cỡ mẫu. Các trường hợp được chọn vì tiêu biểu nên không cho biết tỷ lệ thành công chung.'
+- 'E-Lab và BK Holdings vừa là đơn vị của một số tác giả, vừa là mô hình được báo cáo giới thiệu. Báo cáo có nêu rõ điều này.'
+- 'Tình trạng từng hợp tác ghi theo báo cáo, bản đồ chưa đối chiếu riêng với các bên.'

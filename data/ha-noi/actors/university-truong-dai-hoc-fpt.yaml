@@ -1,0 +1,16 @@
+id: university-truong-dai-hoc-fpt
+name:
+  vi: Trường Đại học FPT
+  en: FPT University
+type: university
+sectors:
+- ai
+- edu
+description:
+  vi: Trường đại học tư thuộc Tập đoàn FPT, mạnh về kỹ thuật phần mềm, logistics, truyền thông đa phương tiện, quản trị kinh doanh. Có hơn 500 doanh nghiệp đối tác, sinh viên học trong môi trường doanh nghiệp.
+  en: Private university under FPT Corporation, strong in software engineering, logistics, multimedia and business. Has over 500 partner companies and on-the-job training.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 18

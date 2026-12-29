@@ -174,7 +174,7 @@ def page(title, body, active="", desc="", scripts=(), head=""):
 </div></div></header>
 <main id="main">{body}</main>
 <footer class="foot"><div class="wrap"><p data-i18n="foot_data">Dữ liệu mở theo CC BY 4.0, mã nguồn theo MIT.</p>
-<nav class="foot-nav" aria-label="Chân trang"><a href="{SITE_ROOT}gioi-thieu/" data-vi="Giới thiệu" data-en="About">Giới thiệu</a><a href="{SITE_ROOT}gioi-thieu/phuong-phap/" data-vi="Phương pháp" data-en="Methodology">Phương pháp</a><a href="{SITE_ROOT}gioi-thieu/dong-gop/" data-vi="Đóng góp" data-en="Contribute">Đóng góp</a><a href="{SITE_ROOT}du-lieu/" data-vi="Dữ liệu" data-en="Data">Dữ liệu</a>{('<a href="' + SITE_ROOT + 'ban-do-he-sinh-thai/" data-vi="Bản đồ hệ sinh thái" data-en="Ecosystem maps">Bản đồ hệ sinh thái</a>') if ENABLE_ECOSYSTEM_MAPS else ""}<a href="{SITE_ROOT}von-dau-tu/" data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</a><a href="{SITE_ROOT}gioi-thieu/quyen-rieng-tu/" data-vi="Quyền riêng tư và dữ liệu cá nhân" data-en="Privacy and personal data">Quyền riêng tư và dữ liệu cá nhân</a><a href="{SITE_ROOT}gioi-thieu/dieu-khoan/" data-vi="Điều khoản sử dụng" data-en="Terms of use">Điều khoản sử dụng</a><a href="https://github.com/{REPO}" data-i18n="foot_src">Mã nguồn và dữ liệu trên GitHub</a></nav>
+<nav class="foot-nav" aria-label="Chân trang"><a href="{SITE_ROOT}gioi-thieu/" data-vi="Giới thiệu" data-en="About">Giới thiệu</a><a href="{SITE_ROOT}gioi-thieu/phuong-phap/" data-vi="Phương pháp" data-en="Methodology">Phương pháp</a><a href="{SITE_ROOT}gioi-thieu/dong-gop/" data-vi="Đóng góp" data-en="Contribute">Đóng góp</a><a href="{SITE_ROOT}du-lieu/" data-vi="Dữ liệu" data-en="Data">Dữ liệu</a>{('<a href="' + SITE_ROOT + 'ban-do-he-sinh-thai/" data-vi="Bản đồ hệ sinh thái" data-en="Ecosystem maps">Bản đồ hệ sinh thái</a>') if ENABLE_ECOSYSTEM_MAPS else ""}<a href="{SITE_ROOT}von-dau-tu/" data-vi="Đầu tư mạo hiểm 2026" data-en="Venture capital 2026">Đầu tư mạo hiểm 2026</a><a href="{SITE_ROOT}doi-moi-sang-tao-mo/" data-vi="Đổi mới sáng tạo mở 2026" data-en="Open innovation 2026">Đổi mới sáng tạo mở 2026</a><a href="{SITE_ROOT}gioi-thieu/quyen-rieng-tu/" data-vi="Quyền riêng tư và dữ liệu cá nhân" data-en="Privacy and personal data">Quyền riêng tư và dữ liệu cá nhân</a><a href="{SITE_ROOT}gioi-thieu/dieu-khoan/" data-vi="Điều khoản sử dụng" data-en="Terms of use">Điều khoản sử dụng</a><a href="https://github.com/{REPO}" data-i18n="foot_src">Mã nguồn và dữ liệu trên GitHub</a></nav>
 <p class="foot-legal small"><span data-vi="Dữ liệu cá nhân trên trang được xử lý theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân. Bạn có quyền xem, sửa, yêu cầu ẩn hoặc xoá thông tin về mình. Trang không dùng cookie theo dõi hay công cụ phân tích." data-en="Personal data on this site is processed under Vietnamese personal data protection law. You may view, correct, hide or delete information about yourself. No tracking cookies or analytics.">Dữ liệu cá nhân trên trang được xử lý theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân. Bạn có quyền xem, sửa, yêu cầu ẩn hoặc xoá thông tin về mình. Trang không dùng cookie theo dõi hay công cụ phân tích.</span> <a href="https://github.com/{REPO}/issues/new?template=them-hoac-sua-ho-so.yml" data-vi="Gửi yêu cầu" data-en="Send a request">Gửi yêu cầu</a></p></div></footer>
 </body>
 </html>
@@ -245,7 +245,7 @@ def write(rel, content, lastmod=None):
             segs = [s for s in url_path.strip("/").split("/") if s]
             if segs:
                 SEC = {"danh-ba": "Danh bạ", "thanh-pho": "Địa phương", "linh-vuc": "Lĩnh vực", "co-hoi": "Cơ hội", "su-kien": "Sự kiện", "chinh-sach": "Chính sách",
-                       "du-lieu": "Dữ liệu", "gioi-thieu": "Giới thiệu", "startup": "Startup", "to-chuc": "Tổ chức", "chuyen-gia": "Chuyên gia", "ban-do-ai": "Bản đồ thị trường AI", "von-dau-tu": "Đầu tư mạo hiểm 2026"}
+                       "du-lieu": "Dữ liệu", "gioi-thieu": "Giới thiệu", "startup": "Startup", "to-chuc": "Tổ chức", "chuyen-gia": "Chuyên gia", "ban-do-ai": "Bản đồ thị trường AI", "von-dau-tu": "Đầu tư mạo hiểm 2026", "doi-moi-sang-tao-mo": "Đổi mới sáng tạo mở 2026"}
                 items = [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": f"{SITE_URL}/"}]
                 if len(segs) >= 1:
                     items.append({"@type": "ListItem", "position": 2, "name": SEC.get(segs[0], segs[0]), "item": f"{SITE_URL}/{segs[0]}/"})
@@ -558,6 +558,24 @@ for _f in sorted(glob.glob(os.path.join(ROOT, "data", "*", "events.yaml"))):
             _role[_x] = "org" if _x in (_ev.get("organizer_ids") or []) else ("win" if _x in (_ev.get("winner_ids") or []) else ("join" if _x in (_ev.get("participant_ids") or []) else ("partner" if _x in (_ev.get("partner_ids") or []) else "spk")))
         for _x in _ids:
             events_by_org[_x].append((_ev, _role[_x]))
+# Báo cáo VOIR 2026: đọc sớm để ghép vào hồ sơ; trang tổng hợp dựng ở cuối tệp
+_voirp = os.path.join(ROOT, "data", "benchmarks", "voir-2026.yaml")
+VOIR = yaml.safe_load(open(_voirp, encoding="utf-8")) if os.path.exists(_voirp) else None
+voir_by = __import__("collections").defaultdict(list)
+def voir_names(who, skip=None):
+    return ", ".join(f'<a href="{SITE_ROOT}{apath(w)}">{e(by_id[w]["name"]["vi"])}</a>' if w in by_id else e(w) for w in who if w != skip)
+if VOIR:
+    for _g in VOIR["universities"]:
+        for _r in _g["rows"]:
+            voir_by[_r["id"]].append(f'<b>Điểm nổi bật:</b> {e(_r["mark"])} <span class="muted small">(tr. 18)</span>')
+    for _r in VOIR["models"]:
+        voir_by[_r["id"]].append(f'{e(_r["text"])} <span class="muted small">(tr. {e(_r["p"])})</span>')
+    for _g in VOIR["deals"]:
+        for _r in _g["rows"]:
+            for _w in _r["who"]:
+                if _w in by_id:
+                    _o = voir_names(_r["who"], _w)
+                    voir_by[_w].append(f'<b>{e(_r["field"])}</b>{f", với {_o}" if _o else ""}: {e(_r["text"])} <span class="muted small">{e(_r["status"])} (tr. {e(_r["p"])})</span>')
 issue_base = f"https://github.com/{REPO}/issues/new?"
 for a in actors:
     aid, name = a["id"], a["name"]["vi"]
@@ -853,6 +871,9 @@ for a in actors:
                        f'<meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
                        f'<meta property="og:image:alt" content="{e(name)}">')
     a_last = GIT_DATES.get(a["_file"], TODAY)
+    voir_html = (f'<div class="section"><h2 data-vi="Trong Báo cáo VOIR 2026" data-en="In the VOIR 2026 report">Trong Báo cáo VOIR 2026</h2><ul class="list-plain">'
+                 + "".join(f"<li>{x}</li>" for x in voir_by[aid])
+                 + f'</ul><p class="small muted" style="margin-top:8px">Tóm tắt từ <a href="{SITE_ROOT}doi-moi-sang-tao-mo/">{e(VOIR["title"])}</a>, bản đồ chưa đối chiếu riêng.</p></div>') if voir_by.get(aid) else ""
     body = f"""
 <div class="wrap crumbs"><a href="{SITE_ROOT}danh-ba/" data-i18n="nav_dir">Danh bạ</a> / <a href="{dir_link(type=a['type'])}" data-i18n="t_{a['type']}">{a['type']}</a></div>
 <div class="wrap actor">
@@ -861,7 +882,7 @@ for a in actors:
 {f'<p class="muted" style="margin-top:6px">{e(a["name"]["en"])}</p>' if a["name"].get("en") else ""}
 {desc_html}{mail_button(aid) if a["type"] == "expert" else ""}{src_html}
 <dl class="facts">{facts_html}</dl>
-{mg_html}{lead_html}{rs_html}{ev_html}{opp_html}{hist_html}{cs_html}{fr_html}{pf_html}{pf_html_p}{rel_html}{sim_html}{men_html}
+{mg_html}{lead_html}{rs_html}{ev_html}{opp_html}{hist_html}{cs_html}{fr_html}{voir_html}{pf_html}{pf_html_p}{rel_html}{sim_html}{men_html}
 </article>
 <aside class="side">
 <div class="box"><h2 data-vi="Độ tin cậy" data-en="Reliability">Độ tin cậy</h2>
@@ -1207,6 +1228,7 @@ if BENCH:
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(co.get("insights"))}
 {('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + 'ban-do-he-sinh-thai/"><b>Bản đồ hệ sinh thái 2026</b><span>Việt Nam, TP.HCM, Hà Nội, Đà Nẵng: startup ở trung tâm, hỗ trợ, vốn, nhân tài, sự kiện, chính quyền</span></a>') if ENABLE_ECOSYSTEM_MAPS else ""}
 <a class="mm-promo" style="margin-top:18px" href="{SITE_ROOT}von-dau-tu/"><b>Đầu tư mạo hiểm 2026</b><span>Tổng hợp VinVentures, VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu, nhận định, con đường hình thành unicorn</span></a>
+<a class="mm-promo" href="{SITE_ROOT}doi-moi-sang-tao-mo/"><b>Đổi mới sáng tạo mở 2026</b><span>Trường đại học, doanh nghiệp và tổ chức trung gian: số liệu, điểm nghẽn, thương vụ, khuyến nghị theo Báo cáo VOIR 2026</span></a>
 {('<h3 style="margin-top:28px" data-vi="Bảy trụ cột GII 2026 (hạng trên 139)" data-en="GII 2026 pillars (rank of 139)">Bảy trụ cột GII 2026 (hạng trên 139)</h3>' + dist_rows_rank(co["gii_2026"]["pillars"])) if co.get("gii_2026") else ""}</section>
 <section id="thanh-pho" class="sec"><h2 data-vi="Các thành phố khởi nghiệp hàng đầu" data-en="Top startup cities">Các thành phố khởi nghiệp hàng đầu</h2>{city_table()}</section>
 {pii_section()}
@@ -2574,6 +2596,73 @@ if os.path.exists(_vcp):
           desc="Tổng hợp báo cáo đầu tư mạo hiểm Việt Nam và Đông Nam Á 2026 (VinVentures, VPCA, TVS, DealStreetAsia, Endeavor, Bộ KH&CN): số liệu, nhận định, hệ sinh thái quốc gia 2026 và con đường hình thành unicorn."))
 
 
+# ================= ĐỔI MỚI SÁNG TẠO MỞ 2026 (VOIR) =================
+if VOIR:
+    V = VOIR
+    _pg = lambda x: f'<span class="vc-src">tr. {e(x["p"])}</span>'
+    def svg_rank(c):
+        """Đường thứ hạng: hạng nhỏ nằm trên cao."""
+        W, H, pl, pr, pt, pb = 760, 260, 24, 24, 34, 50
+        L, vs = c["labels"], c["values"]; lo, hi = min(vs), max(vs)
+        pts = [(pl + (W - pl - pr) * i / (len(vs) - 1), pt + (H - pt - pb) * (v - lo) / (hi - lo)) for i, v in enumerate(vs)]
+        g = f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="var(--sea)" stroke-width="2.4"/>'
+        for (x, y), v, lab in zip(pts, vs, L):
+            g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="var(--sea)"/><text x="{x:.1f}" y="{y + (18 if v == hi else -10):.1f}" class="ax vb" text-anchor="middle">{v}</text><text x="{x:.1f}" y="{H - 8}" class="ax" text-anchor="middle">{e(lab)}</text>'
+        return f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(c["title"])}">{g}</svg>'
+    _draw = {"rank": svg_rank, "hbar": svg_hbar, "pair": svg_pair}
+    v_charts = '<div class="vc-charts">' + "".join(
+        f'<figure class="vc-fig{" half" if c.get("half") else ""}" id="bd-{c["id"]}"><figcaption>{e(c["title"])}</figcaption>{_draw[c["type"]](c)}'
+        + (f'<p class="small muted">{e(c["note"])}</p>' if c.get("note") else "") + f'<p class="vc-src">Nguồn: {e(c["source"])}, dẫn theo VOIR tr. {e(c["p"])}</p></figure>' for c in V["charts"]) + "</div>"
+    v_num = "".join(f'<h3 style="margin-top:26px">{e(g["group"])}</h3><div class="kpis vc-kpis">' + "".join(
+        f'<div class="kpi"><p class="kv">{e(x["value"])}</p><p class="kl">{e(x["label"])}</p><p class="kn small muted">{e(x.get("note", ""))}</p>{_pg(x)}</div>' for x in g["items"]) + "</div>" for g in V["numbers"])
+    v_neck = "".join(f'<h3 style="margin-top:26px">{e(g["side"])} <span class="muted small">(tr. {e(g["p"])})</span></h3><ul class="vc-ins">'
+                     + "".join(f'<li><b>{e(x["title"])}.</b> {e(x["text"])}</li>' for x in g["items"]) + "</ul>" for g in V["bottlenecks"])
+    def v_table(heads, rows):
+        return ('<div class="tbl-wrap"><table class="tbl vc-pipe vc-deals"><thead><tr>' + "".join(f"<th>{e(h)}</th>" for h in heads) + "</tr></thead><tbody>"
+                + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table></div>")
+    v_uni = "".join(f'<h3 style="margin-top:26px">{e(g["area"])}</h3>' + v_table(["Trường", "Lĩnh vực mạnh", "Điểm nổi bật"],
+                    [(f"<b>{voir_names([r['id']])}</b>", e(r["fields"]), e(r["mark"])) for r in g["rows"]]) for g in V["universities"])
+    n_uni = sum(len(g["rows"]) for g in V["universities"])
+    n_deal = sum(len(g["rows"]) for g in V["deals"])
+    v_deal = "".join(f'<h3 style="margin-top:26px">{e(g["group"])}</h3>' + v_table(["Các bên", "Lĩnh vực", "Nội dung", "Tình trạng", "Trang"],
+                     [(voir_names(r["who"]), e(r["field"]), e(r["text"]), e(r["status"]), e(r["p"])) for r in g["rows"]]) for g in V["deals"])
+    v_kinds = v_table(["Loại hình", "Vai trò chính", "Kết quả cần theo dõi"], [(f'<b>{e(x["kind"])}</b>', e(x["role"]), e(x["track"])) for x in V["intermediaries"]])
+    v_models = '<ul class="vc-ins">' + "".join(f'<li><b>{voir_names([x["id"]])}.</b> {e(x["text"])} {_pg(x)}</li>' for x in V["models"]) + "</ul>"
+    v_less = '<ul class="vc-ins">' + "".join(f'<li><b>{e(x["place"])}.</b> {e(x["text"])} {_pg(x)}</li>' for x in V["lessons"]) + "</ul>"
+    v_dirs = '<ol class="vc-ins">' + "".join(f'<li><b>{e(x["title"])}.</b> {e(x["text"])} {_pg(x)}</li>' for x in V["directions"]) + "</ol>"
+    v_recs = v_table(["Mức ưu tiên", "Điểm nghẽn", "Đề xuất", "Cơ quan chủ trì (đề xuất)", "Thời hạn"],
+                     [(e(x["level"]), e(x["issue"]), e(x["do"]), e(x["lead"]), f'{x["months"]} tháng') for x in V["recommendations"]])
+    _pol = {x["id"]: x for x in policies}
+    v_pol = '<ul class="list-plain">' + "".join(
+        f'<li><a href="{SITE_ROOT}chinh-sach/{i.removeprefix("policy-")}/">{e(_pol[i]["document"])}</a> <span class="muted small">{e(_pol[i].get("summary") or "")}</span></li>' for i in V["policies"] if i in _pol) + "</ul>"
+    v_body = f"""
+<div class="wrap page-head"><h1 data-vi="Đổi mới sáng tạo mở 2026" data-en="Open innovation 2026">Đổi mới sáng tạo mở 2026</h1>
+<p class="lead" data-vi="{e(V["summary"].strip())}" data-en="A summary of the Vietnam Open Innovation Report 2026: how universities, companies and intermediaries work together, what holds them back, and what the authors recommend. Content in Vietnamese.">{e(V["summary"].strip())}</p>
+<p class="small muted">Theo {e(V["title"])} ({e(V["short"])}), {e(V["edition"])}, của {voir_names(V["publishers"])}. Số trang ghi cạnh từng mục.</p></div>
+<div class="wrap" style="padding-bottom:72px">
+<nav class="onpage small"><a href="#so-lieu">Số liệu</a><a href="#bieu-do">Biểu đồ</a><a href="#diem-nghen">Điểm nghẽn</a><a href="#truong">Trường đại học</a><a href="#thuong-vu">Thương vụ</a><a href="#trung-gian">Trung gian</a><a href="#bai-hoc">Bài học quốc tế</a><a href="#khuyen-nghi">Khuyến nghị</a><a href="#van-ban">Văn bản</a><a href="#ve-bao-cao">Về báo cáo</a></nav>
+<section id="so-lieu" class="sec"><h2 data-vi="Số liệu chính" data-en="Key figures">Số liệu chính</h2>{v_num}</section>
+<section id="bieu-do" class="sec"><h2 data-vi="Biểu đồ" data-en="Charts">Biểu đồ</h2>{v_charts}</section>
+<section id="diem-nghen" class="sec"><h2 data-vi="Điểm nghẽn" data-en="Bottlenecks">Điểm nghẽn</h2>{v_neck}</section>
+<section id="truong" class="sec"><h2 data-vi="{n_uni} trường đại học" data-en="{n_uni} universities">{n_uni} trường đại học</h2>
+<p class="small muted">Báo cáo tổng hợp từ website và báo cáo của các trường (2024–2026), tr. 17–18. Đây không phải bảng xếp hạng; các con số khác năm và khác cách tính nên không so sánh trực tiếp được.</p>{v_uni}</section>
+<section id="thuong-vu" class="sec"><h2 data-vi="{n_deal} trường hợp hợp tác" data-en="{n_deal} collaboration cases">{n_deal} trường hợp hợp tác</h2>
+<p class="small muted">Bốn nhóm dựa theo cách chia của báo cáo; bản đồ tự xếp nhóm cho những trường hợp báo cáo chưa xếp.</p>{v_deal}</section>
+<section id="trung-gian" class="sec"><h2 data-vi="Tổ chức trung gian" data-en="Intermediaries">Tổ chức trung gian</h2>
+<h3>Bảy loại hình <span class="muted small">(tr. {e(V["intermediaries_p"])})</span></h3>{v_kinds}<h3 style="margin-top:26px">Mô hình ở Việt Nam</h3>{v_models}</section>
+<section id="bai-hoc" class="sec"><h2 data-vi="Bài học quốc tế" data-en="International lessons">Bài học quốc tế</h2>{v_less}</section>
+<section id="khuyen-nghi" class="sec"><h2 data-vi="Khuyến nghị" data-en="Recommendations">Khuyến nghị</h2>{v_dirs}
+<h3 style="margin-top:26px">Bảy việc ưu tiên <span class="muted small">(tr. {e(V["recommendations_p"])})</span></h3>{v_recs}
+<p class="small muted">Cơ quan chủ trì và thời hạn là đề xuất của báo cáo, không phải quy định hiện hành.</p></section>
+<section id="van-ban" class="sec"><h2 data-vi="Văn bản được dẫn" data-en="Legal documents cited">Văn bản được dẫn</h2>{v_pol}</section>
+<section id="ve-bao-cao" class="sec"><h2 data-vi="Về báo cáo" data-en="About the report">Về báo cáo</h2><ul class="vc-ins">{"".join(f"<li>{e(x)}</li>" for x in V["about"])}</ul>
+<p class="small muted">Báo cáo thuộc bản quyền của nhóm thực hiện; trang này chỉ trích số liệu và tóm tắt bằng lời của bản đồ.</p></section>
+</div>"""
+    write("doi-moi-sang-tao-mo/index.html", page("Đổi mới sáng tạo mở 2026", v_body, "cities",
+          desc="Tóm tắt Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR): số liệu, điểm nghẽn, 24 trường đại học, thương vụ hợp tác trường và doanh nghiệp, tổ chức trung gian, khuyến nghị."),
+          lastmod=GIT_DATES.get("data/benchmarks/voir-2026.yaml", TODAY))
+
+
 # ================= BẢN ĐỒ HỆ SINH THÁI DẠNG VÒNG =================
 import math as _m
 WHEEL_SECTORS = [
@@ -2923,6 +3012,7 @@ Người khởi xướng, điều phối: Nguyễn Văn Chương (Chuong Nguyen)
 - [Chính sách]({SITE_URL}/chinh-sach/): văn bản chính sách và kết quả thực hiện
 - [Bản đồ thị trường AI Việt Nam]({SITE_URL}/ban-do-ai/)
 - [Đầu tư mạo hiểm 2026]({SITE_URL}/von-dau-tu/): số liệu và nhận định từ VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE
+- [Đổi mới sáng tạo mở 2026]({SITE_URL}/doi-moi-sang-tao-mo/): hợp tác trường đại học và doanh nghiệp theo Báo cáo VOIR 2026
 - [Phương pháp]({SITE_URL}/gioi-thieu/phuong-phap/), [Quyền riêng tư]({SITE_URL}/gioi-thieu/quyen-rieng-tu/)
 
 ## Dữ liệu tải về
@@ -2956,6 +3046,7 @@ _desc_pages = [
  ("Cơ hội", "co-hoi/", "Kêu gọi hồ sơ, cuộc thi khởi nghiệp, demo day, chương trình tăng tốc, kết nối đầu tư; hạn nộp và đơn vị tham gia."),
  ("Chính sách", "chinh-sach/", "Văn bản chính sách hỗ trợ khởi nghiệp, đổi mới sáng tạo theo địa phương và năm, kèm kết quả thực hiện khi có số liệu."),
  ("Đầu tư mạo hiểm 2026", "von-dau-tu/", "Tổng hợp báo cáo VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu vốn VC, PE, M&A Việt Nam và Đông Nam Á, 19 biểu đồ, 8 nhận định, con đường hình thành unicorn."),
+ ("Đổi mới sáng tạo mở 2026", "doi-moi-sang-tao-mo/", "Tóm tắt Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (E-Lab VinUni, Swiss EP, BK Holdings): số liệu, điểm nghẽn, 24 trường đại học, các thương vụ hợp tác, mô hình trung gian, bài học quốc tế, khuyến nghị; có số trang."),
  ("Dữ liệu", "du-lieu/", "Tải dữ liệu mở CSV, JSON, GeoJSON theo giấy phép CC BY 4.0, cùng số liệu chất lượng dữ liệu."),
  ("Phương pháp", "gioi-thieu/phuong-phap/", "Nguồn dữ liệu, quy trình đối chiếu, bốn mức xác minh, quy tắc về dữ liệu cá nhân và cách ghi nguồn."),
 ]

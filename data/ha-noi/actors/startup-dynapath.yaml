@@ -1,0 +1,12 @@
+id: startup-dynapath
+name:
+  vi: Dynapath
+type: startup
+description:
+  vi: Startup được ươm tạo tại Trường Đại học VinUni, đã huy động được vốn đầu tư.
+  en: Startup incubated at VinUniversity that has raised investment.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 35

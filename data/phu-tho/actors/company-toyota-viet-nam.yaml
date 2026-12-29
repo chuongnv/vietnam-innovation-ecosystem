@@ -1,0 +1,17 @@
+id: company-toyota-viet-nam
+name:
+  vi: Toyota Việt Nam
+  en: Toyota Vietnam
+type: company
+categories:
+- Doanh nghiệp tham gia đổi mới sáng tạo mở
+sectors:
+- mobility
+description:
+  vi: Doanh nghiệp ô tô. Cùng Đại học Bách khoa Hà Nội đánh giá công nghệ hybrid trên hai mẫu Corolla Cross trong điều kiện vận hành tại Việt Nam.
+  en: Carmaker. Worked with Hanoi University of Science and Technology to assess hybrid technology on two Corolla Cross models in Vietnamese driving conditions.
+region: phu-tho
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 70

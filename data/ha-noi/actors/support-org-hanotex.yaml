@@ -1,0 +1,17 @@
+id: support-org-hanotex
+name:
+  vi: Sàn giao dịch công nghệ Hà Nội (HanoTEX)
+  en: Hanoi Technology Exchange (HanoTEX)
+type: support_org
+categories:
+- Sàn giao dịch công nghệ
+founded: 2026
+description:
+  vi: Sàn giao dịch công nghệ của thành phố Hà Nội, ra mắt ngày 3/2/2026 theo đề án được UBND thành phố phê duyệt tháng 12/2025. Mục tiêu đến 2030 niêm yết ít nhất 30.000 thông tin sản phẩm công nghệ.
+  en: Hanoi's technology exchange, launched on 3 February 2026. It aims to list at least 30,000 technology products by 2030.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 37
+source_url: https://thoibaotaichinhvietnam.vn/ha-noi-ra-mat-san-giao-dich-cong-nghe-va-cho-chuyen-doi-so-191788.html

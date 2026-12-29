@@ -1,0 +1,17 @@
+id: international-schaeffler
+name:
+  vi: Schaeffler
+type: international
+categories:
+- Công nghệ chuyển động
+sectors:
+- deeptech
+- mobility
+description:
+  vi: Tập đoàn công nghệ chuyển động, hợp tác với VinDynamics nghiên cứu cấu kiện cốt lõi cho robot hình người.
+  en: Motion technology group working with VinDynamics on core components for humanoid robots.
+region: quoc-te
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 68

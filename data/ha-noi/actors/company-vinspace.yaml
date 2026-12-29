@@ -1,0 +1,17 @@
+id: company-vinspace
+name:
+  vi: VinSpace
+type: company
+categories:
+- Công nghệ vũ trụ
+- Vệ tinh
+sectors:
+- deeptech
+description:
+  vi: Doanh nghiệp công nghệ vũ trụ của Vingroup, nghiên cứu và phát triển vệ tinh, chùm vệ tinh, hệ thống quan sát Trái Đất. Ký hợp tác với Trung tâm Vũ trụ Việt Nam ngày 25/9/2026.
+  en: Vingroup's space company, developing satellites, constellations and Earth observation systems. Signed a cooperation agreement with the Vietnam National Space Center on 25 September 2026.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 69

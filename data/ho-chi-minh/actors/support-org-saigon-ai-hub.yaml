@@ -1,0 +1,19 @@
+id: support-org-saigon-ai-hub
+name:
+  vi: Saigon AI Hub (SAIH)
+type: support_org
+categories:
+- Không gian nghiên cứu AI mở
+sectors:
+- ai
+founded: 2025
+description:
+  vi: Không gian nghiên cứu AI mở do VNG và ĐHQG-HCM cùng sáng lập, ra mắt tháng 11/2025 tại VNG Campus. Cấp hạ tầng tính toán, dữ liệu, chuyên gia; nhóm nghiên cứu giữ quyền sở hữu ý tưởng. Có Google, Qualcomm tham gia.
+  en: Open AI research space founded by VNG and VNU-HCM, launched in November 2025 at VNG Campus. Provides computing, data and experts while research teams keep their IP. Google and Qualcomm take part.
+region: ho-chi-minh
+verification:
+  level: source_checked
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 69, 71
+- VnEconomy, 28/11/2025
+source_url: https://en.vneconomy.vn/saigon-ai-hub-launched-in-ho-chi-minh-city.htm

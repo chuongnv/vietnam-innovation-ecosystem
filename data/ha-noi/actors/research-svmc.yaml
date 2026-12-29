@@ -1,0 +1,17 @@
+id: research-svmc
+name:
+  vi: Trung tâm R&D Điện thoại Di động Samsung Việt Nam (SVMC)
+  en: Samsung Vietnam Mobile R&D Center (SVMC)
+type: research
+categories:
+- Trung tâm R&D doanh nghiệp
+sectors:
+- ai
+description:
+  vi: Trung tâm R&D phần mềm di động của Samsung. Từng đặt hàng nhóm nghiên cứu Trường ĐH Công nghệ, ĐHQGHN làm giải pháp phát hiện tin nhắn rác, hoàn thành trong 4 tháng.
+  en: Samsung's mobile software R&D centre. Commissioned a spam message detection solution from VNU University of Engineering and Technology, delivered in four months.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 69-70

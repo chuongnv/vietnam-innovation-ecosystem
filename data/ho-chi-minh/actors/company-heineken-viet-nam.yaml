@@ -1,0 +1,17 @@
+id: company-heineken-viet-nam
+name:
+  vi: HEINEKEN Việt Nam
+  en: HEINEKEN Vietnam
+type: company
+categories:
+- Doanh nghiệp tham gia đổi mới sáng tạo mở
+sectors:
+- agrifood
+description:
+  vi: Doanh nghiệp đồ uống. Có biên bản hợp tác với Trường ĐH Bách khoa, ĐHQG-HCM để điều chỉnh robot bốn chân tuần tra an toàn cho nhà máy tại Việt Nam.
+  en: Beverage company. Has an agreement with Ho Chi Minh City University of Technology to adapt four-legged safety patrol robots for its plants in Vietnam.
+region: ho-chi-minh
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 66, 69

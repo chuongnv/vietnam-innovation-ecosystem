@@ -1,0 +1,18 @@
+id: university-dai-hoc-y-duoc-tp-hcm
+name:
+  vi: Đại học Y Dược TP. Hồ Chí Minh
+  en: University of Medicine and Pharmacy at Ho Chi Minh City
+type: university
+sectors:
+- health
+- edu
+description:
+  vi: Trường về y học lâm sàng, dược học, công nghệ sinh học, y tế công cộng; có nghiên cứu giác mạc sinh học và khám chữa bệnh từ xa.
+  en: University for clinical medicine, pharmacy, biotechnology and public health, with work on bioengineered corneas and telemedicine.
+region: ho-chi-minh
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 18
+alt_names:
+- UMP

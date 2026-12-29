@@ -1,0 +1,17 @@
+id: company-vindynamics
+name:
+  vi: VinDynamics
+type: company
+categories:
+- Robot hình người
+sectors:
+- deeptech
+- ai
+description:
+  vi: Doanh nghiệp phát triển AI, robot và robot hình người. Hợp tác với Schaeffler nghiên cứu cấu kiện cốt lõi như khớp truyền động và hệ thống động cơ.
+  en: Develops AI, robotics and humanoid robots. Works with Schaeffler on core components such as actuated joints and motor systems.
+region: ha-noi
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 68

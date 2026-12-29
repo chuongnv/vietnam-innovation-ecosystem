@@ -1,0 +1,17 @@
+id: company-marvell-viet-nam
+name:
+  vi: Marvell Việt Nam
+  en: Marvell Vietnam
+type: company
+categories:
+- Thiết kế vi mạch
+sectors:
+- deeptech
+description:
+  vi: Doanh nghiệp thiết kế vi mạch bán dẫn. Ký hợp tác với Trường ĐH Bách khoa, ĐHQG-HCM tháng 3/2025 về đào tạo và nghiên cứu; khoảng một nửa kỹ sư là cựu sinh viên trường này.
+  en: Semiconductor design company. Partnered with Ho Chi Minh City University of Technology in March 2025 on training and research; about half of its engineers are alumni.
+region: ho-chi-minh
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 66

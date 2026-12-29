@@ -1,0 +1,17 @@
+id: support-org-hatex
+name:
+  vi: Sàn giao dịch Công nghệ và Thiết bị Hải Phòng (HATEX)
+  en: Hai Phong Technology and Equipment Exchange (HATEX)
+type: support_org
+categories:
+- Sàn giao dịch công nghệ
+address: Số 1 Phạm Ngũ Lão, Hải Phòng
+description:
+  vi: Sàn cung cấp thông tin công nghệ và thiết bị, tư vấn, môi giới chuyển giao công nghệ. Do Trung tâm Đổi mới sáng tạo và Ứng dụng KH-CN Hải Phòng vận hành, thuộc quản lý của Sở KH&CN. Trang chủ hiển thị hơn 22.000 sản phẩm chào bán.
+  en: Exchange providing technology and equipment listings, advice and transfer brokerage, run under Hai Phong's Department of Science and Technology. Its homepage shows over 22,000 products on offer.
+region: hai-phong
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 36
+source_url: https://yellowpages.vn/pdetail/1187745474/hatex.vn

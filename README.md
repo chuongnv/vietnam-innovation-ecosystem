@@ -275,7 +275,7 @@ data/
     events.yaml            # sự kiện
     opportunities.yaml     # cơ hội: kêu gọi hồ sơ, cuộc thi, demo day, kết nối đầu tư
   da-nang/policies.yaml    # văn bản chính sách và kết quả thực hiện
-  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, Startup Genome, GII, PII, báo cáo vốn, Sách trắng SIB)
+  benchmarks/              # số liệu tham chiếu có trích nguồn (StartupBlink, Startup Genome, GII, PII, báo cáo vốn, Sách trắng SIB, Báo cáo VOIR)
   site.yaml                # nhận diện của trang: mô tả, hồ sơ của dự án trên các nền tảng
   LICENSE.md
 logos/                     # logo tổ chức (nhãn hiệu của chủ sở hữu, không thuộc CC BY)

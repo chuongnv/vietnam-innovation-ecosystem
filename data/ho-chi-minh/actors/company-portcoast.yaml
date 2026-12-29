@@ -1,0 +1,16 @@
+id: company-portcoast
+name:
+  vi: Portcoast
+type: company
+categories:
+- Tư vấn thiết kế cảng, công trình biển
+sectors:
+- property
+description:
+  vi: Doanh nghiệp tư vấn thiết kế cảng và công trình biển, đối tác của Trường Đại học Thủy lợi trong đưa sản phẩm nghiên cứu ra thị trường.
+  en: Port and marine engineering consultancy, partner of Thuyloi University in bringing research products to market.
+region: ho-chi-minh
+verification:
+  level: unverified
+sources:
+- Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 67
