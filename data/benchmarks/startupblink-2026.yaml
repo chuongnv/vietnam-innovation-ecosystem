@@ -486,6 +486,21 @@ cities:
     sources:
     - Da Nang Blockchain Hub
     source: Da Nang Blockchain Hub
+  - theme: Chính sách
+    text: 'Cả năm 2026: hơn 6,2 tỷ đồng cho 14 tổ chức, doanh nghiệp phát triển 67 dự án khởi nghiệp (NQ 19/2026); 28 doanh nghiệp khởi nghiệp và 6 doanh nghiệp vi mạch, AI được miễn thuế (NQ 24/2026); 6 giải pháp được phê duyệt thử nghiệm có kiểm soát (NQ 20/2026).'
+    sources:
+    - Báo Đà Nẵng, 29/12/2026
+    source: Báo Đà Nẵng, 29/12/2026
+  - theme: Vi mạch và AI
+    text: 25 doanh nghiệp vi mạch, trong đó 22 ở khâu thiết kế; 67 doanh nghiệp, tổ chức AI; khoảng 1.000 nhân lực vi mạch.
+    sources:
+    - DNIC, 02/12/2026
+    source: DNIC, 02/12/2026
+  - theme: Vi mạch và AI
+    text: 12 trường đại học đào tạo vi mạch bán dẫn, 6 trường có phòng thí nghiệm, 90 giảng viên; 700 sinh viên chuyên ngành, dự kiến 3.000 vào năm 2030.
+    sources:
+    - DNIC, 02/12/2026
+    source: DNIC, 02/12/2026
   official_network:
     incubators: 12
     coworking: 14

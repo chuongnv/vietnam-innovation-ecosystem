@@ -8,6 +8,10 @@ website: https://davas.vc/
 description:
   vi: 'DAVAS 2026: 62 dự án, 31 quỹ và nhà đầu tư, quy mô hơn 5 tỷ USD.'
   en: 'DAVAS 2026: 62 projects, 31 funds and investors, with a scale of over USD 5 billion.'
+history:
+- date: '2026'
+  text: 'Theo tài liệu của DNIC (02/12/2026), sau diễn đàn đã hình thành 7 quỹ và công ty quản lý quỹ, gồm Quỹ SVenture, HDCAPITAL và 5 công ty quản lý quỹ.'
+  source: DNIC, tài liệu tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026
 region: da-nang
 verification:
   level: unverified

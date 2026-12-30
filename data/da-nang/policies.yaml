@@ -27,23 +27,41 @@
   summary: Hỗ trợ không hoàn lại cho dự án khởi nghiệp sáng tạo
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Nghị quyết 19/2026/NQ-HĐND, Điều 6 và Điều 7 (Thư viện Pháp luật)'
+    url: https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-quyet-19-2026-NQ-HDND-muc-ho-tro-khong-hoan-lai-phat-trien-du-an-khoi-nghiep-sang-tao-Da-Nang-710514.aspx
+    items:
+    - 'Qua tổ chức trung gian, tính theo dự án: tiền ươm tạo 10 triệu đồng tiền công và 20 triệu đồng chi phí dịch vụ; ươm tạo 20 và 40 triệu đồng; tăng tốc 30 và 50 triệu đồng.'
+    - 'Giai đoạn phát triển doanh nghiệp: tối đa 2 tỷ đồng/dự án, trong đó tiền công tối đa 600 triệu đồng, dịch vụ hỗ trợ khởi nghiệp tối đa 400 triệu đồng, sản xuất thử nghiệm và làm mẫu tối đa 500 triệu đồng.'
   legacy_id: k4
   results:
   - period: 6 tháng đầu năm 2026
     text: Hỗ trợ 11 tổ chức, doanh nghiệp phát triển dự án khởi nghiệp sáng tạo, tổng kinh phí 4,898 tỷ đồng.
     source: Cổng dịch vụ dữ liệu Đà Nẵng – Dữ liệu các chính sách hỗ trợ doanh nghiệp (Sở Tài chính, 30/07/2026)
     url: https://congdulieu.vn/dulieuchitiet/1849730
+  - period: Năm 2026
+    text: 'Hơn 6,2 tỷ đồng hỗ trợ 14 tổ chức, doanh nghiệp phát triển 67 dự án. Lũy kế từ 2025: 11,7 tỷ đồng, 28 tổ chức, 127 dự án.'
+    source: Báo Đà Nẵng, 29/12/2026
+    url: https://baodanang.vn/tao-don-bay-chinh-sach-3363075.html
 - id: policy-nq-20-2026-nq-hdnd
   document: NQ 20/2026/NQ-HĐND
   summary: 'Cấp phép thử nghiệm có kiểm soát giải pháp công nghệ mới (sandbox); căn cứ trung ương: NĐ 353/2025/NĐ-CP, NQ 20/2026/NQ-CP'
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Thử nghiệm giải pháp công nghệ mới có thời hạn, có kiểm soát, do UBND thành phố phê duyệt.'
   legacy_id: k5
   results:
   - period: 6 tháng đầu năm 2026
     text: Tiếp nhận 33 hồ sơ thử nghiệm có kiểm soát; cấp phép cho 2 giải pháp công nghệ mới.
     source: Cổng dịch vụ dữ liệu Đà Nẵng – Dữ liệu các chính sách hỗ trợ doanh nghiệp (Sở Tài chính, 30/07/2026)
     url: https://congdulieu.vn/dulieuchitiet/1849730
+  - period: Năm 2026
+    text: 'UBND thành phố đã phê duyệt thử nghiệm có kiểm soát, có thời hạn cho 6 giải pháp công nghệ mới.'
+    source: Báo Đà Nẵng, 29/12/2026
+    url: https://baodanang.vn/tao-don-bay-chinh-sach-3363075.html
 - id: policy-nq-21-2026-nq-hdnd
   document: NQ 21/2026/NQ-HĐND
   summary: Nhân lực vi mạch bán dẫn, AI; thay NQ 57/2024
@@ -55,24 +73,50 @@
   summary: Ưu đãi hạ tầng thông tin, khu công nghệ số tập trung; thay NQ 58/2024
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Dự án đầu tư mới của đối tác chiến lược: đến 5% chi phí thiết bị, dây chuyền, tối đa 200 tỷ đồng/dự án.'
+    - 'Thuê hạ tầng thông tin, khu công nghệ số tập trung: đối tác chiến lược 50% (tối đa 500 triệu đồng/năm); doanh nghiệp vừa, lớn 25% (250 triệu); doanh nghiệp nhỏ, siêu nhỏ 50% (200 triệu); tổ chức KH&CN, trung tâm ĐMST 25% (250 triệu); trong 02 năm.'
+    - 'Hoàn thiện mặt bằng ban đầu: 100.000 đồng/m², tối đa 200 triệu đồng/tổ chức.'
+    - 'Dự án khởi nghiệp sáng tạo về vi mạch, AI, công nghệ chiến lược: miễn phí mặt bằng tối đa 100 m², tối đa 03 năm.'
   legacy_id: k7
+  results:
+  - period: Năm 2026
+    text: '3 doanh nghiệp được thuê trực tiếp, không qua đấu giá, tài sản hạ tầng khu công nghệ số tập trung.'
+    source: Báo Đà Nẵng, 29/12/2026
+    url: https://baodanang.vn/tao-don-bay-chinh-sach-3363075.html
 - id: policy-nq-23-2026-nq-hdnd
   document: NQ 23/2026/NQ-HĐND
   summary: Khai thác, ưu đãi hạ tầng KH&CN; thay NQ 56/2024
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Dự án khởi nghiệp sáng tạo: miễn phí mặt bằng tối đa 100 m², tối đa 03 năm.'
+    - 'Hỗ trợ 50% chi phí thuê hạ tầng, tối đa 300 triệu đồng/năm.'
   legacy_id: k8
 - id: policy-nq-24-2026-nq-hdnd
   document: NQ 24/2026/NQ-HĐND
   summary: Lĩnh vực ưu tiên, tiêu chí miễn thuế khởi nghiệp ĐMST, vi mạch, AI; thay NQ 53/2024, 59/2024
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Ưu đãi thuế cho 05 nhóm: doanh nghiệp khởi nghiệp sáng tạo, vi mạch, AI; tổ chức hỗ trợ; nhà đầu tư góp vốn, chuyển nhượng cổ phần; nhân tài; chuyên gia.'
+    - 'Điều kiện: trụ sở tại Đà Nẵng, hoạt động không quá 05 năm.'
   legacy_id: k9
   results:
   - period: 6 tháng đầu năm 2026
     text: 20 doanh nghiệp, tổ chức hoạt động khởi nghiệp và hỗ trợ khởi nghiệp được hưởng ưu đãi thuế.
     source: Cổng dịch vụ dữ liệu Đà Nẵng – Dữ liệu các chính sách hỗ trợ doanh nghiệp (Sở Tài chính, 30/07/2026)
     url: https://congdulieu.vn/dulieuchitiet/1849730
+  - period: Năm 2026
+    text: '28 doanh nghiệp khởi nghiệp và 6 doanh nghiệp vi mạch, AI được miễn thuế. Lũy kế: 74 doanh nghiệp khởi nghiệp và 22 doanh nghiệp vi mạch, AI.'
+    source: Báo Đà Nẵng, 29/12/2026
+    url: https://baodanang.vn/tao-don-bay-chinh-sach-3363075.html
 - id: policy-nq-25-2026-nq-hdnd
   document: NQ 25/2026/NQ-HĐND
   summary: Mức chi quản lý hoạt động KH&CN, ĐMST; thay NQ 58/2023
@@ -84,6 +128,10 @@
   summary: Hỗ trợ đăng ký bảo hộ tài sản trí tuệ đến 2030; thay NQ 62/2021
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Hỗ trợ đăng ký sáng chế, nhãn hiệu trong nước và nước ngoài.'
   legacy_id: k11
   results:
   - period: 6 tháng đầu năm 2026
@@ -119,12 +167,20 @@
   summary: Hỗ trợ dự thi khởi nghiệp trong nước, quốc tế; thay NQ 328/2020
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Tối đa 30 triệu đồng/đội dự thi trong nước, 120 triệu đồng/đội dự thi quốc tế.'
   legacy_id: k16
 - id: policy-nq-33-2026-nq-hdnd
   document: NQ 33/2026/NQ-HĐND
   summary: Hỗ trợ đổi mới công nghệ; thay NQ 35/2024
   issued: '2026-05-29'
   source: Sở KH&CN Đà Nẵng
+  support:
+    source: 'Tài liệu DNIC tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026'
+    items:
+    - 'Hỗ trợ đến 70% chi phí đổi mới công nghệ, công nghệ chiến lược; tối đa 3 tỷ đồng/doanh nghiệp/năm.'
   legacy_id: k17
   results:
   - period: 6 tháng đầu năm 2026
@@ -656,3 +712,17 @@
   summary: 'Phê duyệt Đề án thí điểm phát triển kinh tế không gian tầm thấp 2026-2030: 5 trụ cột (công nghệ lõi, hạ tầng đo kiểm dùng chung, 12 giải pháp UAV, đào tạo, logistics biển đảo); tổ hợp R&D, ươm tạo SPV tại Khu công nghệ cao; mục tiêu 2.500 người điều khiển, 30 doanh nghiệp dùng dịch vụ đo kiểm đến 2030; Sở KH&CN là đầu mối một cửa'
   issued: '2026-11-30'
   source: UBND TP Đà Nẵng, QĐ 5480/QĐ-UBND ngày 30/11/2026
+- id: policy-nq-138-2026-nq-hdnd
+  document: NQ 138/2026/NQ-HĐND
+  summary: Hỗ trợ dự án sản phẩm công nghệ số trọng điểm, chip bán dẫn, trung tâm dữ liệu AI, doanh nghiệp thiết kế chip và sản phẩm phụ trợ; dự kiến 879 tỷ đồng giai đoạn 2027–2031; hiệu lực 1/1/2027
+  issued: '2026-12-10'
+  source: Báo Đà Nẵng, 24/12/2026 và 29/12/2026; VnEconomy; tài liệu DNIC tại ASOCIO 2026
+  support:
+    source: VnEconomy, 12/2026
+    url: https://vneconomy.vn/da-nang-tinh-chi-879-ty-dong-cho-cong-nghiep-ban-dan-va-ai.htm
+    items:
+    - 'Dự án chip bán dẫn, vốn từ 1.000 tỷ đồng: 20% chi phí, tối đa 50 tỷ đồng xây dựng và 200 tỷ đồng máy móc.'
+    - 'Trung tâm dữ liệu AI, vốn từ 500 tỷ đồng, chuẩn Tier III: 20% chi phí, tối đa 30 tỷ đồng hạ tầng và 70 tỷ đồng máy móc.'
+    - 'Sản phẩm công nghệ số trọng điểm, vốn hoặc hợp đồng đầu ra từ 100 tỷ đồng: 20% chi phí, tối đa 5 tỷ đồng xây dựng và 15 tỷ đồng máy móc.'
+    - 'Doanh nghiệp thiết kế chip, hợp đồng đầu ra từ 50 tỷ đồng và ít nhất 20 kỹ sư: 50% chi phí; đào tạo tối đa 500 triệu đồng, nghiên cứu và sản xuất thử 5 tỷ đồng, thiết bị 15 tỷ đồng mỗi dự án.'
+    - 'Sản phẩm phụ trợ bán dẫn, thiết bị điện tử: 50% chi phí sản xuất mẫu thử, tối đa 10 tỷ đồng/dự án.'
