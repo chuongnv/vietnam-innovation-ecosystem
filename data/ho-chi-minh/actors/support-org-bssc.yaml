@@ -10,12 +10,25 @@ description:
 region: ho-chi-minh
 website_status: bssc.vn chuyển hướng sang sihub.gov.vn (11/2026)
 verification:
-  level: unverified
+  level: source_checked
 sources:
 - indanang.vn
 - StartupBlink – Global Startup Ecosystem Index 2026 (báo cáo PDF)
+- Cổng dữ liệu mở TP.HCM – Sở KH&CN TP.HCM (11/2026)
+- 'Báo cáo nghiên cứu Thúc đẩy sự phát triển của các tổ chức hỗ trợ kinh doanh tạo tác động xã hội tại Việt Nam (CSIP thực hiện cho UNDP và Cục Phát triển Doanh nghiệp, Dự án ISEE-COVID; UNDP công bố 08/2025), Phụ lục: danh sách 84 tổ chức hỗ trợ'
 history:
 - date: '2026'
   text: Hợp nhất vào Trung tâm Khởi nghiệp sáng tạo TP.HCM (SIHUB) theo đề án tổ chức lại SIHUB được UBND TP.HCM phê duyệt tại Quyết định 2318/QĐ-UBND; bssc.vn chuyển hướng sang sihub.gov.vn.
   source: https://luatvietnam.vn/khoa-hoc/quyet-dinh-2318-qd-ubnd-tp-hcm-2026-duyet-de-an-to-chuc-lai-trung-tam-khoi-nghiep-sang-tao-432972-d2.html
 source_url: https://indanang.vn/ecosystem-activities/startup-wheel-2026
+alt_names:
+- Trung Tâm Hỗ Trợ Thanh Niên Khởi Nghiệp
+- Trung tâm Hỗ trợ Thanh niên Khởi nghiệp (Business Startup Support Centre - BSSC)
+categories:
+- Tổ chức khoa học và công nghệ
+- Tổ chức hỗ trợ kinh doanh tạo tác động xã hội (SIB)
+address: 2, Alexandre De Rhodes, Phường Sài Gòn, TP. Hồ Chí Minh
+coordinates:
+- 106.69758
+- 10.78053
+coordinates_source: Overture Maps, OpenStreetMap 12/2026, số nhà

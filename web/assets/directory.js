@@ -56,7 +56,9 @@
     if (k === "has") return HAS.filter(function (h) { return has(a, h); });
     return [a[k]];
   }
+  /* Hồ sơ đã ngừng hoạt động chỉ hiện khi tìm theo tên hoặc chọn ở bộ lọc Tình trạng, để số đếm khớp với các trang khác */
   function matches(a, skip) {
+    if (a.status === "inactive" && !st.q && !st.status.length && skip !== "status") return false;
     if (st.q && !VIE.match(hay(a), norm(st.q))) return false;
     for (var j = 0; j < KEYS.length; j++) {
       var k = KEYS[j]; if (k === skip || !st[k].length) continue;
@@ -155,6 +157,7 @@
     });
     var pages = Math.max(1, Math.ceil(list.length / PER)); if (st.page > pages) st.page = pages;
     $("count").textContent = VIE.t("results", { n: list.length });
+    offNote();
     otherBlock();
     var box = $("results"); box.replaceChildren(); CUR = list;
     $("mapwrap").hidden = st.view !== "map"; box.hidden = st.view === "map"; $("pager").hidden = st.view === "map";
@@ -176,6 +179,13 @@
     }
     $("v-list").setAttribute("aria-pressed", st.view === "list"); $("v-cards").setAttribute("aria-pressed", st.view === "cards"); $("v-map").setAttribute("aria-pressed", st.view === "map");
     $("sort").value = st.sort;
+  }
+  function offNote() {
+    var p = $("offnote"), n = st.q || st.status.length ? 0 : all.filter(function (a) { return a.status === "inactive" && matches(a, "status"); }).length;
+    p.replaceChildren(); p.hidden = !n; if (!n) return;
+    var lk = VIE.el("a", null, L("xem " + n + " hồ sơ đã ngừng hoạt động", "see " + n + " inactive profiles")); lk.href = "#";
+    lk.onclick = function (ev) { ev.preventDefault(); st.status = ["inactive"]; st.page = 1; render(); };
+    p.append(L("Không tính hồ sơ đã ngừng, ", "Inactive profiles are not counted, "), lk, ".");
   }
   /* sự kiện, cơ hội khớp từ khóa: hiện phía trên kết quả danh bạ */
   function otherBlock() {

@@ -8,20 +8,17 @@ dia_phuong,id,ten,loai,website,nguon_logo_de_xuat,trang_thai
 Đà Nẵng,government-ban-quan-ly-khu-cong-nghe-cao-va-cac-kcn,Ban Quản lý Khu công nghệ cao và các KCN,government,https://dseza.danang.gov.vn/,https://dseza.danang.gov.vn/ (biểu tượng trang),đã có (11/2026)
 Đà Nẵng,government-ban-quan-ly-khu-kinh-te-mo-chu-lai,Ban Quản lý Khu kinh tế mở Chu Lai,government,,,chưa có
 Đà Nẵng,government-cuc-cong-nghe-so-va-tri-tue-nhan-tao-bo-kh-cn,Cục Công nghệ số và Trí tuệ nhân tạo (Bộ KH&CN),government,,,chưa có
-Đà Nẵng,government-da-nang-free-trade-zone,Da Nang Free Trade Zone,government,,,chưa có
 Đà Nẵng,government-khu-thuong-mai-tu-do-da-nang,Khu thương mại tự do Đà Nẵng,government,,,chưa có
 Đà Nẵng,government-trung-tam-bao-ton-di-san-van-hoa-the-gioi-hoi-an,Trung tâm Bảo tồn Di sản văn hóa thế giới Hội An,government,,,chưa có
 Đà Nẵng,government-trung-tam-chuyen-doi-so-va-cong-nghe-chien-luoc,Trung tâm Chuyển đổi số và Công nghệ chiến lược,government,,,chưa có
 Đà Nẵng,government-trung-tam-thong-tin-va-giam-sat-dieu-hanh-thong-minh,Trung tâm Thông tin và giám sát điều hành thông minh,government,,,chưa có
 Đà Nẵng,government-trung-tam-ung-dung-kh-cn-va-tieu-chuan-do-luong-chat-luong,Trung tâm Ứng dụng KH&CN và Tiêu chuẩn Đo lường Chất lượng,government,,,chưa có
-Đà Nẵng,government-vietnam,Vietnam,government,,,chưa có
 Đà Nẵng,fund-quy-doi-moi-cong-nghe-quoc-gia-natif,Quỹ Đổi mới công nghệ quốc gia (NATIF),fund,https://natif.vn/,,chưa tìm được (11/2026): tên miền natif.vn không truy cập được
 Đà Nẵng,space-khong-gian-doi-moi-sang-tao-quoc-te,Không gian đổi mới sáng tạo Quốc tế,space,,,chưa có
 Đà Nẵng,space-khong-gian-doi-moi-sang-tao-da-nang-daegu,Không gian đổi mới sáng tạo Đà Nẵng – Daegu,space,,,chưa có
 Đà Nẵng,space-khong-gian-doi-moi-sang-tao-da-nang-seoul,Không gian đổi mới sáng tạo Đà Nẵng – Seoul,space,,,chưa có
 Đà Nẵng,space-khong-gian-doi-moi-sang-tao-da-nang-singapore,Không gian đổi mới sáng tạo Đà Nẵng – Singapore,space,,,chưa có
 Đà Nẵng,space-khong-gian-doi-moi-sang-tao-da-nang-vung-vinh-lon,Không gian đổi mới sáng tạo Đà Nẵng – Vùng Vịnh Lớn (Trung Quốc),space,,,chưa có
-Đà Nẵng,space-vybe-hoi-doanh-nghiep-tre-viet-nam-tai-chau-au,VYBE – Hội Doanh Nghiệp Trẻ Việt Nam Tại Châu Âu,space,,,chưa có
 Đà Nẵng,support-org-ai-tinkerers-da-nang,AI Tinkerers Đà Nẵng,support_org,,,chưa có
 Đà Nẵng,support-org-enouvo-space,Enouvo Space,support_org,https://enouvospace.com,,chưa tìm được (11/2026): tên miền enouvospace.com đã ngừng
 Đà Nẵng,support-org-trung-tam-khoi-nghiep-dtu,Trung tâm Khởi nghiệp Đại học Duy Tân,support_org,,,đã có
@@ -46,7 +43,6 @@ TP.HCM,research-trung-tam-du-lieu-dai-hoc-quoc-gia,Trung Tâm Dữ Liệu Đại
 TP.HCM,research-trung-tam-fpt-polytechnic,Trung Tâm Fpt Polytechnic Thành Phố Hồ Chí Minh,research,,,chưa có
 TP.HCM,research-trung-tam-hieu-chuan-va-thu-nghiem-vinacalib,Trung Tâm Hiệu Chuẩn Và Thử Nghiệm Vinacalib,research,,,chưa có
 TP.HCM,research-trung-tam-huan-luyen-va-thi-dau-the-duc-the-thao,Trung Tâm Huấn Luyện Và Thi Đấu Thể Dục Thể Thao Thành Phố Hồ Chí Minh,research,,,chưa có
-TP.HCM,research-trung-tam-ho-tro-thanh-nien-khoi-nghiep,Trung Tâm Hỗ Trợ Thanh Niên Khởi Nghiệp,research,,,chưa có
 TP.HCM,research-trung-tam-ho-tro-va-tu-van-chuyen-doi-so,Trung Tâm Hỗ Trợ Và Tư Vấn Chuyển Đổi Số Thành Phố Hồ Chí Minh,research,,,chưa có
 TP.HCM,research-trung-tam-khoa-hoc-ky-thuat-an-toan-thuc-pham-va-dinh-duong,Trung Tâm Khoa Học Kỹ Thuật An Toàn Thực Phẩm Và Dinh Dưỡng Miền Nam,research,,,chưa có
 TP.HCM,research-trung-tam-khoa-hoc-ky-thuat-va-cong-nghe-chau-a,Trung Tâm Khoa Học Kỹ Thuật Và Công Nghệ Châu Á,research,,,chưa có
@@ -120,7 +116,6 @@ TP.HCM,research-trung-tam-khoa-hoc-moi-truong-va-sinh-thai,Trung tâm Khoa học
 TP.HCM,research-trung-tam-khoa-hoc-va-cong-nghe-moi-truong,Trung tâm Khoa học và Công nghệ Môi trường,research,,,chưa có
 TP.HCM,research-trung-tam-khoa-hoc-va-cong-nghe-nu-tri-thuc-bach-khoa,Trung tâm Khoa học và Công nghệ Nữ trí thức Bách Khoa,research,,,chưa có
 TP.HCM,research-trung-tam-khoa-hoc-va-cong-nghe-sinh-hoc,Trung tâm Khoa học và Công nghệ sinh học,research,,,chưa có
-TP.HCM,research-trung-tam-khoi-nghiep-sang-tao,Trung tâm Khởi nghiệp sáng tạo Thành phố Hồ Chí Minh,research,,,chưa có
 TP.HCM,research-trung-tam-kiem-nghiem-luong-thuc-va-thuc-pham,Trung tâm Kiểm nghiệm Lương thực và Thực phẩm,research,,,chưa có
 TP.HCM,research-trung-tam-kiem-dinh-hieu-chuan-do-luong-mien-nam,Trung tâm Kiểm định Hiệu chuẩn Đo lường Miền Nam,research,,,chưa có
 TP.HCM,research-trung-tam-kiem-dinh-va-tu-van-xay-dung,Trung tâm Kiểm định và Tư vấn xây dựng,research,,,chưa có
@@ -253,8 +248,6 @@ TP.HCM,research-trung-tam-tu-van-ung-dung-kinh-te,Trung tâm tư vấn ứng d�
 TP.HCM,research-trung-tam-dao-tao-sac-ky,Trung tâm Đào tạo Sắc Ký,research,,,chưa có
 TP.HCM,research-trung-tam-dao-tao-va-tu-van-moi-truong-gtvt,Trung tâm Đào tạo và Tư vấn Môi trường GTVT,research,,,chưa có
 TP.HCM,research-trung-tam-dia-tin-hoc,Trung tâm Địa Tin học,research,,,chưa có
-TP.HCM,research-trung-tam-uom-tao-doanh-nghiep-nong-nghiep-cong-nghe-cao-ban,Trung tâm Ươm tạo Doanh nghiệp Nông nghiệp Công nghệ cao - Ban Quản Lý Khu NNCNC Thành phố Hồ Chí Minh,research,,,chưa có
-TP.HCM,research-trung-tam-uom-tao-doanh-nghiep-cong-nghe-truong-dai-hoc-bach,Trung tâm Ươm tạo Doanh nghiệp công nghệ - Trường Đại học Bách Khoa Thành phố Hồ Chí Minh,research,,,chưa có
 TP.HCM,research-trung-tam-ung-dung-cong-nghe-va-tu-van-kiem-dinh-xay-dung,Trung tâm Ứng dụng Công nghệ và Tư vấn Kiểm định Xây dựng,research,,,chưa có
 TP.HCM,research-trung-tam-ung-dung-khoa-hoc-cong-nghe-dong-y-dong-duoc,Trung tâm Ứng dụng Khoa học Công nghệ Đông Y Đông dược,research,,,chưa có
 TP.HCM,research-trung-tam-ung-dung-khoa-hoc-tam-ly-giao-duc,Trung tâm Ứng dụng Khoa học Tâm lý - Giáo dục,research,,,chưa có
