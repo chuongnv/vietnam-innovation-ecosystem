@@ -593,3 +593,35 @@ img.person{border-radius:50%!important;object-fit:cover!important;padding:0!impo
 .city-ph img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-top:6px solid var(--sea)}
 .city-ph figcaption{margin-top:8px;font-size:.82rem;line-height:1.45;color:var(--ink-2)}
 @media (max-width:860px){.city-head{grid-template-columns:minmax(0,1fr)}}
+
+/* Đồ hoạ mục "Chính sách và hạ tầng": bậc thang giai đoạn, phân bổ vốn, ảnh có nguồn */
+.g-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;margin-top:28px}
+.g-two figure,.g-img{margin:0}
+.g-two figcaption{font-size:.95rem;font-weight:600;line-height:1.45;margin-bottom:14px}
+.g-steps ol,.g-fund ul{list-style:none;margin:0;padding:0}
+.g-steps ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;align-items:end}
+.g-steps li>div{min-height:calc(150px + var(--n)*34px);padding:10px 8px 0 0;border-top:6px solid var(--sea);border-left:1px solid var(--line);padding-left:10px;display:flex;flex-direction:column;gap:6px;font-size:.86rem;line-height:1.35;background:var(--wash)}
+.g-steps li b{font-size:.95rem}
+.g-steps li span{color:var(--ink-2)}
+.g-steps li strong{margin-top:auto;padding-bottom:10px}
+.g-split{display:flex;gap:4px;margin-bottom:16px}
+.g-split>div{min-width:0;border-top:22px solid var(--sea);padding-top:6px;font-size:.86rem;line-height:1.35}
+.g-split>div+div{border-top-color:var(--ink-2)}
+.g-split b{display:block;font-size:1.15rem}
+.g-fund li{display:grid;grid-template-columns:minmax(0,1fr) 38% 24px;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:.92rem;line-height:1.35}
+.g-fund i,.g-fund u{display:block;height:10px;text-decoration:none}
+.g-fund u{background:var(--sea)}
+.g-fund li b{text-align:right}
+.g-side{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px 32px;align-items:start;margin-top:10px}
+.g-img img{display:block;width:100%;height:auto}
+.g-img figcaption{margin-top:8px;font-size:.82rem;line-height:1.45;color:var(--ink-2)}
+h3+.g-img{margin-top:10px}
+@media (max-width:860px){
+  .g-two,.g-side{grid-template-columns:minmax(0,1fr)}
+  .g-side .g-img{max-width:340px}
+}
+@media (max-width:560px){
+  .g-steps ol{grid-template-columns:minmax(0,1fr)}
+  .g-steps li>div{min-height:0;width:calc(52% + var(--n)*12%);padding-bottom:10px;border-top:0;border-left:6px solid var(--sea)}
+  .g-steps li strong{margin:0;padding:0}
+}

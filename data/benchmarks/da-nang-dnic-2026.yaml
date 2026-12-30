@@ -78,3 +78,33 @@ targets:
 - item: {vi: Sinh viên chuyên ngành vi mạch bán dẫn, en: Semiconductor students}
   now: {vi: "700", en: "700"}
   goal: {vi: "3.000", en: "3,000"}
+# Đồ hoạ dựng lại từ tài liệu DNIC. Ảnh ở photos/da-nang/ thuộc DNIC, không thuộc CC BY (xem data/LICENSE.md).
+stages:
+- name: {vi: Tiền ươm tạo, en: Pre-incubation}
+  what: {vi: "Nghiên cứu, thử nghiệm ý tưởng", en: Research and idea testing}
+  amount: {vi: "10 + 20 triệu đồng", en: "VND 10m + 20m"}
+- name: {vi: Ươm tạo, en: Incubation}
+  what: {vi: "Hoàn thiện sản phẩm, mô hình kinh doanh", en: Product and business model}
+  amount: {vi: "20 + 40 triệu đồng", en: "VND 20m + 40m"}
+- name: {vi: Tăng tốc, en: Acceleration}
+  what: {vi: "Mở rộng thị trường, gọi vốn", en: Market expansion and fundraising}
+  amount: {vi: "30 + 50 triệu đồng", en: "VND 30m + 50m"}
+- name: {vi: Phát triển doanh nghiệp, en: Business development}
+  what: {vi: Hỗ trợ không hoàn lại theo dự án, en: Non-refundable project grant}
+  amount: {vi: "Tối đa 2 tỷ đồng", en: Up to VND 2 billion}
+digital_fund:
+  total: 879
+  parts:
+  - {vi: Đầu tư phát triển, en: Development investment, value: 650}
+  - {vi: Chi thường xuyên, en: Recurrent spending, value: 229}
+  groups:
+  - {vi: Doanh nghiệp thiết kế chip, en: Chip design companies, count: 8}
+  - {vi: Sản phẩm công nghệ số trọng điểm, en: Key digital products, count: 5}
+  - {vi: "Sản xuất phụ trợ bán dẫn, điện tử", en: Semiconductor and electronics suppliers, count: 5}
+  - {vi: Trung tâm dữ liệu AI, en: AI data centres, count: 3}
+  - {vi: Dự án chip, en: Chip projects, count: 1}
+network:
+  points: 23
+  cities:
+    vi: "Hong Kong, Manila, Thượng Hải, Seoul, Daegu, Busan, Fukuoka, Tokyo, Kawasaki, Chiang Mai, Kuala Lumpur, Singapore, Jakarta, Sydney, New Delhi, Dubai, London, Amsterdam, Paris, Bern, Berlin, Rome, Thung lũng Silicon"
+    en: "Hong Kong, Manila, Shanghai, Seoul, Daegu, Busan, Fukuoka, Tokyo, Kawasaki, Chiang Mai, Kuala Lumpur, Singapore, Jakarta, Sydney, New Delhi, Dubai, London, Amsterdam, Paris, Bern, Berlin, Rome, Silicon Valley"

@@ -1164,10 +1164,25 @@ def city_policy_section(cid):
         src = f' <a class="small" href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>' if x.get("url") else ""
         infra += f'<tr><td>{name}</td><td>{det}</td><td>{bi(x["status"])}{src}</td></tr>'
     goals = "".join(f'<tr>{bi(x["item"], "td")}{bi(x["now"], "td")}{bi(x["goal"], "td")}</tr>' for x in d["targets"])
+    fig = lambda cls, vi, en, body: f'<figure class="{cls}">{h(vi, en, "figcaption")}{body}</figure>'
+    steps = fig("g-steps", "Nghị quyết 19/2026: hỗ trợ theo giai đoạn dự án. Ba giai đoạn đầu gồm tiền công + chi phí khác; xét duyệt 6 bước, khoảng 60 ngày.",
+                "Resolution 19/2026: support by project stage. The first three cover labour + other costs; six-step review, about 60 days.",
+                "<ol>" + "".join(f'<li style="--n:{n}"><div>{bi(x["name"], "b")}{bi(x["what"])}{bi(x["amount"], "strong")}</div></li>' for n, x in enumerate(d["stages"], 1)) + "</ol>")
+    f = d["digital_fund"]; top = max(x["count"] for x in f["groups"])
+    fund = fig("g-fund", f'Nghị quyết 138/2026: dự kiến {f["total"]} tỷ đồng giai đoạn 2027–2031 cho {sum(x["count"] for x in f["groups"])} dự án, doanh nghiệp.',
+               f'Resolution 138/2026: an expected VND {f["total"]} billion for 2027–2031, for {sum(x["count"] for x in f["groups"])} projects and companies.',
+               '<div class="g-split">' + "".join(f'<div style="flex:{x["value"]}"><b data-vi="{x["value"]} tỷ" data-en="VND {x["value"]}bn">{x["value"]} tỷ</b>{bi(x)}</div>' for x in f["parts"]) + '</div><ul>'
+               + "".join(f'<li>{bi(x)}<i><u style="width:{x["count"] / top * 100:.1f}%"></u></i><b>{x["count"]}</b></li>' for x in f["groups"]) + "</ul>")
+    img = lambda name, w, hh, alt: f'<img src="{SITE_ROOT}photos/da-nang/{name}" width="{w}" height="{hh}" loading="lazy" alt="{e(alt)}">'
+    render = f'<figure class="g-img">{img("khong-gian-doi-moi-sang-tao.jpg", 552, 610, "Phối cảnh tòa nhà Không gian đổi mới sáng tạo Đà Nẵng")}{h("Phối cảnh Không gian đổi mới sáng tạo Đà Nẵng. Hình: DNIC.", "Rendering of the Da Nang Innovation Space. Image: DNIC.", "figcaption")}</figure>'
+    nw = d["network"]
+    net = f'<figure class="g-img">{img("mang-luoi-quoc-te.jpg", 1242, 514, "Bản đồ mạng lưới kết nối quốc tế của Đà Nẵng")}{h(str(nw["points"]) + " điểm kết nối: " + nw["cities"]["vi"] + ". Bản đồ: DNIC.", str(nw["points"]) + " connection points: " + nw["cities"]["en"] + ". Map: DNIC.", "figcaption")}</figure>'
     sub = lambda vi, en: bi({"vi": vi, "en": en}, "h3").replace("<h3 ", '<h3 style="margin-top:28px" ', 1)
     return (f'<section id="chinh-sach" class="sec">{h("Chính sách và hạ tầng", "Policy and infrastructure", "h2")}'
             + h("Cần gì, tra văn bản nào", "What you need, which policy applies", "h3") + table(h("Nhu cầu", "Need") + h("Nghị quyết", "Resolution") + h("Hỗ trợ chính", "Main support"), needs)
-            + sub("Hạ tầng dùng cho đổi mới sáng tạo", "Innovation infrastructure") + table(h("Cơ sở", "Facility") + h("Quy mô, địa điểm", "Scale, location") + h("Tình trạng", "Status"), infra)
+            + f'<div class="g-two">{steps}{fund}</div>'
+            + sub("Hạ tầng dùng cho đổi mới sáng tạo", "Innovation infrastructure") + '<div class="g-side">' + render + table(h("Cơ sở", "Facility") + h("Quy mô, địa điểm", "Scale, location") + h("Tình trạng", "Status"), infra) + "</div>"
+            + sub("Mạng lưới kết nối quốc tế", "International network") + net
             + sub("Mục tiêu năm 2030", "2030 targets") + table(h("Chỉ tiêu", "Indicator") + h("Hiện nay", "Now") + h("Năm 2030", "2030"), goals)
             + f'<p class="small muted" style="margin-top:8px">{bi({"vi": "Nguồn:", "en": "Source:"})} {bi(d["source"])}. {bi({"vi": "Nghị quyết 138 và tình trạng hạ tầng đã cập nhật theo tin báo đến 29/12/2026.", "en": "Resolution 138 and facility status updated from press reports up to 29 December 2026."})}</p></section>')
 

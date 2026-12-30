@@ -13,3 +13,7 @@ Quy cách khi có ảnh được đồng ý: 160 × 160 px, WebP, tên tệp tr�
 ## Ảnh thành phố
 
 `thanh-pho/` chứa ảnh biểu tượng của từng thành phố, không phải ảnh chân dung. Chỉ dùng ảnh có giấy phép mở, ghi tác giả, giấy phép và nguồn vào `data/city-themes.yaml`, rồi tạo bằng `tools/city_photo.py`.
+
+## Hình của DNIC
+
+`da-nang/` chứa phối cảnh và bản đồ lấy từ tài liệu trình bày của Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC) tại ASOCIO 2026. Hình thuộc quyền của DNIC, luôn ghi nguồn khi hiển thị, không thuộc CC BY 4.0.
