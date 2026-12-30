@@ -9,10 +9,10 @@ sectors:
 - ai
 - commerce
 - marketing
-website: https://easyai.com.vn
 description:
   vi: Nền tảng AI cho bán hàng, chăm sóc khách hàng, marketing và tự động hóa doanh nghiệp.
   en: AI platform for sales, customer care, marketing and business automation.
+website_status: 'Đã bỏ easyai.com.vn: trang tin công nghệ, không khớp mô tả đơn vị (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

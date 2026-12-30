@@ -10,7 +10,6 @@ sectors:
 - agrifood
 - deeptech
 status: active
-website: https://tuthienkim.com/
 address: '17-19 đường số 5, phường Long An, tỉnh Tây Ninh (trước đây: phường 6, TP. Tân An, tỉnh Long An)'
 description:
   vi: 'Đại lý máy bay nông nghiệp DJI Agras: bán thiết bị phun thuốc, sạ giống, rải phân, phụ kiện, linh kiện và bảo hành.'
@@ -19,6 +18,7 @@ history:
 - date: '2026-12-28'
   text: 'Có trong chương trình Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng, tham luận: nhu cầu thị trường đối với dịch vụ UAV, từ bài toán của doanh nghiệp đến cơ hội hình thành ngành dịch vụ mới.'
   source: https://www.ybadanang.com/su-kien/2026-12-28-dien-dan-kinh-te-so/
+website_status: 'Đã bỏ tuthienkim.com: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 region: tay-ninh
 verification:
   level: source_checked

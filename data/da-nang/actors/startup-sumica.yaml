@@ -7,8 +7,8 @@ alt_names:
 - Wakumo
 type: startup
 status: active
-website: https://sumica.ai
 address: 132-136 Le Dinh Ly, Đà Nẵng
+website_status: 'Đã bỏ sumica.ai: chủ trang đã tạm ngừng bản triển khai (12/2026)'
 region: da-nang
 verification:
   level: partner_verified

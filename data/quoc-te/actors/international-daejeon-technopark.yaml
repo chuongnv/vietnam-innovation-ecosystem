@@ -2,11 +2,10 @@ id: international-daejeon-technopark
 name:
   vi: Daejeon Technopark
 type: international
-website: https://www.djtp.or.kr/
 description:
   vi: Khu công nghệ thành phố Daejeon (Hàn Quốc), đối tác của SIHUB.
   en: Technopark of Daejeon City (South Korea), a partner of SIHUB.
-website_status: djtp.or.kr lỗi DNS, chưa kết luận (12/2026)
+website_status: 'Đã bỏ djtp.or.kr: lỗi DNS ở cả hai lần kiểm tra (12/2026)'
 region: quoc-te
 verification:
   level: source_checked

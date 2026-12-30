@@ -11,7 +11,6 @@ categories:
 sectors:
 - fintech
 - tourism
-website: https://payd.vn
 description:
   vi: 'Công ty cổ phần tại Đà Nẵng phát triển ứng dụng PayD, giúp khách du lịch đổi tài sản số sang VND và thanh toán bằng mã QR tại nhà hàng, khách sạn, cửa hàng; đang thử nghiệm có kiểm soát theo cơ chế sandbox của thành phố.'
   en: 'A Da Nang joint-stock company developing the PayD app, which lets tourists convert digital assets into VND and pay by QR code at restaurants, hotels and shops; operating under the city''s controlled sandbox.'
@@ -21,7 +20,7 @@ history:
   text: UBND thành phố Đà Nẵng phê duyệt thử nghiệm có kiểm soát Ứng dụng Tài chính Du lịch Thông minh PayD theo Quyết định 3809/QĐ-UBND, thời hạn 18 tháng.
   source: https://thoibaonganhang.vn/tao-moi-truong-thu-nghiem-an-toan-va-hieu-qua-cho-cac-giai-phap-tai-san-so-187558.html
 legal_name: "Công ty Cổ phần PAYD"
-website_status: payd.vn trả lỗi 404 (12/2026)
+website_status: 'Đã bỏ payd.vn: trả lỗi 404 ở cả hai lần kiểm tra (12/2026)'
 region: da-nang
 verification:
   level: source_checked

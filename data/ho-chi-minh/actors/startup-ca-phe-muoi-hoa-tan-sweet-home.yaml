@@ -7,7 +7,6 @@ categories:
 sectors:
 - agrifood
 founded: 2022
-website: https://sweethomebistrocoffee.com/
 address: Chung cư 107 Trương Định, phường Xuân Hoà, Thành phố Hồ Chí Minh
 description:
   vi: 'Thương hiệu đồ uống Sweet Home Bistro & Coffee, phát triển sản phẩm cà phê muối hòa tan đóng gói cho thị trường trong nước.'
@@ -17,6 +16,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/565
   accessed: '2026-11-22'
+website_status: 'Đã bỏ sweethomebistrocoffee.com: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

@@ -4,9 +4,8 @@ name:
 type: startup
 sectors:
 - tourism
-website: https://vrstyler.com/en
 tax_code: '0402230162'
-website_status: Không truy cập được (12/2026)
+website_status: 'Đã bỏ vrstyler.com: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 region: da-nang
 verification:
   level: unverified

@@ -2,12 +2,11 @@ id: startup-adapter
 name:
   vi: Adapter
 type: startup
-website: https://adapter.vn/
 description:
   vi: Nền tảng kết nối startup với nhà đầu tư thiên thần, quỹ đầu tư mạo hiểm, nhà cung cấp dịch vụ và đối tác, đồng thời hỗ trợ đơn vị tổ chức sự kiện khởi nghiệp; ra đời năm 2020.
   en: Matchmaking platform linking startups with angel investors, venture capital funds, service providers and partners, also serving startup event organisers; launched in 2020.
 region: da-nang
-website_status: Chặn truy cập tự động, cần kiểm tra tay
+website_status: 'Đã bỏ adapter.vn: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 verification:
   level: unverified
 sources:

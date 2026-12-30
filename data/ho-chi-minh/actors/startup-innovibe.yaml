@@ -9,7 +9,6 @@ sectors:
 - ai
 - edu
 founded: 2025
-website: https://skillverse.vn/
 address: 70/5 Huỳnh Khương An ,Phường An Nhơn,Quận Gò Vấp, TP.HCM
 coordinates:
 - 106.68935
@@ -23,6 +22,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/584
   accessed: '2026-11-22'
+website_status: 'Đã bỏ skillverse.vn: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified
