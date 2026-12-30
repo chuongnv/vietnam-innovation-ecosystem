@@ -1,28 +1,32 @@
 id: company-mark-dealer-platform
 name:
-  vi: "Công ty TNHH Mark Dealer Platform"
+  vi: Công ty TNHH Mark Dealer Platform
 type: company
 sectors:
 - commerce
 website: https://markdealer.com
 description:
-  vi: "Vận hành Mark Dealer, sàn giao dịch nhãn hiệu, sáng chế và bản quyền."
-  en: "Runs Mark Dealer, a marketplace for trademarks, patents and copyrights."
+  vi: Vận hành Mark Dealer, sàn giao dịch nhãn hiệu, sáng chế và bản quyền.
+  en: Runs Mark Dealer, a marketplace for trademarks, patents and copyrights.
 tax_code: '0402301991'
-contact_email: "info@markdealer.com"
+contact_email: info@markdealer.com
 products:
-- name: "Sàn Mark Dealer"
+- name: Sàn Mark Dealer
   summary:
-    vi: "Mua bán nhãn hiệu, sáng chế, bản quyền và nhượng quyền."
-    en: "Marketplace for trademarks, patents, copyrights and franchises."
-- name: "Định giá"
+    vi: Mua bán nhãn hiệu, sáng chế, bản quyền và nhượng quyền.
+    en: Marketplace for trademarks, patents, copyrights and franchises.
+- name: Định giá
   summary:
-    vi: "Định giá tài sản sở hữu trí tuệ."
-    en: "Intellectual property valuation."
+    vi: Định giá tài sản sở hữu trí tuệ.
+    en: Intellectual property valuation.
 region: da-nang
 verification:
   level: source_checked
 sources:
 - Website markdealer.com (12/2026)
-- "Đăng ký doanh nghiệp, mã số thuế 0402301991"
+- Đăng ký doanh nghiệp, mã số thuế 0402301991
+- startupdanang.vn
+- Website chính thức
 source_url: https://markdealer.com
+alt_names:
+- Mark Deler

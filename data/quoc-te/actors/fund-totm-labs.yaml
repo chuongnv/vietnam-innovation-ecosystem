@@ -1,7 +1,7 @@
 id: fund-totm-labs
 name:
   vi: TOTM Labs
-type: fund
+type: support_org
 sectors:
 - ai
 - property

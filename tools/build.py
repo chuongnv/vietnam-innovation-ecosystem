@@ -372,9 +372,12 @@ for a in actors:
                                         **({"name_en": a["name"]["en"]} if a["name"].get("en") else {}), "type": a["type"],
                                         "verification": a["verification"]["level"], "precision": prec}})
 dump("actors.geojson", {"type": "FeatureCollection", "features": features})
-counts = collections.Counter(a["type"] for a in actors)
-stats = {"actors": len(actors), "by_type": counts, "by_region": collections.Counter(a["region"] for a in actors),
-         "by_verification": collections.Counter(a["verification"]["level"] for a in actors),
+# Mọi con số hiển thị trên trang chỉ đếm hồ sơ còn hoạt động (LIVE); hồ sơ đã ngừng vẫn có trang riêng và nằm trong tệp tải về.
+LIVE = [a for a in actors if a.get("status") != "inactive"]
+N_OFF = len(actors) - len(LIVE)
+counts = collections.Counter(a["type"] for a in LIVE)
+stats = {"actors": len(LIVE), "inactive": N_OFF, "records": len(actors), "by_type": counts, "by_region": collections.Counter(a["region"] for a in LIVE),
+         "by_verification": collections.Counter(a["verification"]["level"] for a in LIVE),
          "relations": len(relations), "opportunities": len(opps), "policies": len(policies), "mapped": len(features),
          "built": TODAY}
 dump("stats.json", stats)
@@ -444,10 +447,10 @@ def opp_card(o, compact=False):
 static_rows = "".join(
     f'<li><a href="{SITE_ROOT}{apath(a["id"])}"><span class="nm">{e(a["name"]["vi"])}</span>'
     f'{type_tag(a["type"])}{ver_badge(a["verification"]["level"])}</a></li>'
-    for a in sorted(actors, key=lambda x: x["name"]["vi"].lower()))
+    for a in sorted(LIVE, key=lambda x: x["name"]["vi"].lower()))
 dir_body = f"""
 <div class="wrap page-head dir-head"><h1 data-i18n="nav_dir">Danh bạ</h1>
-<p class="lead" data-vi="{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái. Đường dẫn giữ nguyên bộ lọc, có thể gửi cho người khác." data-en="{len(actors)} organisations, startups, funds, universities and agencies. The link keeps your filters, so you can share it.">{len(actors)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái.</p>
+<p class="lead" data-vi="{len(LIVE)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái. Đường dẫn giữ nguyên bộ lọc, có thể gửi cho người khác." data-en="{len(LIVE)} organisations, startups, funds, universities and agencies. The link keeps your filters, so you can share it.">{len(LIVE)} tổ chức, startup, quỹ, trường và cơ quan trong hệ sinh thái.</p>
 <div class="bigsearch" role="search"><span class="bs-ico" id="bs-ico"></span>
 <label class="sr" for="q" data-i18n="search_ph">Tìm</label>
 <input id="q" type="search" autocomplete="off" data-i18n-ph="search_ph2" placeholder="Tìm theo tên, lĩnh vực, mô tả…" aria-controls="sugg" aria-expanded="false">
@@ -472,15 +475,16 @@ dir_body = f"""
 <button class="btn ghost" id="clear" type="button" data-i18n="f_clear">Xoá bộ lọc</button>
 </div>
 <p class="count" id="count" aria-live="polite"></p>
+<p class="small muted" id="offnote" hidden></p>
 <div id="mapwrap" hidden><div id="mapbox" class="mapbox"></div><p class="small muted" id="mapnote" style="margin-top:8px"></p></div>
 <div id="results"><ul class="rows">{static_rows}</ul></div>
 <nav class="pager" id="pager" aria-label="Phân trang"></nav>
 </div>
 """
-write("danh-ba/index.html", page("Danh bạ", dir_body, "dir", scripts=["map.js", "directory.js"], head=LEAF, desc=f"Danh bạ {len(actors)} startup, quỹ đầu tư, vườn ươm, trường, cơ quan trong hệ sinh thái khởi nghiệp Việt Nam. Lọc theo loại, lĩnh vực, địa phương; xem bản đồ; tải CSV miễn phí."))
+write("danh-ba/index.html", page("Danh bạ", dir_body, "dir", scripts=["map.js", "directory.js"], head=LEAF, desc=f"Danh bạ {len(LIVE)} startup, quỹ đầu tư, vườn ươm, trường, cơ quan trong hệ sinh thái khởi nghiệp Việt Nam. Lọc theo loại, lĩnh vực, địa phương; xem bản đồ; tải CSV miễn phí."))
 
 # ---------- trang từng tác nhân ----------
-VIE_TYPE = {"journal": "Tạp chí khoa học", "research": "Viện, tổ chức KH&CN", "expert": "Chuyên gia", "startup": "Startup", "fund": "Quỹ đầu tư", "incubator": "Vườn ươm", "accelerator": "Chương trình tăng tốc", "space": "Không gian đổi mới sáng tạo", "support_org": "Tổ chức hỗ trợ khởi nghiệp", "university": "Trường, viện", "government": "Cơ quan nhà nước", "company": "Doanh nghiệp", "international": "Đối tác quốc tế", "community": "Cộng đồng", "media": "Truyền thông", "creator": "Dự án sáng tạo"}
+VIE_TYPE = {"journal": "Tạp chí khoa học", "research": "Viện, tổ chức KH&CN", "expert": "Chuyên gia", "startup": "Startup", "fund": "Quỹ đầu tư", "incubator": "Vườn ươm", "accelerator": "Chương trình tăng tốc", "space": "Không gian đổi mới sáng tạo", "support_org": "Tổ chức hỗ trợ khởi nghiệp", "university": "Trường đại học, cao đẳng", "government": "Cơ quan nhà nước", "company": "Doanh nghiệp", "international": "Đối tác quốc tế", "community": "Cộng đồng", "media": "Truyền thông", "creator": "Dự án sáng tạo"}
 # Vùng: 4 thành phố có trang riêng, rồi các tỉnh, thành còn lại trong 34 đơn vị hành chính cấp tỉnh
 # (Nghị quyết 202/2025/QH15), sau cùng là viet-nam (chưa rõ tỉnh hoặc cấp quốc gia) và quoc-te. Thứ tự này là thứ tự bảng thống kê.
 REGION_VI = {"da-nang": "Đà Nẵng", "ho-chi-minh": "TP. Hồ Chí Minh", "ha-noi": "Hà Nội",
@@ -497,7 +501,7 @@ def richness(x):
     return (2 if x.get("logo") else 0) + (2 if (x.get("description") or {}).get("vi") else 0) + (1 if x.get("website") else 0) - (5 if x.get("status") == "inactive" else 0)
 by_sector = collections.defaultdict(list)
 by_region_type = collections.defaultdict(list)
-for x in actors:
+for x in LIVE:
     for s in x.get("sectors") or []:
         by_sector[s].append(x)
     by_region_type[(x["region"], x["type"])].append(x)
@@ -1039,7 +1043,7 @@ def pii_section():
     """Bảng Chỉ số đổi mới sáng tạo cấp địa phương, kèm số hồ sơ đang có để thấy nơi còn thiếu dữ liệu."""
     if not PII:
         return ""
-    n = collections.Counter(a["region"] for a in actors)
+    n = collections.Counter(a["region"] for a in LIVE)
     mx = max(x["score"] for x in PII["provinces"])
     rows = "".join(f'<tr><td>{x["rank"]}</td><td>{e(REGION_VI[x["region"]])}</td><td>{n[x["region"]]}</td><td>{format(x["score"], ".2f").replace(".", ",")}</td>'
                    f'<td><span class="bar-in" style="width:{round(100 * x["score"] / mx)}%"></span></td></tr>' for x in PII["provinces"])
@@ -1059,7 +1063,7 @@ def city_table(active=None):
         rows += (f'<tr{cur}><td>{c["national_rank"]}</td><td><a href="{SITE_ROOT}thanh-pho/{c["id"]}/">{e(c["name"])}</a></td>'
                  f'<td>#{c["global_rank"]} {chg(c.get("rank_change"))}</td><td>#{c.get("regional_rank","–")}</td>'
                  f'<td>{format(c["total_score"], ".3f").replace(".", ",")}</td><td>{str(c["national_share"]).replace(".", ",")}%</td>'
-                 f'<td>{sum(1 for a in actors if a["region"] in CITY_REGIONS.get(c["id"], [c["id"]]))}</td></tr>')
+                 f'<td>{sum(1 for a in LIVE if a["region"] in CITY_REGIONS.get(c["id"], [c["id"]]))}</td></tr>')
     return ('<div class="tbl-wrap"><table class="tbl"><thead><tr><th data-vi="Hạng QG" data-en="National">Hạng QG</th><th data-vi="Thành phố" data-en="City">Thành phố</th>'
             '<th data-vi="Hạng thế giới" data-en="Global rank">Hạng thế giới</th><th data-vi="Hạng Đông Nam Á" data-en="SEA rank">Hạng Đông Nam Á</th>'
             '<th data-vi="Điểm" data-en="Score">Điểm</th><th data-vi="Tỷ trọng QG" data-en="National share">Tỷ trọng QG</th>'
@@ -1260,7 +1264,7 @@ if BENCH:
                   kpi("Vốn đầu tư 2017–2025", "Funding 2017–2025", money(co["funding_2017_2025_usd"])),
                   kpi("Vốn năm 2025", "Funding 2025", money(co["funding_2025_usd"]), f'{co["deals_2025"]} thương vụ'),
                   *([kpi("Chỉ số GII 2026 (WIPO)", "Global Innovation Index 2026", f'#{co["gii_2026"]["rank"]}', f'trên {co["gii_2026"]["of"]} nền kinh tế')] if co.get("gii_2026") else []),
-                  kpi("Tác nhân trong danh bạ", "Actors in this directory", f'{len(actors)}'),
+                  kpi("Tác nhân trong danh bạ", "Actors in this directory", f'{len(LIVE)}'),
                   kpi("Cơ hội đang theo dõi", "Opportunities tracked", f'{len(opps)}')])
     write("thanh-pho/index.html", page("Thành phố", f"""
 <div class="wrap page-head"><p class="crumb small"><span data-vi="Việt Nam" data-en="Vietnam">Việt Nam</span></p>
@@ -1292,7 +1296,7 @@ if BENCH:
 
     for c in BENCH["cities"]:
         regs = CITY_REGIONS.get(c["id"], [c["id"]])
-        acts = [a for a in actors if a["region"] in regs]
+        acts = [a for a in LIVE if a["region"] in regs]
         tc = collections.Counter(a["type"] for a in acts)
         v2 = c.get("verdict")
         mk = collections.defaultdict(str, city_marks(c) if v2 else {})
@@ -1322,7 +1326,7 @@ if BENCH:
         DIR_GROUPS = [("startup", "Startup", "Startups", ["startup"]),
                       ("quy", "Quỹ, nhà đầu tư", "Funds, investors", ["fund"]),
                       ("ho-tro", "Vườn ươm, hỗ trợ", "Incubators, support", ["incubator", "accelerator", "space", "support_org", "community"]),
-                      ("truong-vien", "Trường, viện", "Universities, research", ["university", "research"]),
+                      ("truong-vien", "Trường, viện", "Universities, research", ["university", "research", "journal"]),
                       ("doanh-nghiep", "Doanh nghiệp", "Companies", ["company", "creator"]),
                       ("chuyen-gia", "Chuyên gia", "Experts", ["expert"]),
                       ("co-quan", "Cơ quan, đối tác", "Government, partners", ["government", "international", "media"])]
@@ -1396,10 +1400,10 @@ if BENCH:
 def n_of(types):
     return sum(counts.get(t, 0) for t in types)
 NEEDS = [
-    ("Tôi có ý tưởng và cần nơi bắt đầu", "I have an idea and need a place to start", "Vườn ươm, không gian đổi mới sáng tạo, tổ chức hỗ trợ, chương trình tăng tốc.", "Incubators, innovation spaces, support organisations, accelerators.", ["incubator", "space", "support_org", "accelerator", "community"], "incubator"),
+    ("Tôi có ý tưởng và cần nơi bắt đầu", "I have an idea and need a place to start", "Vườn ươm, không gian đổi mới sáng tạo, tổ chức hỗ trợ, chương trình tăng tốc, cộng đồng.", "Incubators, innovation spaces, support organisations, accelerators, communities.", ["incubator", "space", "support_org", "accelerator", "community"], "incubator"),
     ("Tôi cần vốn", "I need funding", "Quỹ đầu tư mạo hiểm, nhà đầu tư thiên thần, quỹ nhà nước.", "Venture funds, angel investors, public funds.", ["fund"], "fund"),
     ("Tôi tìm đối tác, khách hàng thử nghiệm", "I'm looking for partners and pilot customers", "Startup, doanh nghiệp, đối tác quốc tế.", "Startups, companies, international partners.", ["startup", "company", "international"], "company"),
-    ("Tôi làm nghiên cứu, đào tạo, chính sách", "I work in research, education or policy", "Trường, viện, cơ quan nhà nước và văn bản chính sách.", "Universities, institutes, government and policy documents.", ["university", "government"], "university"),
+    ("Tôi làm nghiên cứu, đào tạo, chính sách", "I work in research, education or policy", "Trường, viện nghiên cứu, tạp chí khoa học, cơ quan nhà nước.", "Universities, research institutes, journals, government bodies.", ["university", "research", "journal", "government"], "university"),
 ]
 needs_html = "".join(
     f'<li><a href="{dir_link(type=",".join(ts))}"><b data-vi="{e(q)}" data-en="{e(qe)}">{e(q)}</b><span>{n_of(ts)}</span>'
@@ -1407,7 +1411,7 @@ needs_html = "".join(
     for q, qe, d, de, ts, _ in NEEDS)
 _mx = max(counts.values())
 index_html = "".join(
-    f'<li><a href="{dir_link(type=t)}"><span data-i18n="t_{t}">{e(VIE_TYPE.get(t, t))}</span><span><i style="width:{max(1, round(100 * n / _mx))}%"></i></span><b>{n}</b></a></li>'
+    f'<li><a href="{dir_link(type=t)}"><span data-i18n="t_{t}">{e(VIE_TYPE.get(t, t))}</span><span><i style="width:{max(0.5, round(100 * n / _mx, 1))}%"></i></span><b>{n}</b></a></li>'
     for t, n in counts.most_common())
 st_rank = {"open": 0, "upcoming": 1, "closed": 2}
 live = sorted([o for o in opps if opp_status(o) in ("open", "upcoming")], key=lambda o: (st_rank[opp_status(o)], o.get("deadline") or o.get("event_date") or ""))
@@ -1417,16 +1421,22 @@ n_open = sum(1 for o in opps if opp_status(o) == "open")
 home_opps = "".join(opp_card(o, compact=True) for o in show)
 city_rows = ""
 for c in BENCH.get("cities", []):
-    n = sum(1 for a in actors if a["region"] in CITY_REGIONS.get(c["id"], [c["id"]]))
+    n = sum(1 for a in LIVE if a["region"] in CITY_REGIONS.get(c["id"], [c["id"]]))
     no = sum(1 for o in opps if o["_region"] in CITY_REGIONS.get(c["id"], [c["id"]]))
     city_rows += f'<tr><td><a href="{SITE_ROOT}thanh-pho/{c["id"]}/">{e(c["name"])}</a></td><td>{n}</td><td>{no}</td><td>{c["global_rank"]}</td></tr>'
-city_rows += (f'<tr><td><a href="{SITE_ROOT}danh-ba/" data-vi="Toàn quốc" data-en="All of Vietnam">Toàn quốc</a></td><td>{len(actors)}</td><td>{len(opps)}</td>'
+city_rows += (f'<tr><td><a href="{SITE_ROOT}danh-ba/" data-vi="Toàn quốc" data-en="All of Vietnam">Toàn quốc</a></td><td>{len(LIVE)}</td><td>{len(opps)}</td>'
               f'<td>{BENCH.get("country", {}).get("global_rank", "–")}</td></tr>')
-feat = sorted([a for a in actors if a["type"] == "startup" and a.get("logo") and (a.get("description") or {}).get("vi") and a.get("status") != "inactive"],
+feat = sorted([a for a in LIVE if a["type"] == "startup" and a.get("logo") and (a.get("description") or {}).get("vi") and a.get("status") != "inactive"],
               key=lambda a: (VER_ORDER.get(a["verification"]["level"], 9), a["name"]["vi"].lower()))[:12]
 feat_html = mini_cards(feat)
 po_html = "".join(f'<li><a href="{SITE_ROOT}chinh-sach/{x["id"].removeprefix("policy-")}/"><b>{e(x["document"])}</b><span>{e(x.get("summary"))}</span></a></li>' for x in policies[:4])
-verified = sum(1 for a in actors if a["verification"]["level"] != "unverified")
+verified = sum(1 for a in LIVE if a["verification"]["level"] != "unverified")
+_n_qt = sum(1 for a in LIVE if a["region"] == "quoc-te")
+_hcm_r = sum(1 for a in LIVE if a["type"] == "research" and a["region"] == "ho-chi-minh")
+note_vi = (f"Đếm hồ sơ đang hoạt động đã đưa vào danh bạ, không phải quy mô thật của hệ sinh thái. {_hcm_r} trong {counts['research']} viện, tổ chức KH&CN là ở TP. Hồ Chí Minh, "
+           f"nơi có danh sách mở của Sở KH&CN. {N_OFF} hồ sơ đã ngừng hoạt động không tính vào đây.")
+note_en = (f"Counts active profiles added to this directory, not the real size of the ecosystem. {_hcm_r} of the {counts['research']} research and S&T organisations are in Ho Chi Minh City, "
+           f"whose Department of Science and Technology publishes an open list. {N_OFF} inactive profiles are left out.")
 home = f"""
 <div class="wrap home-top">
 <section>
@@ -1437,10 +1447,11 @@ home = f"""
 <input id="hq" name="q" type="search" data-i18n-ph="search_ph2" placeholder="Tìm theo tên, lĩnh vực, mô tả…">
 <button class="btn primary" type="submit" data-i18n="search_btn">Tìm</button>
 </form>
-<p class="asof" data-vi="{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}." data-en="{len(actors)} profiles, {verified} checked against a source. Updated {fmt_date(TODAY)}.">{len(actors)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}.</p>
+<p class="asof" data-vi="{len(LIVE)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}." data-en="{len(LIVE)} profiles, {verified} checked against a source. Updated {fmt_date(TODAY)}.">{len(LIVE)} hồ sơ, {verified} đã đối chiếu nguồn. Cập nhật {fmt_date(TODAY)}.</p>
 <h2 class="sr" data-vi="Bắt đầu từ việc bạn cần" data-en="Start from what you need">Bắt đầu từ việc bạn cần</h2><ul class="qa">{needs_html}</ul>
 </section>
-<section><h2 class="sr" data-vi="Số hồ sơ theo loại" data-en="Profiles by type">Số hồ sơ theo loại</h2><ul class="index">{index_html}</ul></section>
+<section><h2 class="index-h" data-vi="Số hồ sơ trong danh bạ, theo loại" data-en="Profiles in this directory, by type">Số hồ sơ trong danh bạ, theo loại</h2><ul class="index">{index_html}</ul>
+<p class="small muted index-note" data-vi="{e(note_vi)}" data-en="{e(note_en)}">{e(note_vi)}</p></section>
 </div>
 <section class="band"><div class="wrap home-2">
 <div><div class="sec-h"><h2 data-vi="Cơ hội" data-en="Opportunities">Cơ hội</h2><a href="{SITE_ROOT}co-hoi/" data-vi="Tất cả {len(opps)} cơ hội" data-en="All {len(opps)} opportunities">Tất cả {len(opps)} cơ hội</a></div>
@@ -1448,7 +1459,7 @@ home = f"""
 {home_opps}</div>
 <div><section><div class="sec-h"><h2 data-vi="Địa phương" data-en="Places">Địa phương</h2><a href="{SITE_ROOT}thanh-pho/" data-vi="So sánh các thành phố" data-en="Compare cities">So sánh các thành phố</a></div>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th data-vi="Hồ sơ" data-en="Profiles">Hồ sơ</th><th data-vi="Cơ hội" data-en="Opportunities">Cơ hội</th><th data-vi="Hạng thế giới" data-en="Global rank">Hạng thế giới</th></tr></thead><tbody>{city_rows}</tbody></table></div>
-<p class="small muted" style="margin-top:8px" data-vi="Hạng thế giới theo StartupBlink 2026." data-en="Global rank from StartupBlink 2026.">Hạng thế giới theo StartupBlink 2026.</p></section>
+<p class="small muted" style="margin-top:8px" data-vi="Hạng thế giới theo StartupBlink 2026. Dòng Toàn quốc gồm cả {_n_qt} hồ sơ tổ chức quốc tế." data-en="Global rank from StartupBlink 2026. The All of Vietnam row includes {_n_qt} international organisations.">Hạng thế giới theo StartupBlink 2026. Dòng Toàn quốc gồm cả {_n_qt} hồ sơ tổ chức quốc tế.</p></section>
 <section><div class="sec-h"><h2 data-vi="Chính sách mới" data-en="New policies">Chính sách mới</h2><a href="{SITE_ROOT}chinh-sach/" data-i18n="all_policies">Tất cả chính sách</a></div>
 <ul class="pol">{po_html}</ul></section></div>
 </div></section>
@@ -1462,13 +1473,13 @@ home = f"""
 <p style="margin-top:16px"><a class="btn primary" href="{SITE_ROOT}danh-ba/" data-vi="Mở danh bạ" data-en="Open the directory">Mở danh bạ</a> <a class="btn ghost" href="https://github.com/{REPO}/issues/new?template=them-hoac-sua-ho-so.yml" data-i18n="add_missing">Thêm hồ sơ còn thiếu</a></p></div>
 </div></section>
 """
-_n_st = sum(1 for a in actors if a["type"] == "startup")
-_n_fund = sum(1 for a in actors if a["type"] == "fund")
-_n_sup = sum(1 for a in actors if a["type"] in ("incubator", "accelerator", "space", "support_org"))
-_n_uni = sum(1 for a in actors if a["type"] in ("university", "research"))
+_n_st = sum(1 for a in LIVE if a["type"] == "startup")
+_n_fund = sum(1 for a in LIVE if a["type"] == "fund")
+_n_sup = sum(1 for a in LIVE if a["type"] in ("incubator", "accelerator", "space", "support_org", "community"))
+_n_uni = sum(1 for a in LIVE if a["type"] in ("university", "research"))
 _n_ev = len([x for x in events if not x.get("_projected")])
 HOME_FAQ = [
- ("Bản đồ hệ sinh thái khởi nghiệp ĐMST Việt Nam là gì?", f"Đây là danh bạ mở, do cộng đồng cập nhật, về hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam: {format(len(actors), ',').replace(',', '.')} hồ sơ gồm {_n_st} startup, {_n_fund} quỹ và nhà đầu tư, {_n_sup} vườn ươm và tổ chức hỗ trợ, {_n_uni} trường, viện. Mỗi hồ sơ ghi nguồn và mức xác minh."),
+ ("Bản đồ hệ sinh thái khởi nghiệp ĐMST Việt Nam là gì?", f"Đây là danh bạ mở, do cộng đồng cập nhật, về hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam: {format(len(LIVE), ',').replace(',', '.')} hồ sơ gồm {_n_st} startup, {_n_fund} quỹ và nhà đầu tư, {_n_sup} vườn ươm và tổ chức hỗ trợ, {_n_uni} trường, viện. Mỗi hồ sơ ghi nguồn và mức xác minh."),
  ("Dữ liệu lấy từ đâu và tin cậy đến mức nào?", "Dữ liệu tổng hợp từ nguồn công khai: Sở KH&CN các địa phương, cổng dữ liệu mở, nền tảng HOIP và SIHUB của TP.HCM, NSSC, danh mục ươm tạo của các vườn ươm, website chính thức của từng tổ chức. Mỗi hồ sơ có một trong bốn mức xác minh, từ chưa đối chiếu đến được tổ chức hoặc đơn vị hỗ trợ xác nhận."),
  ("Bản đồ phủ những địa phương nào?", "Hiện có dữ liệu chi tiết cho TP. Hồ Chí Minh, Hà Nội, Đà Nẵng (gồm khu vực Quảng Nam cũ) và Hải Phòng, cùng các tổ chức cấp quốc gia và quốc tế hoạt động tại Việt Nam. Các tỉnh, thành khác được bổ sung dần qua đóng góp."),
  ("Tôi có thể dùng dữ liệu cho báo cáo, nghiên cứu không?", "Có. Dữ liệu theo giấy phép CC BY 4.0: được dùng, chỉnh sửa, kể cả cho mục đích thương mại, miễn ghi nguồn. Tải CSV, JSON tại trang Dữ liệu; logo, ảnh và phần giới thiệu nguyên văn của bên thứ ba không thuộc giấy phép này."),
@@ -1476,7 +1487,7 @@ HOME_FAQ = [
 ]
 home_faq_html = ('<section class="sec wrap" id="hoi-dap"><h2>Câu hỏi thường gặp</h2>' + "".join(f'<details class="faq"><summary><h3>{e(q)}</h3></summary><p>{e(a)}</p></details>' for q, a in HOME_FAQ) + "</section>")
 home_facts_html = (f'<section class="sec wrap" id="so-lieu"><h2>Số liệu nổi bật</h2><p>Theo <a href="https://www.startupblink.com/startupecosystem/vietnam" rel="noopener">StartupBlink</a>, hệ sinh thái khởi nghiệp Việt Nam xếp hạng 50 thế giới năm 2026; theo <a href="https://www.wipo.int/global_innovation_index/en/" rel="noopener">Chỉ số Đổi mới sáng tạo toàn cầu của WIPO</a>, Việt Nam xếp hạng 43 trên 139 nền kinh tế năm 2026. '
-                   f'Vốn đầu tư mạo hiểm vào Việt Nam năm 2025 đạt 509 triệu USD qua 103 thương vụ (VPCA, NIC, Do Ventures). Danh bạ hiện có {len(actors)} hồ sơ, {_n_st} startup, {_n_fund} quỹ, {_n_sup} tổ chức hỗ trợ và {_n_ev} sự kiện; nguồn gồm <a href="https://hoip.sihub.gov.vn/" rel="noopener">HOIP</a>, <a href="https://nssc.gov.vn/" rel="noopener">NSSC</a>, <a href="https://opendata.hochiminhcity.gov.vn/" rel="noopener">Cổng dữ liệu mở TP.HCM</a>, <a href="https://congdulieu.vn/" rel="noopener">Cổng dữ liệu Đà Nẵng</a>.</p>'
+                   f'Vốn đầu tư mạo hiểm vào Việt Nam năm 2025 đạt 509 triệu USD qua 103 thương vụ (VPCA, NIC, Do Ventures). Danh bạ hiện có {len(LIVE)} hồ sơ, {_n_st} startup, {_n_fund} quỹ, {_n_sup} tổ chức hỗ trợ và {_n_ev} sự kiện; nguồn gồm <a href="https://hoip.sihub.gov.vn/" rel="noopener">HOIP</a>, <a href="https://nssc.gov.vn/" rel="noopener">NSSC</a>, <a href="https://opendata.hochiminhcity.gov.vn/" rel="noopener">Cổng dữ liệu mở TP.HCM</a>, <a href="https://congdulieu.vn/" rel="noopener">Cổng dữ liệu Đà Nẵng</a>.</p>'
                    f'<p class="small muted">Cập nhật lần cuối: <time datetime="{TODAY}">{fmt_date(TODAY)}</time>. Biên soạn: Nguyễn Văn Chương và cộng đồng đóng góp.</p></section>')
 home = home.replace('</div></section>\n', '</div></section>\n', 1) + home_facts_html + home_faq_html
 home_faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HOME_FAQ]}
@@ -1564,7 +1575,7 @@ TYPE_PAGES = [
     ("startup", ["startup"], "Startup", "Startups", "Startup đổi mới sáng tạo tại Việt Nam, từ dự án sinh viên đến doanh nghiệp đã gọi vốn.", "Innovative startups in Vietnam, from student projects to funded companies."),
     ("quy-dau-tu", ["fund"], "Quỹ đầu tư, nhà đầu tư", "Funds and investors", "Quỹ đầu tư mạo hiểm, quỹ đầu tư thiên thần, quỹ nhà nước và quỹ doanh nghiệp đầu tư vào startup Việt Nam.", "Venture, angel, public and corporate funds investing in Vietnamese startups."),
     ("ho-tro-khoi-nghiep", ["incubator", "accelerator", "space", "support_org", "community"], "Tổ chức hỗ trợ khởi nghiệp", "Startup support organisations", "Vườn ươm, chương trình tăng tốc, không gian đổi mới sáng tạo, cộng đồng và tổ chức hỗ trợ khởi nghiệp.", "Incubators, accelerators, innovation spaces, communities and support organisations."),
-    ("truong-vien", ["university"], "Trường, viện", "Universities and institutes", "Trường đại học, cao đẳng, viện nghiên cứu và trung tâm khởi nghiệp trong trường.", "Universities, colleges, research institutes and campus startup centres."),
+    ("truong-vien", ["university"], "Trường đại học, cao đẳng", "Universities and colleges", "Trường đại học, học viện, cao đẳng và trung cấp trong hệ sinh thái.", "Universities, academies, colleges and vocational schools in the ecosystem."),
     ("co-quan-nha-nuoc", ["government"], "Cơ quan nhà nước", "Government bodies", "Cơ quan quản lý, đơn vị sự nghiệp và trung tâm đổi mới sáng tạo của nhà nước.", "Public agencies, public service units and state innovation centres."),
     ("doanh-nghiep", ["company"], "Doanh nghiệp", "Companies", "Doanh nghiệp công nghệ, doanh nghiệp lớn và đối tác thương mại làm việc với startup.", "Technology firms, corporates and commercial partners working with startups."),
     ("doi-tac-quoc-te", ["international"], "Đối tác quốc tế", "International partners", "Tổ chức quốc tế, cơ quan phát triển và đối tác nước ngoài hoạt động trong hệ sinh thái Việt Nam.", "International organisations, development agencies and foreign partners active in Vietnam."),
@@ -1574,7 +1585,7 @@ TYPE_PAGES = [
     ("du-an-sang-tao", ["creator"], "Dự án sáng tạo", "Creative projects", "Dự án sáng tạo cộng đồng, chủ yếu từ chương trình Bản lĩnh xứ Quảng.", "Community creative projects, mostly from the Ban linh xu Quang programme."),
 ]
 for slug, ts, t, te, i, ie in TYPE_PAGES:
-    xs = [a for a in actors if a["type"] in ts]
+    xs = [a for a in LIVE if a["type"] in ts]
     if xs:
         landing(f"danh-ba/{slug}/index.html", t, te, i, ie, xs, {"type": ",".join(ts)},
                 desc=f"{len(xs)} {t.lower()} trong danh bạ mở hệ sinh thái khởi nghiệp Việt Nam. {i}")
@@ -1621,7 +1632,7 @@ for k, vi, en, _ in SECTORS:
                      + "".join(opp_card(o, compact=True) for o in sopps[:6]) + "</div></section>")
         landing(f"linh-vuc/{k}/index.html", vi, en, iv, ie, xs, {"sector": k}, extra=extra,
                 desc=f"{len(xs)} startup, doanh nghiệp, quỹ lĩnh vực {vi.lower()} tại Việt Nam: {iv}")
-unclassified = sum(1 for a in actors if a["type"] in ("startup", "company", "fund", "creator") and not a.get("sectors"))
+unclassified = sum(1 for a in LIVE if a["type"] in ("startup", "company", "fund", "creator") and not a.get("sectors"))
 write("linh-vuc/index.html", page("Lĩnh vực", f"""
 <div class="wrap page-head"><h1 data-vi="Lĩnh vực" data-en="Sectors">Lĩnh vực</h1>
 <p class="lead" data-vi="13 lĩnh vực của startup, doanh nghiệp và quỹ trong danh bạ. Lĩnh vực do tổ chức tự chọn; một số hồ sơ đang mang gợi ý tự động chờ xác nhận." data-en="13 sectors across startups, companies and funds. Organisations choose their own sectors; some profiles still carry automatic suggestions awaiting confirmation.">13 lĩnh vực của startup, doanh nghiệp và quỹ trong danh bạ.</p></div>
@@ -1720,16 +1731,16 @@ open(os.path.join(OUT, "data", "actors.csv"), "w", encoding="utf-8-sig", newline
 def pct(n, d): return f"{round(100 * n / d) if d else 0}%"
 q_rows = ""
 for r in REGION_VI:
-    xs = [a for a in actors if a["region"] == r]
+    xs = [a for a in LIVE if a["region"] == r]
     if not xs: continue
     n = len(xs)
     q_rows += (f'<tr><td>{REG_L(r)}</td><td>{n}</td><td>{pct(sum(1 for a in xs if a.get("logo")), n)}</td><td>{pct(sum(1 for a in xs if (a.get("description") or {}).get("vi")), n)}</td>'
                f'<td>{pct(sum(1 for a in xs if a.get("website")), n)}</td><td>{pct(sum(1 for a in xs if a.get("linkedin")), n)}</td><td>{pct(sum(1 for a in xs if a.get("sectors")), n)}</td>'
                f'<td>{pct(sum(1 for a in xs if a.get("coordinates") or a.get("place")), n)}</td><td>{pct(sum(1 for a in xs if a["verification"]["level"] != "unverified"), n)}</td></tr>')
-N = len(actors)
-q_rows += (f'<tr class="cur"><td data-vi="Tổng" data-en="Total">Tổng</td><td>{N}</td><td>{pct(sum(1 for a in actors if a.get("logo")), N)}</td><td>{pct(sum(1 for a in actors if (a.get("description") or {}).get("vi")), N)}</td>'
-           f'<td>{pct(sum(1 for a in actors if a.get("website")), N)}</td><td>{pct(sum(1 for a in actors if a.get("linkedin")), N)}</td><td>{pct(sum(1 for a in actors if a.get("sectors")), N)}</td>'
-           f'<td>{pct(sum(1 for a in actors if a.get("coordinates") or a.get("place")), N)}</td><td>{pct(sum(1 for a in actors if a["verification"]["level"] != "unverified"), N)}</td></tr>')
+N = len(LIVE)
+q_rows += (f'<tr class="cur"><td data-vi="Tổng" data-en="Total">Tổng</td><td>{N}</td><td>{pct(sum(1 for a in LIVE if a.get("logo")), N)}</td><td>{pct(sum(1 for a in LIVE if (a.get("description") or {}).get("vi")), N)}</td>'
+           f'<td>{pct(sum(1 for a in LIVE if a.get("website")), N)}</td><td>{pct(sum(1 for a in LIVE if a.get("linkedin")), N)}</td><td>{pct(sum(1 for a in LIVE if a.get("sectors")), N)}</td>'
+           f'<td>{pct(sum(1 for a in LIVE if a.get("coordinates") or a.get("place")), N)}</td><td>{pct(sum(1 for a in LIVE if a["verification"]["level"] != "unverified"), N)}</td></tr>')
 files = [("actors.csv", "Toàn bộ tác nhân, CSV (mở bằng Excel)", "All actors, CSV"), ("actors.json", "Toàn bộ tác nhân, JSON", "All actors, JSON"),
          ("actors.geojson", "Tác nhân có tọa độ, GeoJSON", "Actors with coordinates, GeoJSON"), ("opportunities.json", "Cơ hội, JSON", "Opportunities, JSON"),
          ("relations.json", "Quan hệ giữa tác nhân, JSON", "Relations, JSON"), ("sectors.json", "Danh mục lĩnh vực, JSON", "Sector list, JSON"), ("stats.json", "Số liệu tổng hợp, JSON", "Summary statistics, JSON")]
@@ -1742,6 +1753,7 @@ write("du-lieu/index.html", page("Dữ liệu", f"""
 <p class="small muted" style="margin-top:10px" data-vi="Muốn một phần dữ liệu? Lọc trong Danh bạ rồi bấm Tải CSV. Các tệp JSON được cập nhật mỗi lần dữ liệu thay đổi và có thể đọc trực tiếp từ ứng dụng khác." data-en="Need a subset? Filter the directory and press Download CSV. JSON files update with every data change and can be read directly by other apps.">Muốn một phần dữ liệu? Lọc trong Danh bạ rồi bấm Tải CSV.</p></section>
 <section class="sec"><h2 data-vi="Chất lượng dữ liệu" data-en="Data quality">Chất lượng dữ liệu</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th data-vi="Địa phương" data-en="Place">Địa phương</th><th data-vi="Hồ sơ" data-en="Profiles">Hồ sơ</th><th>Logo</th><th data-vi="Mô tả" data-en="Description">Mô tả</th><th>Website</th><th>LinkedIn</th><th data-vi="Lĩnh vực" data-en="Sector">Lĩnh vực</th><th data-vi="Vị trí" data-en="Location">Vị trí</th><th data-vi="Đã xác minh" data-en="Verified">Đã xác minh</th></tr></thead><tbody>{q_rows}</tbody></table></div>
+<p class="small muted" style="margin-top:10px" data-vi="Bảng chỉ đếm hồ sơ đang hoạt động; tệp tải về có thêm {N_OFF} hồ sơ đã ngừng, ghi inactive ở cột status." data-en="The table counts active profiles only; the downloads also contain {N_OFF} inactive profiles, marked inactive in the status column.">Bảng chỉ đếm hồ sơ đang hoạt động; tệp tải về có thêm {N_OFF} hồ sơ đã ngừng, ghi inactive ở cột status.</p>
 <p class="small muted" style="margin-top:10px" data-vi="Cập nhật {TODAY}. Cách tính mức xác minh xem ở trang Phương pháp." data-en="Updated {TODAY}. See Methodology for verification levels.">Cập nhật {TODAY}. Cách tính mức xác minh xem ở trang <a href="{SITE_ROOT}gioi-thieu/phuong-phap/">Phương pháp</a>.</p></section>
 <section class="sec"><h2 data-vi="Cấu trúc và giấy phép" data-en="Structure and licence">Cấu trúc và giấy phép</h2>
 <ul class="list-plain"><li><a href="https://github.com/{REPO}/blob/main/docs/data-model.md" data-vi="Mô hình dữ liệu: các trường và ý nghĩa" data-en="Data model: fields and meaning">Mô hình dữ liệu: các trường và ý nghĩa</a></li>
@@ -1749,9 +1761,9 @@ write("du-lieu/index.html", page("Dữ liệu", f"""
 <li><a href="https://github.com/{REPO}/blob/main/data/LICENSE.md" data-vi="Giấy phép dữ liệu CC BY 4.0 và cách ghi nguồn" data-en="CC BY 4.0 data licence and attribution">Giấy phép dữ liệu CC BY 4.0 và cách ghi nguồn</a></li>
 <li><a href="https://github.com/{REPO}/blob/main/logos/README.md" data-vi="Logo là nhãn hiệu của tổ chức, không thuộc CC BY" data-en="Logos are trademarks, not CC BY">Logo là nhãn hiệu của tổ chức, không thuộc CC BY</a></li>
 <li><a href="https://github.com/{REPO}/commits/main/data" data-vi="Lịch sử thay đổi dữ liệu" data-en="Data change history">Lịch sử thay đổi dữ liệu</a></li></ul></section>
-</div>""", "data", desc=f"Tải miễn phí dữ liệu {len(actors)} tác nhân, {len(opps)} cơ hội trong hệ sinh thái khởi nghiệp Việt Nam: CSV, JSON, GeoJSON, giấy phép CC BY 4.0, kèm số liệu chất lượng dữ liệu.",
+</div>""", "data", desc=f"Tải miễn phí dữ liệu {len(LIVE)} tác nhân, {len(opps)} cơ hội trong hệ sinh thái khởi nghiệp Việt Nam: CSV, JSON, GeoJSON, giấy phép CC BY 4.0, kèm số liệu chất lượng dữ liệu.",
       head='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Dataset", "name": BRAND + " – dữ liệu mở",
-            "description": f"{len(actors)} hồ sơ startup, quỹ, vườn ươm, trường, viện, cơ quan và {len(opps)} cơ hội trong hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam; mỗi hồ sơ ghi nguồn và mức xác minh.",
+            "description": f"{len(LIVE)} hồ sơ startup, quỹ, vườn ươm, trường, viện, cơ quan và {len(opps)} cơ hội trong hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam; mỗi hồ sơ ghi nguồn và mức xác minh.",
             "url": f"{SITE_URL}/du-lieu/", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True, "creator": PUBLISHER, "author": AUTHOR,
             "dateModified": TODAY, "inLanguage": "vi", "spatialCoverage": {"@type": "Place", "name": "Việt Nam"}, "keywords": ["khởi nghiệp", "đổi mới sáng tạo", "startup", "Việt Nam", "vườn ươm", "quỹ đầu tư"],
             "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE_URL}/data/actors.csv"},
@@ -1760,14 +1772,14 @@ write("du-lieu/index.html", page("Dữ liệu", f"""
 # ---- giới thiệu ----
 def info_page(path, title, title_en, html_body, desc):
     write(path, page(title, f'<div class="wrap page-head"><h1 data-vi="{e(title)}" data-en="{e(title_en)}">{e(title)}</h1></div><div class="wrap prose" style="padding-bottom:72px">{html_body}</div>', "", desc=desc))
-src_counts = collections.Counter(s.split(" (")[0] for a in actors for s in a["sources"])
+src_counts = collections.Counter(s.split(" (")[0] for a in LIVE for s in a["sources"])
 src_list = "".join(f"<li>{e(s)} <span class='muted small'>({n} hồ sơ)</span></li>" for s, n in src_counts.most_common(12))
 info_page("gioi-thieu/index.html", "Giới thiệu", "About", f"""
 <p class="lead">Bản đồ hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam là danh bạ mở, do cộng đồng cùng cập nhật: ai đang làm gì, ở đâu, và cơ hội nào đang mở cho startup.</p>
 <h2>Vì sao có bản đồ này</h2>
 <p>Thông tin về hệ sinh thái nằm rải rác ở trang của từng tổ chức, bài báo, danh sách sự kiện và báo cáo trả phí. Bản đồ gom lại thành một chỗ, ghi rõ nguồn từng dòng, và cho phép tải về miễn phí để ai cũng dùng được: founder tìm nơi hỗ trợ và vốn, nhà đầu tư tìm dự án, cơ quan nhà nước và nhà nghiên cứu nhìn toàn cảnh.</p>
 <h2>Hiện có gì</h2>
-<p>{len(actors)} tác nhân (startup, quỹ, vườn ươm, trường, cơ quan, doanh nghiệp, đối tác quốc tế), {len(opps)} cơ hội và {len(policies)} văn bản chính sách. Dữ liệu bắt đầu từ Đà Nẵng và đang mở rộng ra TP.HCM, Hà Nội, Hải Phòng.</p>
+<p>{len(LIVE)} tác nhân (startup, quỹ, vườn ươm, trường, cơ quan, doanh nghiệp, đối tác quốc tế), {len(opps)} cơ hội và {len(policies)} văn bản chính sách. Dữ liệu bắt đầu từ Đà Nẵng và đang mở rộng ra TP.HCM, Hà Nội, Hải Phòng.</p>
 <h2>Nguồn dữ liệu chính</h2><ul>{src_list}</ul>
 <p>Mỗi hồ sơ ghi nguồn riêng. Cách chọn và kiểm tra nguồn xem ở trang <a href="{SITE_ROOT}gioi-thieu/phuong-phap/">Phương pháp</a>.</p>
 <h2>Ai vận hành</h2>
@@ -2072,6 +2084,11 @@ for _a in actors:
             f'<meta http-equiv="refresh" content="0; url={new}"></head><body><a href="{new}">{e(_a["name"]["vi"])}</a></body></html>')
     os.makedirs(os.path.join(OUT, "a", _a["id"]), exist_ok=True)
     open(os.path.join(OUT, "a", _a["id"], "index.html"), "w", encoding="utf-8").write(stub)
+# Hồ sơ đã gộp: đường dẫn cũ dẫn về hồ sơ còn lại
+for _m in csv.DictReader(open(os.path.join(ROOT, "data", "merged-ids.csv"), encoding="utf-8")):
+    _new = f"{SITE_ROOT}{apath(_m['new_id'])}"
+    assert _m["old_path"] != apath(_m["new_id"]), f"{_m['old_id']}: chuyển hướng về chính nó"
+    _redir += [f"/{_m['old_path']} {_new} 301", f"/a/{_m['old_id']}/ {_new} 301"]
 _redir += ([] if ENABLE_ECOSYSTEM_MAPS else ["/ban-do-he-sinh-thai/* /thanh-pho/ 302"]) + ["/a/:id /a/:id/ 301", "/startup/ /danh-ba/startup/ 302", "/to-chuc/ /danh-ba/ 302", "/chuyen-gia/ /danh-ba/chuyen-gia/ 302"]
 assert sum(1 for r in _redir if r and not r.startswith("#")) < 100, "_redirects quá nhiều quy tắc"
 open(os.path.join(OUT, "_redirects"), "w", encoding="utf-8").write("\n".join(_redir) + "\n")
@@ -2587,7 +2604,7 @@ if os.path.exists(_vcp):
     pipe_html = ('<div class="tbl-wrap"><table class="tbl vc-pipe"><thead><tr><th>Mắt xích</th><th>2025</th><th>Thay đổi</th><th>Hoạt động</th><th>Tín hiệu</th><th>Đánh giá</th></tr></thead><tbody>'
                  + "".join(f'<tr><td><b>{e(p["stage"])}</b></td><td>{e(p["value"])}</td><td>{e(p["change"])}</td><td>{e(p["deals"])}</td><td>{e(p["signal"])}</td><td><span class="ev-badge {"up" if p["status"] == "Đúng hướng" else "live"}">{e(p["status"])}</span></td></tr>' for p in pipe)
                  + '</tbody></table></div><p class="vc-src">Nguồn: VPCA, NIC, Do Ventures, BCG</p>') if pipe else ""
-    funds = [a for a in actors if a["type"] == "fund" and a.get("status") != "inactive"]
+    funds = [a for a in LIVE if a["type"] == "fund" and a.get("status") != "inactive"]
     vn_funds = sorted([a for a in funds if a["region"] not in ("quoc-te",)], key=lambda a: (-richness(a), a["name"]["vi"].lower()))[:12]
     srcs = "".join(f'<li><b>{e(v["title"])}</b> · {e(v["by"])}, {e(v["date"])}' + (f' · <a href="{e(v["url"])}" rel="noopener" target="_blank">Trang báo cáo</a>' if v.get("url") else "") + '</li>' for v in S.values())
     prov = VC.get("provinces") or []
@@ -2842,7 +2859,7 @@ WHEELS = [("viet-nam", "Việt Nam", None), ("ho-chi-minh", "TP. Hồ Chí Minh"
 wh_tabs, wh_panes = "", ""
 if ENABLE_ECOSYSTEM_MAPS: os.makedirs(os.path.join(OUT, "ban-do-he-sinh-thai"), exist_ok=True)
 for k, (wid, wname, regs) in enumerate(WHEELS):
-    pool = [a for a in actors if (regs is None and a["region"] != "quoc-te") or (regs and a["region"] in regs)]
+    pool = [a for a in LIVE if (regs is None and a["region"] != "quoc-te") or (regs and a["region"] in regs)]
     sub = f"Bản đồ hệ sinh thái khởi nghiệp đổi mới sáng tạo · innovation.invietnam.vn · {fmt_date(TODAY)}"
     svg, counts, nst = wheel_svg(pool, f"HỆ SINH THÁI KHỞI NGHIỆP ĐMST {wname.upper()} 2026", sub)
     svg_abs, _, _ = wheel_svg(pool, f"HỆ SINH THÁI KHỞI NGHIỆP ĐMST {wname.upper()} 2026", sub, absolute=True)
@@ -2942,7 +2959,7 @@ def helix_svg(pool, title, sub, absolute=False):
     return "\n".join(out)
 th_tabs, th_panes = "", ""
 for k, (wid, wname, regs) in enumerate(WHEELS):
-    pool = [a for a in actors if (regs is None and a["region"] != "quoc-te") or (regs and a["region"] in regs)]
+    pool = [a for a in LIVE if (regs is None and a["region"] != "quoc-te") or (regs and a["region"] in regs)]
     t = f"MÔ HÌNH TRIPLE HELIX · {wname.upper()} 2026"; sub = "Chính quyền – Trường, viện – Doanh nghiệp · innovation.invietnam.vn"
     svg = helix_svg(pool, t, sub)
     if ENABLE_ECOSYSTEM_MAPS: open(os.path.join(OUT, "ban-do-he-sinh-thai", f"triple-helix-{wid}.svg"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + helix_svg(pool, t, sub, absolute=True))
@@ -3049,11 +3066,11 @@ open(os.path.join(OUT, "_headers"), "w").write("""/*
   Content-Type: text/plain; charset=utf-8
 """)
 # ---------- llms.txt, llms-full.txt ----------
-_tc = collections.Counter(a["type"] for a in actors)
-_reg = collections.Counter(a["region"] for a in actors)
+_tc = collections.Counter(a["type"] for a in LIVE)
+_reg = collections.Counter(a["region"] for a in LIVE)
 _llms = f"""# {BRAND}
 
-> Danh bạ mở, do cộng đồng cập nhật, về hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam: {format(len(actors), ',').replace(',', '.')} hồ sơ (startup, quỹ, vườn ươm, trường, viện, cơ quan nhà nước, chuyên gia), sự kiện, cơ hội gọi vốn, cuộc thi và chính sách tại TP.HCM, Hà Nội, Đà Nẵng, Hải Phòng. Dữ liệu theo giấy phép CC BY 4.0, mỗi hồ sơ ghi nguồn và mức xác minh. Cập nhật {fmt_date(TODAY)}.
+> Danh bạ mở, do cộng đồng cập nhật, về hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam: {format(len(LIVE), ',').replace(',', '.')} hồ sơ (startup, quỹ, vườn ươm, trường, viện, cơ quan nhà nước, chuyên gia), sự kiện, cơ hội gọi vốn, cuộc thi và chính sách tại TP.HCM, Hà Nội, Đà Nẵng, Hải Phòng. Dữ liệu theo giấy phép CC BY 4.0, mỗi hồ sơ ghi nguồn và mức xác minh. Cập nhật {fmt_date(TODAY)}.
 
 Người khởi xướng, điều phối: Nguyễn Văn Chương (Chuong Nguyen), Đà Nẵng. Mã nguồn và dữ liệu: https://github.com/{REPO}
 
@@ -3091,7 +3108,7 @@ _full.append("\n## Sự kiện sắp tới\n" + "".join(f"- {fmt_date(x['start']
 
 # ---------- tài liệu cho trợ lý AI, công cụ, con người ----------
 _desc_pages = [
- ("Danh bạ", "danh-ba/", f"Tìm kiếm tức thì {len(actors)} hồ sơ; lọc theo loại tổ chức, 13 lĩnh vực, địa phương và mức xác minh; xem dạng thẻ, danh sách hoặc bản đồ; tải CSV đúng phần đã lọc."),
+ ("Danh bạ", "danh-ba/", f"Tìm kiếm tức thì {len(LIVE)} hồ sơ; lọc theo loại tổ chức, 13 lĩnh vực, địa phương và mức xác minh; xem dạng thẻ, danh sách hoặc bản đồ; tải CSV đúng phần đã lọc."),
  ("Địa phương", "thanh-pho/", "Tổng quan Việt Nam và từng thành phố: xếp hạng StartupBlink và Startup Genome, Chỉ số Đổi mới sáng tạo toàn cầu, vốn đầu tư theo năm, mục Tình hình theo chủ đề có ghi nguồn, danh bạ theo nhóm, sự kiện và cơ hội."),
  ("Lĩnh vực", "linh-vuc/", "13 lĩnh vực (AI, fintech, Web3, thương mại, nông nghiệp và thực phẩm, y tế, giáo dục, du lịch, khí hậu, công nghệ sâu, di chuyển, marketing, bất động sản) với số tổ chức và hồ sơ tiêu biểu."),
  ("Bản đồ thị trường AI Việt Nam", "ban-do-ai/", "Doanh nghiệp AI xếp theo tầng công nghệ và ngành ứng dụng, đặt cạnh xu hướng từ 618 bản đồ thị trường AI toàn cầu, kèm thư viện tra cứu."),
@@ -3127,7 +3144,7 @@ _md = f"""# {BRAND}
 Cập nhật: {TODAY}. Biên soạn: Nguyễn Văn Chương và cộng đồng đóng góp. Giấy phép dữ liệu: CC BY 4.0.
 
 ## Số liệu
-- Hồ sơ: {len(actors)} (startup {_n_st}, quỹ {_n_fund}, tổ chức hỗ trợ {_n_sup}, trường và viện {_n_uni})
+- Hồ sơ: {len(LIVE)} (startup {_n_st}, quỹ {_n_fund}, tổ chức hỗ trợ {_n_sup}, trường và viện {_n_uni})
 - Sự kiện: {_n_ev}; cơ hội: {len(opps)}
 - Việt Nam: hạng 50 thế giới (StartupBlink 2026), hạng 43/139 (WIPO GII 2026), vốn mạo hiểm 2025: 509 triệu USD (VPCA)
 
@@ -3162,7 +3179,7 @@ json.dump({"name": BRAND, "short_name": "Hệ sinh thái ĐMST", "start_url": "/
 os.makedirs(os.path.join(OUT, ".well-known"), exist_ok=True); os.makedirs(os.path.join(OUT, "ai"), exist_ok=True)
 _summary = {"name": BRAND, "description": SITE_DESC, "url": f"{SITE_URL}/", "language": ["vi", "en"], "license": "https://creativecommons.org/licenses/by/4.0/",
             "updated": TODAY, "publisher": BRAND, "founder": "Nguyễn Văn Chương (Chuong Nguyen)", "source_code": f"https://github.com/{REPO}",
-            "counts": {"profiles": len(actors), "startups": _n_st, "funds": _n_fund, "support_orgs": _n_sup, "universities_research": _n_uni, "events": _n_ev, "opportunities": len(opps)},
+            "counts": {"profiles": len(LIVE), "startups": _n_st, "funds": _n_fund, "support_orgs": _n_sup, "universities_research": _n_uni, "events": _n_ev, "opportunities": len(opps)},
             "llms_txt": f"{SITE_URL}/llms.txt", "llms_full_txt": f"{SITE_URL}/llms-full.txt", "markdown": f"{SITE_URL}/index.md", "feed": f"{SITE_URL}/feed.xml",
             "data": {"actors_json": f"{SITE_URL}/data/actors.json", "actors_csv": f"{SITE_URL}/data/actors.csv", "events_json": f"{SITE_URL}/data/events.json", "stats_json": f"{SITE_URL}/data/stats.json"}}
 json.dump(_summary, open(os.path.join(OUT, "ai", "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

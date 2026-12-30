@@ -1,0 +1,21 @@
+id: fund-mexc-ventures
+name:
+  vi: MEXC Ventures
+type: fund
+categories:
+- Quỹ đầu tư
+- Quỹ, nhà đầu tư
+website: https://www.mexc.com/ventures
+description:
+  vi: Quỹ đầu tư của sàn MEXC vào hạ tầng và hệ sinh thái tài sản mã hóa.
+  en: Investment fund of the MEXC exchange, investing in crypto asset infrastructure and ecosystem.
+region: quoc-te
+verification:
+  level: source_checked
+sources:
+- Bản đồ hệ sinh thái
+- startupdanang.vn
+- indanang.vn
+- Cổng dịch vụ dữ liệu Đà Nẵng – DAVAS 2026 (Sở KH&CN, 26/06/2026)
+source_url: https://startupdanang.vn/mexc-ventures
+legacy_id: d37
