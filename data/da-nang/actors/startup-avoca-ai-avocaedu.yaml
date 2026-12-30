@@ -10,8 +10,7 @@ categories:
 sectors:
 - ai
 - edu
-website: https://avocaapp.com/
-website_status: avocaapp.com lỗi DNS, chưa kết luận (12/2026)
+website_status: 'Đã bỏ avocaapp.com: lỗi DNS ở cả hai lần kiểm tra (12/2026)'
 address: 25 Xuan Tam, Đà Nẵng
 coordinates:
 - 108.21577

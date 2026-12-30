@@ -2,11 +2,10 @@ id: company-tovchain
 name:
   vi: TOVchain
 type: company
-website: https://tovchain.vn/
 description:
   vi: Đối tác của Swiss EP Việt Nam.
   en: A partner of Swiss EP Vietnam.
-website_status: tovchain.vn chuyển hướng sang a-star.group (12/2026)
+website_status: 'Đã bỏ tovchain.vn: chuyển hướng sang a-star.group, trang của A-Star Group (12/2026)'
 region: ha-noi
 verification:
   level: source_checked

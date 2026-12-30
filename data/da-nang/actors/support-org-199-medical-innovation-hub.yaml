@@ -8,7 +8,6 @@ type: support_org
 categories:
 - Tổ chức hỗ trợ
 - Trung tâm ĐMST y tế
-website: https://199mih.vn
 linkedin: https://www.linkedin.com/company/199mih
 address: 216 Nguyễn Công Trứ, Đà Nẵng
 coordinates:
@@ -19,7 +18,7 @@ description:
   vi: Y tế số, dược, khởi nghiệp y khoa.
   en: Digital health, pharmaceuticals, medical startups.
 region: da-nang
-website_status: 199mih.vn trả lỗi 404 (12/2026)
+website_status: 'Đã bỏ 199mih.vn: trả lỗi 404 ở cả hai lần kiểm tra (12/2026)'
 verification:
   level: source_checked
 sources:

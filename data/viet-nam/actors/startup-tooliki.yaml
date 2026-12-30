@@ -2,8 +2,7 @@ id: startup-tooliki
 name:
   vi: Tooliki
 type: startup
-website: https://tooliki.com/
-website_status: Không truy cập được, máy chủ từ chối kết nối (11/2026)
+website_status: 'Đã bỏ tooliki.com: không truy cập được ở cả hai lần kiểm tra (12/2026)'
 region: viet-nam
 verification:
   level: unverified

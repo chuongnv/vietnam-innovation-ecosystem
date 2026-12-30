@@ -4,7 +4,6 @@ name:
 type: university
 categories:
 - Viện, trường
-website: https://cdytqn.edu.vn/
 address: Số 49 Nguyễn Du - Tam Kỳ- Quảng Nam
 coordinates:
 - 108.477058
@@ -13,6 +12,7 @@ coordinates_source: OpenStreetMap Nominatim 11/2026, tuyến đường
 description:
   vi: Trường cao đẳng y tế công lập của tỉnh Quảng Nam (cũ), đặt tại Tam Kỳ, đào tạo nhân lực ngành sức khỏe như điều dưỡng ở trình độ cao đẳng, trung cấp.
   en: Public medical college of former Quang Nam province, located in Tam Ky, training health workers such as nurses at college and intermediate levels.
+website_status: 'Đã bỏ cdytqn.edu.vn: chứng chỉ SSL không hợp lệ, không xem được nội dung (12/2026)'
 region: da-nang
 verification:
   level: unverified
