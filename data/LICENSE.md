@@ -24,6 +24,8 @@ Trường `description_source` chứa phần tự giới thiệu nguyên văn c�
 
 Ảnh thành phố trong `photos/thanh-pho/` là bản cắt khung và in một màu từ ảnh có giấy phép mở trên Wikimedia Commons. Tác giả, giấy phép và liên kết gốc của từng ảnh ghi ở `data/city-themes.yaml`; ảnh gốc theo giấy phép CC BY-SA thì bản chỉnh cũng theo giấy phép đó.
 
+Hình trong `photos/da-nang/` (phối cảnh Không gian đổi mới sáng tạo, bản đồ mạng lưới quốc tế) lấy từ tài liệu trình bày của Trung tâm Đổi mới sáng tạo Đà Nẵng tại ASOCIO 2026, thuộc quyền của Trung tâm, **không** thuộc CC BY 4.0.
+
 ## Dữ liệu Cledara (bản đồ chi tiêu AI)
 
 Tệp `benchmarks/cledara-ai-market-map.json` là dữ liệu của **Cledara Research** (https://data.cledara.com/ai-market-map), theo giấy phép **CC BY-NC 4.0**: được dùng lại có ghi nguồn, không dùng cho mục đích thương mại. Tệp này **không** thuộc giấy phép CC BY 4.0 của dự án.

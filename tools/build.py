@@ -1142,6 +1142,50 @@ def sgen_section(active=None):
                  f"Factor scores run from 1 to 10. Weights in the emerging list: {w_en}. From rank 21 Startup Genome publishes bands, not exact ranks. Singapore's scores are left out because the Top 40 uses different weights. The method differs from StartupBlink's, so the two sources are not directly comparable.", "p").replace("<p ", '<p class="small muted" style="margin-top:8px" ', 1)
             + f'<p class="small muted">{bi("Nguồn:", "Source:")} {e(SGEN["source"])} (<a href="{u["global"]}" rel="noopener">Top 40</a>, <a href="{u["emerging"]}" rel="noopener">Top 100</a>, <a href="{u["regional"]}" rel="noopener">{bi("châu Á", "Asia")}</a>, <a href="{u["methodology"]}" rel="noopener">{bi("phương pháp", "methodology")}</a>), {bi("truy cập", "accessed")} {fmt_date(SGEN["accessed"])}.</p></section>')
 
+CITY_POLICY = {}
+_cpp = os.path.join(ROOT, "data", "benchmarks", "da-nang-dnic-2026.yaml")
+if os.path.exists(_cpp):
+    _cp = yaml.safe_load(open(_cpp, encoding="utf-8"))
+    CITY_POLICY[_cp["city"]] = _cp
+
+def city_policy_section(cid):
+    """Cần gì thì tra văn bản nào, hạ tầng đến đâu, mục tiêu 2030 so với hiện nay."""
+    d = CITY_POLICY.get(cid)
+    if not d: return ""
+    def bi(x, tag="span"): return f'<{tag} data-vi="{e(x["vi"])}" data-en="{e(x["en"])}">{e(x["vi"])}</{tag}>'
+    def h(vi, en, tag="th"): return bi({"vi": vi, "en": en}, tag)
+    docs = {x["id"]: x["document"] for x in policies}
+    def table(heads, rows): return f'<div class="tbl-wrap"><table class="tbl tbl-txt"><thead><tr>{heads}</tr></thead><tbody>{rows}</tbody></table></div>'
+    needs = "".join(f'<tr>{bi(x["need"], "td")}<td><a href="{SITE_ROOT}chinh-sach/{x["policy"].removeprefix("policy-")}/">{e(docs[x["policy"]].split("/NQ-")[0])}</a></td>{bi(x["support"], "td")}</tr>' for x in d["needs"])
+    infra = ""
+    for x in d["infrastructure"]:
+        name = f'<a href="{SITE_ROOT}{apath(x["actor"])}">{bi(x["name"])}</a>' if x.get("actor") else bi(x["name"])
+        det = bi(x["detail"]) if x.get("detail") else ", ".join(f'<a href="{SITE_ROOT}{apath(i)}">{bi({"vi": vi, "en": en})}</a>' for i, vi, en in x["actors"])
+        src = f' <a class="small" href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>' if x.get("url") else ""
+        infra += f'<tr><td>{name}</td><td>{det}</td><td>{bi(x["status"])}{src}</td></tr>'
+    goals = "".join(f'<tr>{bi(x["item"], "td")}{bi(x["now"], "td")}{bi(x["goal"], "td")}</tr>' for x in d["targets"])
+    fig = lambda cls, vi, en, body: f'<figure class="{cls}">{h(vi, en, "figcaption")}{body}</figure>'
+    steps = fig("g-steps", "Nghị quyết 19/2026: hỗ trợ theo giai đoạn dự án. Ba giai đoạn đầu gồm tiền công + chi phí khác; xét duyệt 6 bước, khoảng 60 ngày.",
+                "Resolution 19/2026: support by project stage. The first three cover labour + other costs; six-step review, about 60 days.",
+                "<ol>" + "".join(f'<li style="--n:{n}"><div>{bi(x["name"], "b")}{bi(x["what"])}{bi(x["amount"], "strong")}</div></li>' for n, x in enumerate(d["stages"], 1)) + "</ol>")
+    f = d["digital_fund"]; top = max(x["count"] for x in f["groups"])
+    fund = fig("g-fund", f'Nghị quyết 138/2026: dự kiến {f["total"]} tỷ đồng giai đoạn 2027–2031 cho {sum(x["count"] for x in f["groups"])} dự án, doanh nghiệp.',
+               f'Resolution 138/2026: an expected VND {f["total"]} billion for 2027–2031, for {sum(x["count"] for x in f["groups"])} projects and companies.',
+               '<div class="g-split">' + "".join(f'<div style="flex:{x["value"]}"><b data-vi="{x["value"]} tỷ" data-en="VND {x["value"]}bn">{x["value"]} tỷ</b>{bi(x)}</div>' for x in f["parts"]) + '</div><ul>'
+               + "".join(f'<li>{bi(x)}<i><u style="width:{x["count"] / top * 100:.1f}%"></u></i><b>{x["count"]}</b></li>' for x in f["groups"]) + "</ul>")
+    img = lambda name, w, hh, alt: f'<img src="{SITE_ROOT}photos/da-nang/{name}" width="{w}" height="{hh}" loading="lazy" alt="{e(alt)}">'
+    render = f'<figure class="g-img">{img("khong-gian-doi-moi-sang-tao.jpg", 552, 610, "Phối cảnh tòa nhà Không gian đổi mới sáng tạo Đà Nẵng")}{h("Phối cảnh Không gian đổi mới sáng tạo Đà Nẵng. Hình: DNIC.", "Rendering of the Da Nang Innovation Space. Image: DNIC.", "figcaption")}</figure>'
+    nw = d["network"]
+    net = f'<figure class="g-img">{img("mang-luoi-quoc-te.jpg", 1242, 514, "Bản đồ mạng lưới kết nối quốc tế của Đà Nẵng")}{h(str(nw["points"]) + " điểm kết nối: " + nw["cities"]["vi"] + ". Bản đồ: DNIC.", str(nw["points"]) + " connection points: " + nw["cities"]["en"] + ". Map: DNIC.", "figcaption")}</figure>'
+    sub = lambda vi, en: bi({"vi": vi, "en": en}, "h3").replace("<h3 ", '<h3 style="margin-top:28px" ', 1)
+    return (f'<section id="chinh-sach" class="sec">{h("Chính sách và hạ tầng", "Policy and infrastructure", "h2")}'
+            + h("Cần gì, tra văn bản nào", "What you need, which policy applies", "h3") + table(h("Nhu cầu", "Need") + h("Nghị quyết", "Resolution") + h("Hỗ trợ chính", "Main support"), needs)
+            + f'<div class="g-two">{steps}{fund}</div>'
+            + sub("Hạ tầng dùng cho đổi mới sáng tạo", "Innovation infrastructure") + '<div class="g-side">' + render + table(h("Cơ sở", "Facility") + h("Quy mô, địa điểm", "Scale, location") + h("Tình trạng", "Status"), infra) + "</div>"
+            + sub("Mạng lưới kết nối quốc tế", "International network") + net
+            + sub("Mục tiêu năm 2030", "2030 targets") + table(h("Chỉ tiêu", "Indicator") + h("Hiện nay", "Now") + h("Năm 2030", "2030"), goals)
+            + f'<p class="small muted" style="margin-top:8px">{bi({"vi": "Nguồn:", "en": "Source:"})} {bi(d["source"])}. {bi({"vi": "Nghị quyết 138 và tình trạng hạ tầng đã cập nhật theo tin báo đến 29/12/2026.", "en": "Resolution 138 and facility status updated from press reports up to 29 December 2026."})}</p></section>')
+
 def ind_table(inds):
     if not inds: return '<p class="muted">Chưa có dữ liệu.</p>'
     rows = "".join(f'<tr><td>{e(i["name"])}</td><td>#{i["rank"]}</td><td>{i["startups"]}</td></tr>' for i in inds)
@@ -1309,6 +1353,7 @@ if BENCH:
         corp = ", ".join(e(x) for x in c.get("corporations") or []) or "–"
         sg = sgen_section(c["id"])
         nav_sg = '<a href="#startup-genome" data-vi="So với khu vực" data-en="Regional comparison">So với khu vực</a>' if sg else ""
+        nav_cp = '<a href="#chinh-sach" data-vi="Chính sách và hạ tầng" data-en="Policy and infrastructure">Chính sách và hạ tầng</a>' if c["id"] in CITY_POLICY else ""
         lead = (f'<p class="lead" data-vi="{e(v2["vi"])}" data-en="{e(v2["en"])}">{e(v2["vi"])}</p>' if v2 else
                 f'<p class="lead" data-vi="Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội." data-en="The {e(c["name"])} startup ecosystem: ranking, industries, funding, actors and opportunities.">Hệ sinh thái khởi nghiệp {e(c["name"])}: xếp hạng, ngành, vốn, danh bạ tác nhân và cơ hội.</p>')
         ph = city_photo(c["id"])
@@ -1317,11 +1362,12 @@ if BENCH:
 <h1>{e(c["name"])}</h1>
 {lead}</div>{ph}</div>
 <div class="wrap{" city-v2" if v2 else ""}" style="padding-bottom:72px">
-<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a>{nav_sg if v2 else ""}<a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a>{"" if v2 else nav_sg}</nav>
+<nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a>{nav_sg if v2 else ""}{nav_cp}<a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a>{"" if v2 else nav_sg}</nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{"".join(kp)}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(c.get("insights"), fold=bool(v2))}
 <h3 style="margin-top:28px" data-vi="Trong danh bạ mở này" data-en="In this open directory">Trong danh bạ mở này</h3><div class="kpis">{"".join(ours2)}</div></section>
 {sg if v2 else ""}
+{city_policy_section(c["id"])}
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
 <h3 data-vi="Hạng thế giới theo năm (càng cao càng tốt)" data-en="Global rank by year (higher is better)">Hạng thế giới theo năm (càng cao càng tốt)</h3>
 {rank_chart([(c["name"], c.get("global_rank_by_year") or {})], title="Hạng thế giới theo năm")}
@@ -1618,6 +1664,12 @@ def doc_issuer(d):
     for k, v in (("/TW", "Bộ Chính trị"), ("HĐND", "Hội đồng nhân dân thành phố"), ("UBND", "Ủy ban nhân dân thành phố"), ("TTg", "Thủ tướng Chính phủ"), ("BKHCN", "Bộ Khoa học và Công nghệ"), ("CP", "Chính phủ"), ("QH", "Quốc hội")):
         if k in d: return v
     return ""
+def policy_support(x):
+    d = x.get("support")
+    if not d: return ""
+    src = f'<a href="{e(d["url"])}" rel="noopener">{e(d["source"])}</a>' if d.get("url") else e(d["source"])
+    return ('<div class="section"><h2 data-vi="Mức hỗ trợ" data-en="Support levels">Mức hỗ trợ</h2><ul class="list-plain">'
+            + "".join(f"<li>{e(t)}</li>" for t in d["items"]) + f'</ul><p class="small muted"><span data-vi="Nguồn:" data-en="Source:">Nguồn:</span> {src}</p></div>')
 for x in policies:
     slug = x["id"].removeprefix("policy-")
     kind, issuer = doc_kind(x["document"]), doc_issuer(x["document"])
@@ -1636,6 +1688,7 @@ for x in policies:
 <h1 style="margin-top:8px">{e(x["document"])}</h1>
 <p class="desc">{e(x.get("summary") or "")}</p>
 <dl class="facts">{fh}</dl>
+{policy_support(x)}
 {f'<p style="margin-top:18px"><a class="btn primary" href="{e(x["url"])}" rel="noopener" data-vi="Đọc toàn văn" data-en="Read the full text">Đọc toàn văn</a></p>' if x.get("url") else '<p class="small muted" style="margin-top:14px" data-vi="Chưa có đường dẫn toàn văn. Biết nguồn chính thức? Bổ sung vào dữ liệu." data-en="No link to the full text yet.">Chưa có đường dẫn toàn văn. Biết nguồn chính thức? Bổ sung vào dữ liệu.</p>'}
 {('<div class="section"><h2 data-vi="Kết quả thực hiện" data-en="Implementation results">Kết quả thực hiện</h2><ul class="list-plain">' + "".join(f'<li><b>{e(r.get("period",""))}:</b> {e(r["text"])} <span class="muted small">(<a href="{e(r.get("url",""))}" rel="noopener">{e(r.get("source",""))}</a>)</span></li>' for r in x.get("results") or []) + '</ul></div>') if x.get("results") else ""}
 {('<div class="section"><h2 data-vi="Cùng loại, cùng năm" data-en="Same type, same year">Cùng loại, cùng năm</h2><ul class="list-plain">' + "".join(f'<li><a href="{SITE_ROOT}chinh-sach/{y["id"].removeprefix("policy-")}/">{e(y["document"])}</a> <span class="muted small">{e(y.get("summary") or "")}</span></li>' for y in near) + '</ul></div>') if near else ""}

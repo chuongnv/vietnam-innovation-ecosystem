@@ -57,6 +57,12 @@ history:
 - date: '2026-12-01'
   text: Đồng tổ chức Hội thảo Kết nối Đổi mới sáng tạo xanh Nhật Bản – Đà Nẵng cùng Thành phố Yokohama, YUSA và YBA Đà Nẵng.
   source: https://www.ybadanang.com/to-chuc/dnic/
+- date: '2026-12-02'
+  text: 'Giới thiệu chính sách, hạ tầng và cơ hội đầu tư của Đà Nẵng tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026 (Hà Nội). Theo tài liệu này, Trung tâm có 6 phòng chuyên môn, 4 cơ sở: khởi nghiệp sáng tạo; công nghệ sinh học (phòng thí nghiệm 1000 Tôn Đản, cơ sở Chiên Đàn, xưởng chế biến dược liệu); vi mạch và AI (phòng lab tại tòa ICT1).'
+  source: DNIC, tài liệu tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, 02/12/2026
+- date: '2026-12-12'
+  text: 'Cùng HANOVATION và SIHUB ra mắt Liên minh đổi mới sáng tạo Hà Nội – Đà Nẵng – TP. Hồ Chí Minh tại TECHFEST Việt Nam 2026; ký hợp tác với INNOEX, PSST, SCEX và Sacombank chi nhánh Đà Nẵng.'
+  source: https://baodanang.vn/ra-mat-lien-minh-doi-moi-sang-tao-ha-noi-da-nang-thanh-pho-ho-chi-minh-3361420.html
 region: da-nang
 verification:
   level: source_checked

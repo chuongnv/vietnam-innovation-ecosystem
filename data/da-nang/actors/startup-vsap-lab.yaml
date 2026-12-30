@@ -46,6 +46,9 @@ history:
 - date: '2026'
   text: 'Tuyển dụng nhiều vị trí: kỹ sư thiết kế vật lý, kỹ sư quy trình và thiết bị đóng gói, kỹ sư cơ sở hạ tầng, giám sát kho, kế toán, hành chính văn phòng.'
   source: https://www.vsaplab.com/wp-content/uploads/2025/10/JD-General-Office-Administration-Staff-20251016.pdf
+- date: '2026-12-15'
+  text: 'Khánh thành giai đoạn 1 tại Công viên phần mềm số 2: vốn ban đầu 72 triệu USD (khoảng 1.800 tỷ đồng) do Tập đoàn Phương Trang tài trợ, hơn 5.700 m² sàn, dây chuyền Chip-on-Substrate công suất tạo mẫu 3 triệu chip/năm. Giai đoạn 2 dự kiến từ đầu năm 2028 tại Khu Công nghệ cao Đà Nẵng.'
+  source: https://vneconomy.vn/da-nang-khanh-thanh-giai-doan-1-phong-thi-nghiem-dong-goi-chip-ban-dan-vsap-lab.htm
 region: da-nang
 verification:
   level: source_checked

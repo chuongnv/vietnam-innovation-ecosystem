@@ -1,0 +1,110 @@
+# Chính sách, hạ tầng và mục tiêu của Đà Nẵng, hiện ở mục "Chính sách và hạ tầng" trang /thanh-pho/da-nang/.
+# Nguồn chính là tài liệu trình bày của DNIC ngày 02/12/2026. Chỗ nào tin báo sau đó mới hơn thì ghi theo tin báo, kèm source và url ở dòng đó.
+city: da-nang
+source:
+  vi: Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC), tài liệu tại Diễn đàn Thành phố thông minh Việt Nam – ASOCIO 2026, Hà Nội, 02/12/2026
+  en: Da Nang Innovation Center (DNIC), presentation at the Vietnam Smart City Forum – ASOCIO 2026, Hanoi, 2 December 2026
+needs:
+- need: {vi: Vốn phát triển dự án, en: Project funding}
+  policy: policy-nq-19-2026-nq-hdnd
+  support: {vi: "Không hoàn lại theo giai đoạn, tối đa 2 tỷ đồng/dự án ở giai đoạn phát triển doanh nghiệp", en: "Non-refundable grants by stage, up to VND 2 billion per project at the business development stage"}
+- need: {vi: Mặt bằng khởi nghiệp, en: Startup premises}
+  policy: policy-nq-23-2026-nq-hdnd
+  support: {vi: "Miễn phí tối đa 100 m² trong 3 năm; 50% chi phí thuê hạ tầng, tối đa 300 triệu đồng/năm", en: "Up to 100 m² free for 3 years; 50% of facility rent, up to VND 300 million a year"}
+- need: {vi: "Hạ tầng vi mạch, AI", en: Chip and AI facilities}
+  policy: policy-nq-22-2026-nq-hdnd
+  support: {vi: "Đến 5% chi phí thiết bị dự án mới của đối tác chiến lược, tối đa 200 tỷ đồng; 25–50% chi phí thuê hạ tầng, tối đa 500 triệu đồng/năm", en: "Up to 5% of equipment costs for strategic partners' new projects, capped at VND 200 billion; 25–50% of facility rent, up to VND 500 million a year"}
+- need: {vi: "Dự án chip, trung tâm dữ liệu AI", en: "Chip projects, AI data centres"}
+  policy: policy-nq-138-2026-nq-hdnd
+  support: {vi: "Dự kiến 879 tỷ đồng giai đoạn 2027–2031; tối đa 250 tỷ đồng/dự án chip, 100 tỷ đồng/trung tâm dữ liệu AI; hiệu lực 1/1/2027", en: "An expected VND 879 billion for 2027–2031; up to VND 250 billion per chip project and VND 100 billion per AI data centre; effective 1 January 2027"}
+- need: {vi: Đổi mới công nghệ, en: Technology upgrade}
+  policy: policy-nq-33-2026-nq-hdnd
+  support: {vi: "Đến 70% chi phí, tối đa 3 tỷ đồng/doanh nghiệp/năm", en: "Up to 70% of costs, capped at VND 3 billion per company a year"}
+- need: {vi: Thử nghiệm mô hình mới, en: Testing new models}
+  policy: policy-nq-20-2026-nq-hdnd
+  support: {vi: "Thử nghiệm có kiểm soát (sandbox)", en: Regulatory sandbox}
+- need: {vi: Thuế, en: Tax}
+  policy: policy-nq-24-2026-nq-hdnd
+  support: {vi: "Ưu đãi cho doanh nghiệp, tổ chức hỗ trợ, nhà đầu tư, nhân tài, chuyên gia; trụ sở tại Đà Nẵng, hoạt động không quá 5 năm", en: "Incentives for companies, support organisations, investors, talent and experts; based in Da Nang, operating for no more than 5 years"}
+- need: {vi: Sở hữu trí tuệ, en: Intellectual property}
+  policy: policy-nq-26-2026-nq-hdnd
+  support: {vi: "Đăng ký sáng chế, nhãn hiệu trong nước và nước ngoài", en: "Patent and trademark registration in Vietnam and abroad"}
+- need: {vi: Dự thi khởi nghiệp, en: Startup competitions}
+  policy: policy-nq-32-2026-nq-hdnd
+  support: {vi: "Tối đa 30 triệu đồng/đội trong nước, 120 triệu đồng/đội quốc tế", en: "Up to VND 30 million per team in Vietnam, VND 120 million abroad"}
+infrastructure:
+- name: {vi: VSAP Lab, en: VSAP Lab}
+  actor: startup-vsap-lab
+  detail: {vi: "Đóng gói, kiểm thử chip tiên tiến; khoảng 1.800 tỷ đồng", en: "Advanced chip packaging and testing; about VND 1,800 billion"}
+  status: {vi: "Khánh thành giai đoạn 1 ngày 15/12/2026", en: "Phase 1 opened 15 December 2026"}
+  source: VnEconomy
+  url: https://vneconomy.vn/da-nang-khanh-thanh-giai-doan-1-phong-thi-nghiem-dong-goi-chip-ban-dan-vsap-lab.htm
+- name: {vi: Không gian đổi mới sáng tạo Đà Nẵng, en: Da Nang Innovation Space}
+  detail: {vi: "Tòa nhà 15 tầng, 489,1 tỷ đồng", en: "15-storey building, VND 489.1 billion"}
+  status: {vi: "Sắp khởi công (tin ngày 29/12/2026); dự kiến hoàn thành quý IV/2028", en: "Construction yet to start (as reported 29 December 2026); completion expected Q4 2028"}
+  source: Báo Đà Nẵng
+  url: https://baodanang.vn/thu-hut-dong-von-chat-luong-3363073.html
+- name: {vi: Phòng thí nghiệm công nghệ sinh học, en: Biotechnology laboratory}
+  actor: government-trung-tam-doi-moi-sang-tao-da-nang
+  detail: {vi: "1000 Tôn Đản, cơ sở Chiên Đàn, xưởng chế biến dược liệu", en: "1000 Ton Dan, Chien Dan site, medicinal herb processing workshop"}
+  status: {vi: Đang hoạt động, en: Operating}
+- name: {vi: Phòng lab vi mạch, en: Chip design lab}
+  actor: government-trung-tam-doi-moi-sang-tao-da-nang
+  detail: {vi: "Tòa ICT1, Công viên phần mềm số 2", en: "ICT1 building, Software Park No. 2"}
+  status: {vi: Đang hoạt động, en: Operating}
+- name: {vi: Không gian chung với đối tác quốc tế, en: Joint spaces with international partners}
+  actors:
+  - [space-khong-gian-doi-moi-sang-tao-da-nang-daegu, Daegu, Daegu]
+  - [space-khong-gian-doi-moi-sang-tao-da-nang-seoul, Seoul, Seoul]
+  - [space-khong-gian-doi-moi-sang-tao-da-nang-singapore, Singapore, Singapore]
+  - [space-khong-gian-doi-moi-sang-tao-da-nang-vung-vinh-lon, Vùng Vịnh Lớn, Greater Bay Area]
+  status: {vi: Đang hoạt động, en: Operating}
+targets:
+- item: {vi: Hạng hệ sinh thái toàn cầu (StartupBlink), en: Global ecosystem rank (StartupBlink)}
+  now: {vi: "554 (2026)", en: "554 (2026)"}
+  goal: {vi: Top 300, en: Top 300}
+- item: {vi: Chỉ số đổi mới sáng tạo cấp địa phương (PII), en: Provincial Innovation Index (PII)}
+  now: {vi: "Hạng 7 (2026)", en: "7th (2026)"}
+  goal: {vi: Top 5, en: Top 5}
+- item: {vi: Dự án khởi nghiệp được hỗ trợ, en: Startup projects supported}
+  now: {vi: Hơn 200, en: Over 200}
+  goal: {vi: "600", en: "600"}
+- item: {vi: Quỹ đầu tư được kết nối, en: Investment funds connected}
+  now: {vi: "Hơn 30 quỹ dự DAVAS 2026", en: "Over 30 funds at DAVAS 2026"}
+  goal: {vi: "100", en: "100"}
+- item: {vi: Kỳ lân công nghệ, en: Tech unicorns}
+  now: {vi: "–", en: "–"}
+  goal: {vi: "1", en: "1"}
+- item: {vi: Sinh viên chuyên ngành vi mạch bán dẫn, en: Semiconductor students}
+  now: {vi: "700", en: "700"}
+  goal: {vi: "3.000", en: "3,000"}
+# Đồ hoạ dựng lại từ tài liệu DNIC. Ảnh ở photos/da-nang/ thuộc DNIC, không thuộc CC BY (xem data/LICENSE.md).
+stages:
+- name: {vi: Tiền ươm tạo, en: Pre-incubation}
+  what: {vi: "Nghiên cứu, thử nghiệm ý tưởng", en: Research and idea testing}
+  amount: {vi: "10 + 20 triệu đồng", en: "VND 10m + 20m"}
+- name: {vi: Ươm tạo, en: Incubation}
+  what: {vi: "Hoàn thiện sản phẩm, mô hình kinh doanh", en: Product and business model}
+  amount: {vi: "20 + 40 triệu đồng", en: "VND 20m + 40m"}
+- name: {vi: Tăng tốc, en: Acceleration}
+  what: {vi: "Mở rộng thị trường, gọi vốn", en: Market expansion and fundraising}
+  amount: {vi: "30 + 50 triệu đồng", en: "VND 30m + 50m"}
+- name: {vi: Phát triển doanh nghiệp, en: Business development}
+  what: {vi: Hỗ trợ không hoàn lại theo dự án, en: Non-refundable project grant}
+  amount: {vi: "Tối đa 2 tỷ đồng", en: Up to VND 2 billion}
+digital_fund:
+  total: 879
+  parts:
+  - {vi: Đầu tư phát triển, en: Development investment, value: 650}
+  - {vi: Chi thường xuyên, en: Recurrent spending, value: 229}
+  groups:
+  - {vi: Doanh nghiệp thiết kế chip, en: Chip design companies, count: 8}
+  - {vi: Sản phẩm công nghệ số trọng điểm, en: Key digital products, count: 5}
+  - {vi: "Sản xuất phụ trợ bán dẫn, điện tử", en: Semiconductor and electronics suppliers, count: 5}
+  - {vi: Trung tâm dữ liệu AI, en: AI data centres, count: 3}
+  - {vi: Dự án chip, en: Chip projects, count: 1}
+network:
+  points: 23
+  cities:
+    vi: "Hong Kong, Manila, Thượng Hải, Seoul, Daegu, Busan, Fukuoka, Tokyo, Kawasaki, Chiang Mai, Kuala Lumpur, Singapore, Jakarta, Sydney, New Delhi, Dubai, London, Amsterdam, Paris, Bern, Berlin, Rome, Thung lũng Silicon"
+    en: "Hong Kong, Manila, Shanghai, Seoul, Daegu, Busan, Fukuoka, Tokyo, Kawasaki, Chiang Mai, Kuala Lumpur, Singapore, Jakarta, Sydney, New Delhi, Dubai, London, Amsterdam, Paris, Bern, Berlin, Rome, Silicon Valley"

@@ -351,7 +351,7 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [GOVERNANCE.md](GOVERNANCE.md).
 
 - **Mã nguồn:** [MIT](LICENSE).
 - **Dữ liệu:** [CC BY 4.0](data/LICENSE.md). Khi dùng, ghi: *Dữ liệu: Bản đồ hệ sinh thái khởi nghiệp ĐMST Việt Nam và những người đóng góp, CC BY 4.0.*
-- **Không thuộc CC BY:** logo (`logos/`), ảnh chuyên gia (`photos/`), ảnh thành phố (`photos/thanh-pho/`, theo giấy phép gốc ghi ở `data/city-themes.yaml`), phần giới thiệu nguyên văn (`description_source`), số liệu trích từ StartupBlink và Startup Genome. Phông Libre Franklin (trang) và Be Vietnam Pro (ảnh chia sẻ) theo giấy phép OFL.
+- **Không thuộc CC BY:** logo (`logos/`), ảnh chuyên gia (`photos/`), ảnh thành phố (`photos/thanh-pho/`, theo giấy phép gốc ghi ở `data/city-themes.yaml`), hình của DNIC (`photos/da-nang/`), phần giới thiệu nguyên văn (`description_source`), số liệu trích từ StartupBlink và Startup Genome. Phông Libre Franklin (trang) và Be Vietnam Pro (ảnh chia sẻ) theo giấy phép OFL.
 
 ---
 
