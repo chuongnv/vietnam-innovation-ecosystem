@@ -8,7 +8,6 @@ categories:
 sectors:
 - ai
 founded: 2025
-website: https://hypersona.vn/
 address: 73/5a4 đường 49, khu phố 60, Phường Hiệp Bình, Ho Chi Minh City, Vietnam
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực phần mềm, CNTT, dịch vụ; thành lập năm 2025; giai đoạn Khởi nghiệp.'
@@ -18,6 +17,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/581
   accessed: '2026-11-22'
+website_status: 'Đã bỏ hypersona.vn: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

@@ -50,6 +50,7 @@ Chọn tối đa 3 lĩnh vực trong `schema/sectors.yaml` và ghi vào trườn
 
 - Chỉ thông tin công khai, hoặc đã được tổ chức đồng ý công bố.
 - **Tự viết mô tả**, tối đa 400 ký tự. Không sao chép từ website, báo hay tài liệu khác.
+- **`website` phải là trang của chính đơn vị.** Bỏ trống nếu chỉ có trang mặc định của hosting, trang đỗ tên miền, trang mẫu chưa sửa, trang tuyển dụng, danh bạ hoặc cổng chung của cơ quan khác; ghi lý do vào `website_status`. Kiểm tra bằng `python tools/kiem_tra_website.py`.
 - Thông tin liên hệ chỉ dùng kênh chung của tổ chức (info@, contact@, tổng đài). Không thêm email hay số di động của cá nhân, kể cả nhân viên của tổ chức, trừ khi người đó đồng ý.
 - Không thêm hồ sơ cá nhân (mentor, chuyên gia) nếu người đó chưa đồng ý bằng văn bản hoặc email.
 - Không quảng cáo, không đánh giá, không xếp hạng tổ chức.

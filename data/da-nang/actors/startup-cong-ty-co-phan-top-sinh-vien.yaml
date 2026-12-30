@@ -6,13 +6,12 @@ alt_names:
 type: startup
 sectors:
 - edu
-website: https://topsinhvien.com/
 address: 20 Tien Son 8, Đà Nẵng
 description:
   vi: Nền tảng đánh giá trường học và chia sẻ trải nghiệm đời sống sinh viên.
   en: A platform for school reviews and sharing student life experiences.
 region: da-nang
-website_status: Hoạt động
+website_status: 'Đã bỏ topsinhvien.com: tên miền không tồn tại (12/2026)'
 verification:
   level: unverified
 sources:

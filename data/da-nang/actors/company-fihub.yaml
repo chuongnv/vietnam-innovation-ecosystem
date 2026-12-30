@@ -6,9 +6,8 @@ categories:
 - Fintech
 sectors:
 - fintech
-website: https://fihub.vn/
 region: da-nang
-website_status: Hoạt động
+website_status: 'Đã bỏ fihub.vn: trang báo lỗi của Vercel, bản triển khai không còn (12/2026)'
 verification:
   level: source_checked
 sources:

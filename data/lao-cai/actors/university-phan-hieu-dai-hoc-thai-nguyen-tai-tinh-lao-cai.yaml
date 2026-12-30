@@ -2,10 +2,10 @@ id: university-phan-hieu-dai-hoc-thai-nguyen-tai-tinh-lao-cai
 name:
   vi: Phân hiệu Đại học Thái Nguyên tại tỉnh Lào Cai
 type: university
-website: https://lc.tnu.edu.vn/
 description:
   vi: Thành viên Mạng lưới Đổi mới sáng tạo và Khởi nghiệp Đại học và Cao đẳng Việt Nam (VNEI).
   en: Member of the Vietnam University and College Innovation and Entrepreneurship Network (VNEI).
+website_status: 'Đã bỏ lc.tnu.edu.vn: tên miền không tồn tại (12/2026)'
 region: lao-cai
 verification:
   level: source_checked
