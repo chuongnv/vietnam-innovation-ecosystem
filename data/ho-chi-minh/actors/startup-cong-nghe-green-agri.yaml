@@ -7,7 +7,6 @@ categories:
 sectors:
 - climate
 founded: 2022
-website: https://greencheck.vn
 address: Chung cư An Khang, Khu đô thị An Phú An Khánh, Thủ Đức, Hồ Chí Minh
 description:
   vi: 'Hồ sơ trên HOIP: lĩnh vực môi trường; thành lập năm 2022; giai đoạn Khởi nghiệp.'
@@ -17,6 +16,7 @@ description_source:
   source: HOIP (tự giới thiệu)
   url: https://hoip.sihub.gov.vn/startup/801
   accessed: '2026-11-22'
+website_status: 'Đã bỏ greencheck.vn: tên miền không tồn tại (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

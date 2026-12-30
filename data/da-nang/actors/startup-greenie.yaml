@@ -3,7 +3,7 @@ name:
   vi: Greenie
 type: startup
 status: active
-website: https://greenie.vn
+website_status: 'Đã bỏ greenie.vn: trang mẫu chưa sửa, còn địa chỉ New York và email mẫu (12/2026)'
 region: da-nang
 verification:
   level: partner_verified
@@ -11,7 +11,6 @@ verification:
   by: Song Han Incubator
 sources:
 - Danh mục ươm tạo của Songhan Incubator (11/2026)
-- Website chính thức
 description:
   vi: Dự án khởi nghiệp ươm tạo tại Songhan Incubator.
   en: Startup project incubated at Songhan Incubator.

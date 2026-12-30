@@ -7,10 +7,10 @@ type: startup
 sectors:
 - ai
 - deeptech
-website: https://www.jaisworks.com/
 description:
   vi: 'MimicForge: AI vật lý nâng cấp robot công nghiệp thành hệ tự hành bằng học bắt chước.'
   en: 'MimicForge: physical AI that upgrades industrial robots into autonomous systems through imitation learning.'
+website_status: 'Đã bỏ jaisworks.com: trang báo lỗi của Vercel, bản triển khai không còn (12/2026)'
 region: quoc-te
 verification:
   level: unverified

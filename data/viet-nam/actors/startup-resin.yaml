@@ -2,8 +2,7 @@ id: startup-resin
 name:
   vi: Resin
 type: startup
-website: http://rightchoice.vn
-website_status: Không truy cập được (11/2026)
+website_status: 'Đã bỏ rightchoice.vn: tên miền không tồn tại (12/2026)'
 region: viet-nam
 verification:
   level: source_checked

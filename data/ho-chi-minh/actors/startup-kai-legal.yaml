@@ -4,7 +4,7 @@ name:
 type: startup
 sectors:
 - ai
-website: https://uii.ueh.edu.vn/en/startup-kai-legal/
+website_status: 'Đã bỏ đường dẫn uii.ueh.edu.vn: trang giới thiệu của Viện Đổi mới sáng tạo UEH, không phải website của đơn vị (12/2026)'
 region: ho-chi-minh
 verification:
   level: unverified

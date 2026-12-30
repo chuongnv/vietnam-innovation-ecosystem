@@ -7,14 +7,13 @@ alt_names:
 type: startup
 sectors:
 - tourism
-website: https://punart.vn
 description:
   vi: Phát triển đồ chơi nghệ thuật sưu tầm và nhân vật gốc mang văn hóa Việt.
   en: Develops collectible art toys and original characters featuring Vietnamese culture.
+website_status: 'Đã bỏ punart.vn: trang mặc định của nhà cung cấp hosting (12/2026)'
 region: viet-nam
 verification:
   level: unverified
 sources:
 - indanang.vn
-- Website chính thức
 source_url: https://indanang.vn/ecosystem-activities/startup-wheel-2026

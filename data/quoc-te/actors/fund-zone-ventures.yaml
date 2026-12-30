@@ -2,10 +2,10 @@ id: fund-zone-ventures
 name:
   vi: Zone Ventures
 type: fund
-website: https://dmzventuresvietnam.com/
 description:
   vi: 'DMZ Vietnam (trước là Zone Startups Vietnam): chương trình tăng tốc kèm quỹ đầu tư hạt giống.'
   en: 'DMZ Vietnam (formerly Zone Startups Vietnam): an accelerator programme with a seed investment fund.'
+website_status: 'Đã bỏ dmzventuresvietnam.com: trang mặc định của máy chủ LiteSpeed (12/2026)'
 region: quoc-te
 verification:
   level: source_checked

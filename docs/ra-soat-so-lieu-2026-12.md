@@ -10,7 +10,7 @@ Mọi con số hiển thị trên trang chỉ đếm hồ sơ đang hoạt độ
 | --- | --- | --- |
 | Startup | 696 | 655 |
 | Viện, tổ chức KH&CN | 467 | 461 |
-| Doanh nghiệp | 444 | 444 |
+| Doanh nghiệp | 444 | 443 |
 | Trường đại học, cao đẳng | 199 | 198 |
 | Tổ chức hỗ trợ | 153 | 147 |
 | Dự án sáng tạo | 102 | 102 |
@@ -23,7 +23,9 @@ Mọi con số hiển thị trên trang chỉ đếm hồ sơ đang hoạt độ
 | Tạp chí khoa học | 16 | 16 |
 | Cộng đồng | 11 | 11 |
 | Chương trình tăng tốc | 6 | 6 |
-| **Tổng** | **2400** | **2338** |
+| **Tổng** | **2400** | **2337** |
+
+Bảng đã tính cả hồ sơ `company-wiibike` được xóa trong PR #81.
 
 ## Hồ sơ gộp
 
