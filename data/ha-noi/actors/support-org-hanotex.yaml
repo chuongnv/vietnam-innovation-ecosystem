@@ -7,11 +7,14 @@ categories:
 - Sàn giao dịch công nghệ
 founded: 2026
 description:
-  vi: Sàn giao dịch công nghệ của thành phố Hà Nội, ra mắt ngày 3/2/2026 theo đề án được UBND thành phố phê duyệt tháng 12/2025. Mục tiêu đến 2030 niêm yết ít nhất 30.000 thông tin sản phẩm công nghệ.
-  en: Hanoi's technology exchange, launched on 3 February 2026. It aims to list at least 30,000 technology products by 2030.
+  vi: Sàn giao dịch công nghệ của thành phố Hà Nội, ra mắt ngày 3/2/2026 theo đề án được UBND thành phố phê duyệt tháng 12/2025. Mục tiêu đến 2030 niêm yết ít nhất 30.000 thông tin sản phẩm công nghệ. Đến tháng 9/2026 có 242 tài khoản, 44 công nghệ chào bán, 80 nhu cầu tìm mua, 28 thỏa thuận hợp tác, chưa có hợp đồng giao dịch công nghệ thành công.
+  en: Hanoi's technology exchange, launched on 3 February 2026. It aims to list at least 30,000 technology products by 2030. By September 2026 it had 242 accounts, 44 technologies on offer, 80 requests and 28 cooperation agreements, but no completed technology transaction.
 region: ha-noi
 verification:
-  level: unverified
+  level: source_checked
+  date: '2026-12-31'
 sources:
 - Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (VOIR 2026; E-Lab VinUni, Swiss EP, BK Holdings), tr. 37
+- Đại biểu Nhân dân 25/09/2026
+- Kỷ yếu hội thảo UBND TP Hà Nội – Tạp chí Cộng sản 28/12/2026, tr. 27, 190
 source_url: https://thoibaotaichinhvietnam.vn/ha-noi-ra-mat-san-giao-dich-cong-nghe-va-cho-chuyen-doi-so-191788.html
