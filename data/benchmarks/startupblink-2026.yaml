@@ -383,6 +383,26 @@ cities:
     sources:
     - Sách trắng SIB Việt Nam 2023 (AED – UNDP)
     source: Sách trắng SIB Việt Nam 2023 (AED – UNDP)
+  - theme: Cấu trúc hệ sinh thái
+    text: 'Thành phố thống kê khoảng 1.000 doanh nghiệp khởi nghiệp sáng tạo, 32 cơ sở ươm tạo, 15 tổ chức thúc đẩy kinh doanh, 17 khu làm việc chung và 11 nhà đầu tư tổ chức. Cách đếm khác StartupBlink nên không so trực tiếp.'
+    sources:
+    - 'Sở KH&CN Hà Nội (SGGP 21/12/2026)'
+    source: 'Sở KH&CN Hà Nội (SGGP 21/12/2026)'
+  - theme: Vốn và ngân sách
+    text: 'Năm 2026 thành phố dành 9.090 tỷ đồng, khoảng 4% chi ngân sách, cho khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; đến 15/9 giải ngân 35,7%.'
+    sources:
+    - 'Đại biểu Nhân dân 25/09/2026'
+    source: 'Đại biểu Nhân dân 25/09/2026'
+  - theme: Thương mại hóa
+    text: 'Sàn HanoTEX đến tháng 9/2026 có 28 thỏa thuận hợp tác nhưng chưa có hợp đồng giao dịch công nghệ thành công; 2 trên 4 hồ sơ thử nghiệm có kiểm soát được duyệt.'
+    sources:
+    - 'Đại biểu Nhân dân 25/09/2026'
+    source: 'Đại biểu Nhân dân 25/09/2026'
+  - theme: Thương mại hóa
+    text: 'Theo rà soát tháng 11/2026, các tổ chức khoa học và trường đại học công lập thuộc thành phố quản lý chưa lập được doanh nghiệp nào từ kết quả nghiên cứu.'
+    sources:
+    - 'Kỷ yếu hội thảo UBND TP Hà Nội – Tạp chí Cộng sản 28/12/2026, tr. 29'
+    source: 'Kỷ yếu hội thảo UBND TP Hà Nội – Tạp chí Cộng sản 28/12/2026, tr. 29'
 - id: da-nang
   name: Đà Nẵng
   verdict:
