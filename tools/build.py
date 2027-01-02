@@ -245,7 +245,7 @@ def write(rel, content, lastmod=None):
             segs = [s for s in url_path.strip("/").split("/") if s]
             if segs:
                 SEC = {"danh-ba": "Danh bạ", "thanh-pho": "Địa phương", "linh-vuc": "Lĩnh vực", "co-hoi": "Cơ hội", "su-kien": "Sự kiện", "chinh-sach": "Chính sách",
-                       "du-lieu": "Dữ liệu", "gioi-thieu": "Giới thiệu", "startup": "Startup", "to-chuc": "Tổ chức", "chuyen-gia": "Chuyên gia", "ban-do-ai": "Bản đồ thị trường AI", "von-dau-tu": "Đầu tư mạo hiểm 2026", "doi-moi-sang-tao-mo": "Đổi mới sáng tạo mở 2026"}
+                       "du-lieu": "Dữ liệu", "gioi-thieu": "Giới thiệu", "startup": "Startup", "to-chuc": "Tổ chức", "chuyen-gia": "Chuyên gia", "ban-do-ai": "Bản đồ thị trường AI", "von-dau-tu": "Đầu tư mạo hiểm 2026", "doi-moi-sang-tao-mo": "Đổi mới sáng tạo mở 2026", "30-bai-toan-ha-noi": "30 bài toán lớn của Hà Nội"}
                 items = [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": f"{SITE_URL}/"}]
                 if len(segs) >= 1:
                     items.append({"@type": "ListItem", "position": 2, "name": SEC.get(segs[0], segs[0]), "item": f"{SITE_URL}/{segs[0]}/"})
@@ -580,6 +580,13 @@ if VOIR:
                 if _w in by_id:
                     _o = voir_names(_r["who"], _w)
                     voir_by[_w].append(f'<b>{e(_r["field"])}</b>{f", với {_o}" if _o else ""}: {e(_r["text"])} <span class="muted small">{e(_r["status"])} (tr. {e(_r["p"])})</span>')
+# 30 bài toán lớn của Hà Nội: ghép với hồ sơ, dùng cho trang riêng và mục trong hồ sơ
+_bigp = os.path.join(ROOT, "data", "ha-noi", "bai-toan-lon.yaml")
+BIGP = yaml.safe_load(open(_bigp, encoding="utf-8")) if os.path.exists(_bigp) else None
+big_by = __import__("collections").defaultdict(list)
+for _p in (BIGP or {}).get("problems", []):
+    for _a in _p["actors"]:
+        big_by[_a["id"]].append(_p)
 issue_base = f"https://github.com/{REPO}/issues/new?"
 for a in actors:
     aid, name = a["id"], a["name"]["vi"]
@@ -878,6 +885,9 @@ for a in actors:
     voir_html = (f'<div class="section"><h2 data-vi="Trong Báo cáo VOIR 2026" data-en="In the VOIR 2026 report">Trong Báo cáo VOIR 2026</h2><ul class="list-plain">'
                  + "".join(f"<li>{x}</li>" for x in voir_by[aid])
                  + f'</ul><p class="small muted" style="margin-top:8px">Tóm tắt từ <a href="{SITE_ROOT}doi-moi-sang-tao-mo/">{e(VOIR["title"])}</a>, bản đồ chưa đối chiếu riêng.</p></div>') if voir_by.get(aid) else ""
+    voir_html += (f'<div class="section"><h2 data-vi="Bài toán lớn của Hà Nội có liên quan" data-en="Related Hanoi challenges">Bài toán lớn của Hà Nội có liên quan</h2><ul class="list-plain">'
+                  + "".join(f'<li><a href="{SITE_ROOT}30-bai-toan-ha-noi/#bai-{p["n"]}" data-vi="{p["n"]}. {e(p["title"]["vi"])}" data-en="{p["n"]}. {e(p["title"]["en"])}">{p["n"]}. {e(p["title"]["vi"])}</a></li>' for p in big_by[aid])
+                  + '</ul><p class="small muted" style="margin-top:8px" data-vi="Bản đồ ghép theo mô tả trong hồ sơ, không phải đơn vị được thành phố giao." data-en="Matched by this directory from the profile description, not assigned by the city.">Bản đồ ghép theo mô tả trong hồ sơ, không phải đơn vị được thành phố giao.</p></div>') if big_by.get(aid) else ""
     body = f"""
 <div class="wrap crumbs"><a href="{SITE_ROOT}danh-ba/" data-i18n="nav_dir">Danh bạ</a> / <a href="{dir_link(type=a['type'])}" data-i18n="t_{a['type']}">{a['type']}</a></div>
 <div class="wrap actor">
@@ -924,6 +934,7 @@ map_body = f"""
 write("ban-do/index.html", page("Bản đồ", f'<div class="wrap page-head"><h1>Bản đồ đã chuyển</h1><p class="lead">Bản đồ nay nằm trong <a href="{SITE_ROOT}danh-ba/?view=map">Danh bạ</a> và trang từng thành phố.</p></div>', head=f'<meta http-equiv="refresh" content="0; url={SITE_ROOT}danh-ba/?view=map">'))
 
 # ---------- cơ hội ----------
+BIGP_PROMO = ('<a class="mm-promo" style="margin-top:18px" href="' + SITE_ROOT + '30-bai-toan-ha-noi/"><b data-vi="30 bài toán lớn của Hà Nội" data-en="Hanoi&#39;s 30 big challenges">30 bài toán lớn của Hà Nội</b><span data-vi="Thành phố cần giải pháp gì đến năm 2030, và tổ chức nào trên bản đồ có năng lực liên quan" data-en="What the city needs solved by 2030, and which organisations here have relevant capabilities">Thành phố cần giải pháp gì đến năm 2030, và tổ chức nào trên bản đồ có năng lực liên quan</span></a>') if BIGP else ""
 groups = [("open", "Đang nhận hồ sơ", "Open for applications"), ("upcoming", "Sắp diễn ra", "Upcoming"), ("closed", "Đã kết thúc", "Closed")]
 blocks = ""
 for key, vi, en in groups:
@@ -936,7 +947,7 @@ for key, vi, en in groups:
     blocks += f'<section class="opp-group" data-group="{key}"><h2 data-vi="{vi}" data-en="{en}">{vi} <span class="muted">({len(items)})</span></h2><div class="opp-list">{body_items}</div></section>'
 ch_html = ""
 if challenges:
-    ch_html = ('<section class="opp-group"><h2 data-vi="Bài toán thành phố đang cần giải pháp" data-en="Problems the city needs solved">Bài toán thành phố đang cần giải pháp</h2>'
+    ch_html = ('<section class="opp-group"><h2 data-vi="Bài toán Đà Nẵng đang cần giải pháp" data-en="Problems Da Nang needs solved">Bài toán Đà Nẵng đang cần giải pháp</h2>'
                '<p class="muted" style="margin-top:10px" data-vi="Không phải kêu gọi hồ sơ, mà là các hướng có nhu cầu thật để startup cân nhắc." data-en="Not calls for applications, but areas of real demand for startups to consider.">Không phải kêu gọi hồ sơ, mà là các hướng có nhu cầu thật để startup cân nhắc.</p>'
                '<div class="cards" style="margin-top:16px">' + "".join(
                    f'<article class="card"><p class="nm" data-vi="{e(c["title"]["vi"])}" data-en="{e(c["title"].get("en") or c["title"]["vi"])}">{e(c["title"]["vi"])}</p>'
@@ -950,7 +961,7 @@ write("co-hoi/index.html", page("Cơ hội", f"""
 <div class="bar" style="margin-top:20px"><label for="otype" data-vi="Loại cơ hội" data-en="Type">Loại cơ hội</label>
 <select id="otype"><option value="" data-vi="Tất cả" data-en="All">Tất cả</option>{type_opts}</select>
 <a class="btn primary" href="https://github.com/{REPO}/edit/main/data/da-nang/opportunities.yaml" data-vi="Thêm cơ hội" data-en="Add an opportunity">Thêm cơ hội</a></div></div>
-<div class="wrap" style="padding-bottom:72px">{blocks}{ch_html}</div>{opp_script}""", "opps", desc=f"{len(opps)} cơ hội gọi vốn, cuộc thi, demo day, chương trình ươm tạo và kết nối khách hàng cho startup Việt Nam, kèm hạn nộp, quyền lợi và kết quả."))
+<div class="wrap" style="padding-bottom:72px">{blocks}{BIGP_PROMO}{ch_html}</div>{opp_script}""", "opps", desc=f"{len(opps)} cơ hội gọi vốn, cuộc thi, demo day, chương trình ươm tạo và kết nối khách hàng cho startup Việt Nam, kèm hạn nộp, quyền lợi và kết quả."))
 
 
 # ---------- thành phố ----------
@@ -1369,7 +1380,7 @@ if BENCH:
 <nav class="onpage small"><a href="#tong-quan" data-vi="Tổng quan" data-en="Overview">Tổng quan</a>{nav_sg if v2 else ""}{nav_cp}<a href="#tang-truong" data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</a><a href="#nganh" data-vi="Ngành" data-en="Industries">Ngành</a><a href="#danh-ba" data-vi="Danh bạ" data-en="Directory">Danh bạ</a><a href="#ban-do" data-vi="Bản đồ" data-en="Map">Bản đồ</a><a href="#su-kien" data-vi="Sự kiện" data-en="Events">Sự kiện</a><a href="#co-hoi" data-vi="Cơ hội" data-en="Opportunities">Cơ hội</a><a href="#xep-hang" data-vi="Xếp hạng" data-en="Ranking">Xếp hạng</a>{"" if v2 else nav_sg}</nav>
 <section id="tong-quan" class="sec"><h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2><div class="kpis">{"".join(kp)}</div>
 <h3 style="margin-top:28px" data-vi="Tình hình" data-en="Situation">Tình hình</h3>{insights_html(c.get("insights"), fold=bool(v2))}
-<h3 style="margin-top:28px" data-vi="Trong danh bạ mở này" data-en="In this open directory">Trong danh bạ mở này</h3><div class="kpis">{"".join(ours2)}</div></section>
+<h3 style="margin-top:28px" data-vi="Trong danh bạ mở này" data-en="In this open directory">Trong danh bạ mở này</h3><div class="kpis">{"".join(ours2)}</div>{BIGP_PROMO if c["id"] == "ha-noi" else ""}</section>
 {sg if v2 else ""}
 {city_policy_section(c["id"])}
 <section id="tang-truong" class="sec"><h2 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h2>
@@ -2735,6 +2746,57 @@ if VOIR:
 
 # ================= BẢN ĐỒ HỆ SINH THÁI DẠNG VÒNG =================
 import math as _m
+# ---------- 30 bài toán lớn của Hà Nội ----------
+if BIGP:
+    def _bi(vi, en, tag="span", attr=""): return f'<{tag}{attr} data-vi="{e(vi)}" data-en="{e(en)}">{e(vi)}</{tag}>'
+    _bp = BIGP["problems"]
+    _sec = {k: (vi, en) for k, vi, en, _ in SECTORS}
+    _pol = {x["id"]: x for x in policies}
+    _local = lambda p: [a for a in p["actors"] if by_id[a["id"]]["region"] == "ha-noi"]
+    _biz = lambda p: any(by_id[a["id"]]["type"] in ("startup", "company") for a in _local(p))
+    _nobiz = [p["n"] for p in _bp if not _biz(p)]
+    def _who(a):
+        x = by_id[a["id"]]
+        place = "" if x["region"] == "ha-noi" else f' <span class="muted">({"chưa rõ tỉnh, thành" if x["region"] == "viet-nam" else e(REGION_VI.get(x["region"], x["region"]))})</span>'
+        return f'<li><a href="{SITE_ROOT}{apath(a["id"])}">{e(x["name"]["vi"])}</a>{place}: {e(a["why"])}</li>'
+    def _prob(p):
+        fact = "".join(f'<p class="small"><b>{_bi(vi, en)}</b> {e(p[k])}</p>' for k, vi, en in (("goal", "Chỉ tiêu:", "Target:"), ("now", "Hiện trạng:", "Now:")) if p.get(k))
+        secs = ", ".join(f'<a href="{dir_link(sector=s)}">{_bi(*_sec[s])}</a>' for s in p["sectors"])
+        order = sorted(p["actors"], key=lambda a: by_id[a["id"]]["region"] != "ha-noi")
+        return (f'<article class="bp" id="bai-{p["n"]}" data-sec="{" ".join(p["sectors"])}"><div><h3><span class="bp-n">{p["n"]}.</span> {_bi(p["title"]["vi"], p["title"]["en"])}</h3>{fact}'
+                + (f'<p class="small">{_bi("Xem thêm:", "Browse:")} {secs}</p>' if secs else "") + "</div>"
+                f'<div><p><b>{_bi("Sản phẩm dự kiến:", "Expected products:")}</b> {e(p["products"])}.</p><p><b>{_bi("Tổ chức có năng lực liên quan", "Organisations with relevant capabilities")}</b></p><ul>{"".join(map(_who, order))}</ul></div></article>')
+    _groups = "".join(f'<section id="{g["id"]}" class="sec bp-g">{_bi(g["vi"], g["en"], "h2")}' + "".join(_prob(p) for p in _bp if p["group"] == g["id"]) + "</section>" for g in BIGP["groups"])
+    _used = [k for k in _sec if any(k in p["sectors"] for p in _bp)]
+    _opts = "".join(f'<option value="{k}" data-vi="{e(_sec[k][0])}" data-en="{e(_sec[k][1])}">{e(_sec[k][0])}</option>' for k in _used)
+    _ext = lambda x: f'<a href="{e(x["url"])}" rel="noopener">{e(x.get("source") or x.get("name"))}</a>'
+    _doc = lambda i: f'<a href="{SITE_ROOT}chinh-sach/{i.removeprefix("policy-")}/">{e(_pol[i]["document"])}</a>'
+    _n = len({a["id"] for p in _bp for a in p["actors"]})
+    _lead = f"Hà Nội công bố {len(_bp)} bài toán lớn cần lời giải trong giai đoạn 2026–2030. Trang này đặt mỗi bài toán cạnh các tổ chức trên bản đồ có năng lực liên quan."
+    _lead_en = f"Hanoi has published {len(_bp)} big challenges it needs solved in 2026–2030. This page sets each one beside organisations in the directory with relevant capabilities. Details in Vietnamese."
+    _body = f"""
+<div class="wrap page-head"><h1 data-vi="30 bài toán lớn của Hà Nội" data-en="Hanoi's 30 big challenges">30 bài toán lớn của Hà Nội</h1>
+{_bi(_lead, _lead_en, "p", ' class="lead"')}
+<p class="small muted">Theo {_doc(BIGP["policy"])}, đợt 1. Tên bài toán đã rút gọn. Danh sách tổ chức do bản đồ ghép theo mô tả trong hồ sơ, không phải đơn vị được thành phố giao.</p>
+<div class="bar" style="margin-top:20px"><label for="bpsec" data-vi="Lĩnh vực" data-en="Sector">Lĩnh vực</label><select id="bpsec"><option value="" data-vi="Tất cả" data-en="All">Tất cả</option>{_opts}</select></div></div>
+<div class="wrap" style="padding-bottom:72px">
+<nav class="onpage small">{"".join(f'<a href="#{g["id"]}" data-vi="{e(g["vi"])}" data-en="{e(g["en"])}">{e(g["vi"])}</a>' for g in BIGP["groups"])}<a href="#tham-gia" data-vi="Cách tham gia" data-en="How to take part">Cách tham gia</a><a href="#cho-trong" data-vi="Chỗ còn trống" data-en="Gaps">Chỗ còn trống</a></nav>
+{_groups}
+<section id="tham-gia" class="sec"><h2 data-vi="Cách tham gia" data-en="How to take part">Cách tham gia</h2><ul class="vc-ins">{"".join(f'<li>{e(x["text"])} <span class="small muted">{_ext(x)}</span></li>' for x in BIGP["steps"])}</ul>
+<h3 style="margin-top:26px" data-vi="Nơi liên hệ" data-en="Where to ask">Nơi liên hệ</h3><ul>{"".join(map(_who, BIGP["contacts"]))}</ul>
+<h3 style="margin-top:26px" data-vi="Văn bản hỗ trợ" data-en="Supporting policies">Văn bản hỗ trợ</h3><ul class="list-plain">{"".join(f'<li>{_doc(i)} <span class="muted small">{e(_pol[i]["summary"])}</span></li>' for i in BIGP["policies"])}</ul></section>
+<section id="cho-trong" class="sec"><h2 data-vi="Chỗ còn trống trên bản đồ" data-en="Gaps in the directory">Chỗ còn trống trên bản đồ</h2>
+<p>{len(_nobiz)} trong {len(_bp)} bài toán chưa ghép được startup hoặc doanh nghiệp Hà Nội nào: {", ".join(f'<a href="#bai-{n}">{n}</a>' for n in _nobiz)}. Đây là giới hạn của dữ liệu trên bản đồ, không có nghĩa là Hà Nội chưa có bên giải.</p>
+<p><a class="btn primary" href="https://github.com/{REPO}/blob/main/CONTRIBUTING.md" data-vi="Bổ sung tổ chức" data-en="Add an organisation">Bổ sung tổ chức</a></p>
+<p class="small muted">Nguồn: {"; ".join(f'{_ext(x)} ({e(x["note"])})' for x in BIGP["sources"])}. Truy cập {fmt_date(BIGP["accessed"])}. Bản đồ chưa đối chiếu với bản ký của quyết định.</p></section>
+</div>
+<script>document.addEventListener('DOMContentLoaded',function(){{document.getElementById('bpsec').addEventListener('change',function(){{var v=this.value;
+document.querySelectorAll('.bp').forEach(function(a){{a.hidden=!!v&&a.getAttribute('data-sec').split(' ').indexOf(v)<0}});
+document.querySelectorAll('.bp-g').forEach(function(g){{g.hidden=!g.querySelector('.bp:not([hidden])')}});}});}});</script>"""
+    write("30-bai-toan-ha-noi/index.html", page("30 bài toán lớn của Hà Nội", _body, "opps",
+          desc=f"{len(_bp)} bài toán lớn của Hà Nội giai đoạn 2026–2030: sản phẩm dự kiến, chỉ tiêu và {_n} tổ chức trên bản đồ có năng lực liên quan."),
+          lastmod=GIT_DATES.get("data/ha-noi/bai-toan-lon.yaml", TODAY))
+
 WHEEL_SECTORS = [
     ("support", "HỖ TRỢ", "SUPPORT", ["incubator", "accelerator", "space", "support_org"], "#0B6E69"),
     ("capital", "VỐN", "CAPITAL", ["fund"], "#B7791F"),
@@ -3083,6 +3145,7 @@ Người khởi xướng, điều phối: Nguyễn Văn Chương (Chuong Nguyen)
 - [Bản đồ thị trường AI Việt Nam]({SITE_URL}/ban-do-ai/)
 - [Đầu tư mạo hiểm 2026]({SITE_URL}/von-dau-tu/): số liệu và nhận định từ VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE
 - [Đổi mới sáng tạo mở 2026]({SITE_URL}/doi-moi-sang-tao-mo/): hợp tác trường đại học và doanh nghiệp theo Báo cáo VOIR 2026
+- [30 bài toán lớn của Hà Nội]({SITE_URL}/30-bai-toan-ha-noi/): nhu cầu của thành phố giai đoạn 2026–2030 và tổ chức có năng lực liên quan
 - [Phương pháp]({SITE_URL}/gioi-thieu/phuong-phap/), [Quyền riêng tư]({SITE_URL}/gioi-thieu/quyen-rieng-tu/)
 
 ## Dữ liệu tải về
@@ -3117,6 +3180,7 @@ _desc_pages = [
  ("Chính sách", "chinh-sach/", "Văn bản chính sách hỗ trợ khởi nghiệp, đổi mới sáng tạo theo địa phương và năm, kèm kết quả thực hiện khi có số liệu."),
  ("Đầu tư mạo hiểm 2026", "von-dau-tu/", "Tổng hợp báo cáo VPCA, TVS, DealStreetAsia, Endeavor, KPMG, CBRE: số liệu vốn VC, PE, M&A Việt Nam và Đông Nam Á, 19 biểu đồ, 8 nhận định, con đường hình thành unicorn."),
  ("Đổi mới sáng tạo mở 2026", "doi-moi-sang-tao-mo/", "Tóm tắt Báo cáo Đổi mới sáng tạo mở Việt Nam 2026 (E-Lab VinUni, Swiss EP, BK Holdings): số liệu, điểm nghẽn, 24 trường đại học, các thương vụ hợp tác, mô hình trung gian, bài học quốc tế, khuyến nghị; có số trang."),
+ ("30 bài toán lớn của Hà Nội", "30-bai-toan-ha-noi/", "Danh mục theo Quyết định 1193/QĐ-UBND: sản phẩm dự kiến, chỉ tiêu, lĩnh vực và các tổ chức trên bản đồ có năng lực liên quan (bản đồ tự ghép, không phải đơn vị được giao)."),
  ("Dữ liệu", "du-lieu/", "Tải dữ liệu mở CSV, JSON, GeoJSON theo giấy phép CC BY 4.0, cùng số liệu chất lượng dữ liệu."),
  ("Phương pháp", "gioi-thieu/phuong-phap/", "Nguồn dữ liệu, quy trình đối chiếu, bốn mức xác minh, quy tắc về dữ liệu cá nhân và cách ghi nguồn."),
 ]

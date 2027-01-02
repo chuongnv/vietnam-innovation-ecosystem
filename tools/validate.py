@@ -153,6 +153,18 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "**", "*.yaml"), recursi
     except yaml.YAMLError as ex:
         errors.append(f"{os.path.relpath(path, ROOT)}: YAML không hợp lệ: {str(ex).splitlines()[0]}")
 
+# 30 bài toán lớn của Hà Nội: mã tổ chức, văn bản, lĩnh vực và nhóm phải có thật
+_bp_path = os.path.join(ROOT, "data", "ha-noi", "bai-toan-lon.yaml")
+if os.path.exists(_bp_path):
+    _bp = yaml.safe_load(open(_bp_path, encoding="utf-8"))
+    _pol_ids = {x["id"] for f in glob.glob(os.path.join(ROOT, "data", "*", "policies.yaml")) for x in yaml.safe_load(open(f, encoding="utf-8")) or []}
+    _sec_ids = {x["id"] for x in yaml.safe_load(open(os.path.join(ROOT, "schema", "sectors.yaml"), encoding="utf-8"))}
+    _grp_ids = {x["id"] for x in _bp["groups"]}
+    _bad = [x for x in [_bp["policy"], *_bp["policies"]] if x not in _pol_ids] + [x["id"] for x in _bp["contacts"] if x["id"] not in ids]
+    for _p in _bp["problems"]:
+        _bad += [x["id"] for x in _p["actors"] if x["id"] not in ids] + [x for x in _p["sectors"] if x not in _sec_ids] + [x for x in [_p["group"]] if x not in _grp_ids]
+    errors += [f"data/ha-noi/bai-toan-lon.yaml: '{x}' không tồn tại" for x in _bad]
+
 if errors:
     print(f"Có {len(errors)} lỗi:\n" + "\n".join(errors))
     sys.exit(1)

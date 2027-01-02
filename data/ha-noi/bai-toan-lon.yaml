@@ -1,0 +1,328 @@
+# 30 bài toán lớn của Hà Nội giai đoạn 2026–2030, đợt 1 (QĐ 1193/QĐ-UBND ngày 18/3/2026). Dựng trang /30-bai-toan-ha-noi/.
+# title: tên rút gọn bằng lời của bản đồ. products: sản phẩm dự kiến nêu trong danh mục, tóm tắt.
+# actors: do bản đồ ghép theo mô tả trong hồ sơ, không phải đơn vị được thành phố giao. why: năng lực đã ghi trong hồ sơ hoặc tên trường.
+policy: policy-qd-1193-2026-ha-noi
+accessed: '2026-12-31'
+sources:
+- {name: VnExpress, url: 'https://vnexpress.net/ha-noi-dat-hang-nha-khoa-hoc-giai-30-bai-toan-lon-5052469-p2.html', note: tên 30 bài toán}
+- {name: Trường Đại học Công nghiệp Hà Nội, url: 'https://khcn.haui.edu.vn/media/31/uffile-upload-no-title31043.pdf', note: 'bản tổng hợp hiện trạng, sản phẩm dự kiến'}
+- {name: Báo Nhân Dân, url: 'https://nhandan.vn/ha-noi-neu-30-bai-toan-lon-can-loi-giai-trong-qua-trinh-phat-trien-post949620.html', note: bốn nhóm bài toán}
+steps:
+- text: Sở Khoa học và Công nghệ Hà Nội là đầu mối. Tổ chức, doanh nghiệp, viện, trường được khuyến khích đề xuất giải pháp và đăng ký thực hiện.
+  source: VTC News
+  url: https://vtcnews.vn/ha-noi-cong-bo-30-bai-toan-lon-keu-goi-cac-de-xuat-loi-giai-ar1008492.html
+- text: 'Khi mời 12 hội, hiệp hội đề xuất nhiệm vụ (hạn 15/9/2026, đã qua), Sở yêu cầu nêu: đối tượng chịu tác động, hiện trạng và nguyên nhân kèm số liệu, kết quả và sản phẩm dự kiến, vì sao thị trường không tự giải quyết, mức độ lan tỏa, mức hỗ trợ ngân sách.'
+  source: VCCI
+  url: https://vcci.com.vn/tin-tuc/ha-noi-dat-hang-12-hiep-hoi-giai-30-bai-toan-lon-bang-khoa-hoc-cong-nghe
+- text: Phiên đặt hàng số 1 ngày 25/9/2026 nhận 36 bài toán, nhiệm vụ từ 18 doanh nghiệp, hiệp hội và tổ chức, đối chiếu với 30 bài toán lớn.
+  source: Thời báo Tài chính Việt Nam
+  url: https://thoibaotaichinhvietnam.vn/ha-noi-mo-phien-dat-hang-khoa-hoc-cong-nghe-tu-nhu-cau-doanh-nghiep-204389.html
+contacts:
+- {id: fund-quy-phat-trien-khcn-dmst-ha-noi, why: 'tài trợ, đặt hàng nhiệm vụ khoa học, công nghệ'}
+- {id: support-org-hanotex, why: 'sàn giao dịch công nghệ, nơi đăng công nghệ và nhu cầu'}
+- {id: support-org-hanovation, why: trung tâm đổi mới sáng tạo của thành phố}
+- {id: support-org-nacentech, why: 'đầu mối phối hợp cơ chế thử nghiệm có kiểm soát'}
+policies: [policy-nq-24-2026-nq-hdnd-ha-noi, policy-nq-26-2026-nq-hdnd-ha-noi, policy-nq-58-2026-nq-hdnd-ha-noi, policy-qd-160-2026-qd-ubnd-ha-noi, policy-nq-57-2026-nq-hdnd-ha-noi, policy-qd-4217-2026-ha-noi]
+groups:
+- {id: do-thi, vi: Điểm nghẽn đô thị, en: Urban bottlenecks}
+- {id: khong-gian, vi: Không gian đô thị, en: Urban space}
+- {id: tang-truong, vi: 'Tăng trưởng kinh tế, làm chủ công nghệ', en: Growth and technology}
+- {id: an-sinh, vi: 'An ninh, an sinh, phát triển bền vững', en: 'Security, welfare, sustainability'}
+problems:
+- n: 1
+  group: do-thi
+  title: {vi: Giảm ùn tắc khi quỹ đất hạn chế, en: Easing congestion with little land}
+  products: 'điều hành giao thông bằng AI và dữ liệu thời gian thực; hạ tầng số giao thông thống nhất; dịch vụ số điều tiết nhu cầu đi lại'
+  now: 'Đất cho giao thông tăng 0,35%, phương tiện tăng 4–5% mỗi năm'
+  sectors: [mobility, ai]
+  actors:
+  - {id: university-truong-dai-hoc-giao-thong-van-tai, why: trường chuyên ngành giao thông}
+  - {id: university-truong-dai-hoc-cong-nghe-giao-thong-van-tai, why: trường chuyên ngành giao thông}
+  - {id: company-phenikaa-x, why: 'xe tự hành, đang thử nghiệm tại Hòa Lạc'}
+  - {id: company-nextinfra, why: điều khiển tín hiệu giao thông bằng AI}
+  - {id: company-danateq, why: phân tích hình ảnh giao thông bằng AI}
+- n: 2
+  group: do-thi
+  title: {vi: 'Trật tự, vệ sinh đô thị bền vững', en: Urban order and cleanliness}
+  products: 'giám sát trật tự đô thị; mô phỏng kịch bản; logistics rác thải thông minh, xử lý rác công nghệ cao; vật liệu dễ tái chế'
+  now: 'Tỷ lệ tái chế chất thải rắn khoảng 10% (2024)'
+  sectors: [climate, ai]
+  actors:
+  - {id: startup-tam-nguyen, why: 'phân loại, nhiệt phân rác sinh hoạt và phát điện'}
+  - {id: startup-veca, why: 'phần mềm cho vựa phế liệu, số hóa chuỗi tái chế'}
+  - {id: startup-hai-van-clean-energy, why: rác hữu cơ đô thị thành viên nén sinh khối}
+  - {id: company-danateq, why: phân tích hình ảnh camera bằng AI}
+- n: 3
+  group: do-thi
+  title: {vi: 'Kiểm soát phát thải, phục hồi nước và không khí', en: 'Emissions, water and air quality'}
+  products: 'giám sát và định danh nguồn thải theo thời gian thực; công nghệ giảm phát thải, xử lý ô nhiễm; mô hình kinh tế mới'
+  sectors: [climate]
+  actors:
+  - {id: startup-lead-on-ghg, why: 'đo, quản lý và báo cáo khí nhà kính'}
+  - {id: startup-selex-motors, why: 'xe máy điện, trạm sạc và đổi pin'}
+  - {id: university-truong-dai-hoc-tai-nguyen-va-moi-truong-ha-noi, why: 'trường chuyên ngành tài nguyên, môi trường'}
+  - {id: startup-cong-nghe-thu-hoi-va-gia-tang-gia-tri-dinh-duong, why: thu hồi dinh dưỡng từ nước thải}
+- n: 4
+  group: do-thi
+  title: {vi: Giải quyết ngập úng, en: Urban flooding}
+  products: 'cảnh báo sớm ngập; bản đồ ngập đến từng khu phố; thoát nước thông minh, bể ngầm; thành phố bọt biển, vật liệu tự thoát nước'
+  sectors: [climate, property]
+  actors:
+  - {id: university-truong-dai-hoc-thuy-loi, why: trường chuyên ngành thủy lợi}
+  - {id: company-fecon, why: 'công trình ngầm, hạ tầng; hợp tác nghiên cứu với Trường ĐH Thủy lợi'}
+  - {id: company-water-resources-technical-development-and-consulting, why: 'quan trắc, cảnh báo mưa và ngập lụt'}
+  - {id: creator-vietnam-floodcaster, why: 'bản đồ dự báo lũ thử nghiệm từ dữ liệu mở, không phải cảnh báo chính thức'}
+- n: 5
+  group: do-thi
+  title: {vi: Bảo đảm an toàn thực phẩm, en: Food safety}
+  products: 'truy xuất nguồn gốc; chuỗi cung ứng thực phẩm sạch; giám sát nông nghiệp và cảnh báo sớm; nông nghiệp đô thị'
+  now: 'Trên 81.000 cơ sở thực phẩm; tự đáp ứng khoảng 60% nhu cầu'
+  sectors: [agrifood]
+  actors:
+  - {id: university-hoc-vien-nong-nghiep-viet-nam, why: học viện chuyên ngành nông nghiệp}
+  - {id: startup-thien-anh-food-trace, why: 'dự án truy xuất nguồn gốc thực phẩm bằng blockchain'}
+- n: 6
+  group: khong-gian
+  title: {vi: Quản trị không gian đô thị đa tầng, en: Multi-layer urban space}
+  products: 'bản đồ không gian đô thị thời gian thực; số hóa quyền sử dụng không gian ngầm, mặt đất, trên cao; công cụ quy hoạch đa tầng'
+  sectors: [property]
+  actors:
+  - {id: university-truong-dai-hoc-xay-dung-ha-noi, why: trường chuyên ngành xây dựng}
+  - {id: university-truong-dai-hoc-mo-dia-chat, why: 'trường chuyên ngành mỏ, địa chất'}
+  - {id: company-fecon, why: công trình ngầm}
+  - {id: company-sumo-solutions, why: 'khảo sát, lập bản đồ, quét 3D bằng UAV'}
+- n: 7
+  group: khong-gian
+  title: {vi: Hành lang bay và kinh tế tầm thấp, en: Low-altitude economy}
+  products: 'hành lang bay, hệ thống quản lý bay đô thị; trạm sạc, bãi đáp; phân vùng không gian tầm thấp; dịch vụ bay không người lái'
+  sectors: [deeptech]
+  actors:
+  - {id: company-mobifone-digital-solution, why: 'đối tác kết nối UAV của XBStation'}
+  - {id: startup-xbstation, why: 'kết nối 4G, 5G, vệ tinh cho UAV'}
+  - {id: startup-skyorder, why: nền tảng quản lý bay cho UAV}
+  - {id: startup-az-robotics, why: 'thiết kế, sản xuất linh kiện và hệ thống UAV'}
+  - {id: company-sumo-solutions, why: 'dịch vụ và đo kiểm UAV'}
+- n: 8
+  group: khong-gian
+  title: {vi: 'Hạ tầng đô thị xanh, thông minh', en: 'Green, smart infrastructure'}
+  products: 'khu đô thị tái thiết đa mục tiêu; khu phố sáng tạo, hành lang di sản số; nhà tái định cư gắn với giao thông công cộng (TOD)'
+  sectors: [property, climate]
+  actors:
+  - {id: university-truong-dai-hoc-xay-dung-ha-noi, why: trường chuyên ngành xây dựng}
+  - {id: creator-un-habitat-vietnam, why: phát triển đô thị bền vững}
+  - {id: research-i-star, why: 'hạ tầng thích ứng khí hậu, giám sát bằng AI và IoT'}
+- n: 9
+  group: khong-gian
+  title: {vi: 'Số hóa đất đai, minh bạch bất động sản', en: Digital land and property}
+  products: 'cơ sở dữ liệu đất đai; nền tảng giao dịch minh bạch; phân tích, dự báo thị trường; dịch vụ công về đất đai'
+  sectors: [property]
+  actors:
+  - {id: company-greenfi, why: nền tảng công nghệ cho đầu tư bất động sản}
+  - {id: startup-smartos, why: phần mềm quản lý bất động sản cho thuê}
+- n: 10
+  group: tang-truong
+  title: {vi: 'Dịch vụ công toàn trình, không giấy tờ', en: End-to-end public services}
+  products: 'dịch vụ công cá thể hóa, tự động; hỗ trợ ra quyết định theo dữ liệu thời gian thực; bộ chỉ số hài lòng của người dân'
+  sectors: [ai]
+  actors:
+  - {id: company-cmc, why: nền tảng hỗ trợ công vụ pháp lý CLEX}
+  - {id: company-luatvietnam, why: AI Công vụ trên dữ liệu pháp luật}
+  - {id: company-misa, why: phần mềm cho cơ quan nhà nước}
+  - {id: company-vnpt, why: 'hạ tầng số, giải pháp số'}
+  - {id: company-medcat, why: số hóa dữ liệu hành chính công}
+- n: 11
+  group: tang-truong
+  title: {vi: 'Tăng trưởng dựa trên năng suất, kinh tế tri thức', en: Productivity-led growth}
+  products: 'đề án mô hình tăng trưởng; chỉ tiêu đo kinh tế tri thức; công cụ phân tích động lực; nền tảng dữ liệu cho hoạch định chính sách'
+  goal: 'GRDP tăng bình quân 11% mỗi năm'
+  sectors: []
+  actors:
+  - {id: university-truong-dai-hoc-kinh-te-quoc-dan, why: trường chuyên ngành kinh tế}
+  - {id: research-vists, why: 'nghiên cứu, dự báo chiến lược, xây dựng chính sách khoa học, công nghệ'}
+- n: 12
+  group: tang-truong
+  title: {vi: 'Kinh tế dữ liệu, tài sản số', en: Data economy and digital assets}
+  products: 'hạ tầng dữ liệu; nền tảng chia sẻ, giao dịch dữ liệu; định danh và giao dịch tài sản số; hành lang pháp lý'
+  goal: 'Kinh tế số đạt 40% GRDP năm 2030'
+  sectors: [ai, web3, fintech]
+  actors:
+  - {id: support-org-hiep-hoi-du-lieu-quoc-gia, why: phát triển thị trường dữ liệu}
+  - {id: company-vccorp, why: 'hạ tầng đám mây, dữ liệu lớn'}
+  - {id: international-1matrix, why: nền tảng blockchain trong nước}
+- n: 13
+  group: tang-truong
+  title: {vi: 'Nền tảng số "Make in Hanoi"', en: '"Make in Hanoi" platforms'}
+  products: 'nền tảng liên thông thương mại điện tử, logistics, du lịch, dịch vụ đô thị; hệ điều hành số cho nền kinh tế'
+  sectors: [ai, commerce]
+  actors:
+  - {id: company-sapo, why: nền tảng bán hàng đa kênh}
+  - {id: startup-kiotviet, why: phần mềm quản lý bán hàng}
+  - {id: company-vnpt, why: 'hạ tầng số, giải pháp số'}
+  - {id: community-hiep-hoi-thuong-mai-dien-tu-viet-nam-vecom, why: hiệp hội thương mại điện tử}
+- n: 14
+  group: tang-truong
+  title: {vi: 'Di sản và công nghiệp văn hóa', en: Heritage and creative industries}
+  products: 'sản phẩm văn hóa từ di sản; nền tảng số để sáng tạo, quảng bá, phân phối; không gian sáng tạo'
+  goal: 'Công nghiệp văn hóa đạt tối thiểu 9% GRDP'
+  sectors: [tourism]
+  actors:
+  - {id: company-zo-project, why: 'bảo tồn, phát triển nghề giấy dó'}
+  - {id: startup-vun-art, why: 'tranh, quà tặng từ lụa vụn làng Vạn Phúc'}
+  - {id: university-truong-dai-hoc-my-thuat-cong-nghiep, why: trường chuyên ngành mỹ thuật}
+  - {id: startup-vit3d, why: 'số hóa di sản 3D, AR, VR'}
+- n: 15
+  group: tang-truong
+  title: {vi: 'Du lịch thông minh, kinh tế đêm', en: Smart tourism and night economy}
+  products: 'nền tảng du lịch số Thủ đô; khu du lịch thông minh; thực tế ảo; mô hình kinh tế đêm'
+  goal: 'Tối thiểu 12 triệu khách quốc tế'
+  sectors: [tourism]
+  actors:
+  - {id: university-truong-cao-dang-thuong-mai-va-du-lich-ha-noi, why: 'trường chuyên ngành thương mại, du lịch'}
+  - {id: startup-aiaivn, why: 'ki-ốt bán vé, thuyết minh đa ngôn ngữ bằng AI'}
+  - {id: startup-cong-ty-co-phan-giai-phap-chuyen-doi-so, why: 'thực tế ảo, bản đồ 3D'}
+- n: 16
+  group: tang-truong
+  title: {vi: 'Logistics thông minh, trung chuyển liên vùng', en: Smart logistics}
+  products: 'logistics đa phương thức; trung tâm trung chuyển liên vùng; nền tảng điều phối; bản đồ số tài nguyên logistics'
+  now: 'Chi phí logistics khoảng 16,8% GDP cả nước, các nước phát triển 10–11%'
+  sectors: [mobility]
+  actors:
+  - {id: startup-giaohangtietkiem-vn, why: 'vận tải, giao hàng'}
+  - {id: startup-selex-motors, why: xe máy điện cho giao hàng đô thị}
+  - {id: company-smartlog, why: 'AI cho vận tải, kho bãi, đơn hàng'}
+  - {id: startup-alpha-asimov-robotics, why: robot giao hàng tự hành}
+- n: 17
+  group: tang-truong
+  title: {vi: 'Nông nghiệp công nghệ cao, kinh tế sinh thái', en: High-tech agriculture}
+  products: 'vùng nông nghiệp công nghệ cao; nền tảng nông nghiệp số; du lịch nông nghiệp; nông nghiệp tuần hoàn'
+  sectors: [agrifood]
+  actors:
+  - {id: university-hoc-vien-nong-nghiep-viet-nam, why: học viện chuyên ngành nông nghiệp}
+  - {id: research-vien-di-truyen-nong-nghiep, why: 'di truyền, giống cây trồng'}
+  - {id: company-vinh-ha, why: 'rau, quả hữu cơ tại Phú Xuyên'}
+  - {id: company-ecosoi, why: 'sợi từ lá dứa, tận dụng phụ phẩm'}
+- n: 18
+  group: tang-truong
+  title: {vi: 'Công nghiệp công nghệ cao, sản xuất thông minh', en: Smart manufacturing}
+  products: 'nền tảng sản xuất thông minh; hỗ trợ chuyển đổi số công nghiệp; trung tâm R&D; chuỗi giá trị công nghệ cao'
+  sectors: [deeptech, ai]
+  actors:
+  - {id: company-phenikaa-x, why: robot vận chuyển trong nhà máy}
+  - {id: company-vindynamics, why: robot hình người}
+  - {id: startup-udata, why: AI tối ưu vận hành nhà máy}
+  - {id: space-vnu-tip, why: 'công viên công nghệ cao, ươm tạo tại Hòa Lạc'}
+- n: 19
+  group: tang-truong
+  title: {vi: 'Trung tâm tài chính, dịch vụ quốc tế', en: International finance hub}
+  products: 'hệ sinh thái fintech; thanh toán thông minh; dữ liệu tài chính đô thị; dịch vụ tài chính thế hệ mới'
+  sectors: [fintech]
+  actors:
+  - {id: company-techcom-securities-tcbs, why: chứng khoán số}
+  - {id: government-viettel-digital, why: 'thanh toán, tài chính số'}
+  - {id: startup-vnlife, why: fintech}
+  - {id: university-hoc-vien-ngan-hang, why: học viện chuyên ngành ngân hàng}
+- n: 20
+  group: tang-truong
+  title: {vi: 'Kinh tế nhà nước dẫn dắt, tư nhân là động lực', en: State and private sector}
+  products: 'quỹ đầu tư của thành phố; doanh nghiệp dẫn dắt chuỗi giá trị; mô hình lãnh đạo công, quản trị tư; kết nối cung cầu công nghệ'
+  sectors: []
+  actors:
+  - {id: fund-quy-dau-tu-mao-hiem-thanh-pho-ha-noi, why: quỹ đầu tư mạo hiểm của thành phố}
+  - {id: support-org-hanotex, why: kết nối cung cầu công nghệ}
+  - {id: support-org-ban-iv, why: cầu nối công và tư}
+- n: 21
+  group: tang-truong
+  title: {vi: 'Năng suất, chuyển đổi số doanh nghiệp nhỏ và vừa', en: SME productivity and digitalisation}
+  products: 'nền tảng chuyển đổi số cho doanh nghiệp nhỏ; chỉ số năng suất thời gian thực; tự động hóa và AI trong nước'
+  sectors: [ai, commerce]
+  actors:
+  - {id: company-misa, why: 'kế toán, nhân sự, bán hàng'}
+  - {id: company-sapo, why: 'quản lý bán hàng cho cửa hàng, doanh nghiệp nhỏ'}
+  - {id: company-getfly-viet-nam, why: quản lý khách hàng (CRM)}
+  - {id: startup-ucall, why: tổng đài viên AI tiếng Việt}
+  - {id: government-trung-tam-ho-tro-doanh-nghiep-ha-noi, why: hỗ trợ doanh nghiệp}
+- n: 22
+  group: tang-truong
+  title: {vi: 'Thu hút, trọng dụng nhân tài', en: Attracting talent}
+  products: 'cơ sở dữ liệu nhân tài; căn hộ chuyên gia, không gian làm việc; đào tạo quốc tế về AI, bán dẫn, IoT'
+  sectors: [edu]
+  actors:
+  - {id: university-dai-hoc-quoc-gia-ha-noi, why: đại học quốc gia}
+  - {id: university-dai-hoc-bach-khoa-ha-noi, why: 'đại học kỹ thuật, công nghệ'}
+  - {id: government-nic, why: 'kết nối startup, tập đoàn và giới học thuật về bán dẫn, AI'}
+- n: 23
+  group: tang-truong
+  title: {vi: Làm chủ bốn sản phẩm công nghệ chiến lược, en: Four strategic technologies}
+  products: 'mô hình ngôn ngữ lớn và trợ lý ảo tiếng Việt; camera AI xử lý tại biên; hạ tầng blockchain và ứng dụng; thiết bị bay không người lái'
+  sectors: [ai, deeptech, web3]
+  actors:
+  - {id: company-misa, why: 'mô hình ngôn ngữ lớn dùng cho AI Công vụ'}
+  - {id: international-1matrix, why: nền tảng blockchain trong nước}
+  - {id: company-danateq, why: camera và phân tích hình ảnh AI}
+  - {id: startup-az-robotics, why: 'thiết kế, sản xuất UAV'}
+- n: 24
+  group: tang-truong
+  title: {vi: Bản sao số cho Thủ đô, en: City digital twin}
+  products: 'bản sao số toàn thành phố; hệ thống mô phỏng, hỗ trợ ra quyết định'
+  sectors: [ai, deeptech]
+  actors:
+  - {id: company-nextinfra, why: bản sao số giao thông}
+  - {id: startup-bizverse, why: 'nền tảng bản sao số, không gian 3D'}
+  - {id: startup-vit3d, why: bản sao số di sản}
+  - {id: company-sumo-solutions, why: 'lập bản đồ, quét 3D'}
+- n: 25
+  group: tang-truong
+  title: {vi: Trung tâm đổi mới sáng tạo hàng đầu khu vực, en: Regional innovation hub}
+  products: 'chương trình hệ sinh thái 2026–2030; trung tâm đổi mới sáng tạo quy mô lớn; nền tảng kết nối; quỹ khởi nghiệp; mạng lưới R&D'
+  sectors: []
+  actors:
+  - {id: support-org-hanovation, why: trung tâm đổi mới sáng tạo của thành phố}
+  - {id: government-nic, why: trung tâm đổi mới sáng tạo quốc gia}
+  - {id: community-hanisa, why: hiệp hội đổi mới sáng tạo và khởi nghiệp thành phố}
+  - {id: support-org-bk-holdings, why: 'ươm tạo, đầu tư, thương mại hóa nghiên cứu'}
+  - {id: space-vnu-tip, why: công viên công nghệ tại Hòa Lạc}
+- n: 26
+  group: an-sinh
+  title: {vi: '"Pháo đài dữ liệu", an ninh thông minh', en: Data fortress and smart security}
+  products: 'hệ thống bảo vệ dữ liệu; giám sát an ninh bằng AI; phân tích, cảnh báo sớm và điều hành an ninh đô thị'
+  sectors: [ai]
+  actors:
+  - {id: university-hoc-vien-ky-thuat-mat-ma, why: học viện chuyên ngành mật mã}
+  - {id: research-trung-tam-an-ninh-mang, why: 'nghiên cứu, ứng dụng an toàn thông tin'}
+- n: 27
+  group: an-sinh
+  title: {vi: An sinh xã hội dựa trên dữ liệu lớn, en: Data-driven social welfare}
+  products: 'quản lý an sinh số; phân tích, dự báo nhu cầu; điều phối chương trình an sinh; công cụ hỗ trợ cộng đồng'
+  sectors: []
+  actors:
+  - {id: government-ngan-hang-chinh-sach-xa-hoi, why: tín dụng chính sách xã hội}
+  - {id: support-org-csip, why: thúc đẩy doanh nghiệp xã hội}
+- n: 28
+  group: an-sinh
+  title: {vi: 'Giáo dục, y tế đạt chuẩn quốc tế', en: World-class education and health}
+  products: 'trường phổ thông, bệnh viện đạt chuẩn quốc tế; hệ sinh thái giáo dục số; y tế chuyên sâu'
+  sectors: [edu, health]
+  actors:
+  - {id: research-vien-ai4life, why: AI cho y tế}
+  - {id: university-truong-dai-hoc-y-ha-noi, why: trường chuyên ngành y}
+  - {id: startup-vuihoc, why: học trực tuyến theo sách giáo khoa}
+  - {id: startup-edupia, why: tiếng Anh trực tuyến cho học sinh}
+- n: 29
+  group: an-sinh
+  title: {vi: 'Kinh tế xanh, kinh tế tuần hoàn', en: Green and circular economy}
+  products: 'công nghệ biến chất thải thành tài nguyên; chuỗi giá trị phát thải thấp; mô hình tuần hoàn trong các ngành'
+  sectors: [climate]
+  actors:
+  - {id: startup-hapbio, why: bao bì phân hủy sinh học}
+  - {id: research-trung-tam-kinh-te-xanh-va-phat-trien-ben-vung-vien-kinh-te-viet-nam, why: nghiên cứu kinh tế xanh}
+  - {id: startup-loopnet-asia, why: hạ tầng số cho vật liệu tuần hoàn}
+  - {id: startup-tam-nguyen, why: 'nhiệt phân rác, phát điện'}
+- n: 30
+  group: an-sinh
+  title: {vi: 'Lao động, già hóa dân số, kỹ năng số', en: 'Labour, ageing, digital skills'}
+  products: 'đề án thích ứng già hóa; dịch vụ số phổ cập; kinh tế phục vụ người cao tuổi; dự báo cung cầu lao động'
+  now: 'Thời kỳ dân số vàng dự kiến kết thúc năm 2036'
+  sectors: [edu, health]
+  actors:
+  - {id: startup-nuverxai, why: robot hỗ trợ chăm sóc người cao tuổi}
+  - {id: company-koto, why: đào tạo nghề cho thanh niên khó khăn}

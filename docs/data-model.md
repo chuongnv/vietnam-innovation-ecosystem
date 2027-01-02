@@ -75,6 +75,10 @@ Trạng thái (đang nhận hồ sơ, sắp diễn ra, đã kết thúc) đượ
 
 Hướng có nhu cầu thật mà thành phố hoặc doanh nghiệp đặt ra, để startup cân nhắc. Mỗi mục gồm `id`, `title` (vi, en), `summary` (vi, en), `source`. Đây không phải kêu gọi hồ sơ; khi có chương trình cụ thể, thêm vào `opportunities.yaml`.
 
+## 30 bài toán lớn của Hà Nội (`data/ha-noi/bai-toan-lon.yaml`)
+
+Danh mục theo QĐ 1193/QĐ-UBND, dựng trang `/30-bai-toan-ha-noi/` và mục "Bài toán lớn của Hà Nội có liên quan" trong hồ sơ. Mỗi bài toán gồm `n`, `group`, `title` (rút gọn), `products` (sản phẩm dự kiến), `goal`, `now` (chỉ ghi khi danh mục có số), `sectors`, `actors`. Mỗi tổ chức ghi `id` và `why`: năng lực đã có trong hồ sơ hoặc rõ từ tên trường chuyên ngành. Không ghép khi hồ sơ chưa nói rõ năng lực.
+
 ## Logo
 
 Tệp `logos/<id>.webp`, 128 × 128 px, nền trong suốt. Logo là nhãn hiệu của chủ sở hữu, không thuộc giấy phép CC BY 4.0 (xem `logos/README.md`). Website tự hiện logo nếu có tệp trùng `id`.
